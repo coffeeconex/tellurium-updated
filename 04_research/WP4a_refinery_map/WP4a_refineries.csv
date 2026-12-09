@@ -1,0 +1,58 @@
+refinery_id,name,owner,operator,country,city,process_route,cu_refining_capacity_kt,cu_cathode_output_kt,output_year,anode_slime_t,te_in_slime_pct,contained_te_t,te_recovery_status,te_product,te_capacity_t,te_output_t,te_output_year,se_recovery,pm_circuit,slimes_destination,value_type,source_ids,confidence,notes
+R0001,Kennecott Utah Copper refinery,Rio Tinto,Rio Tinto Kennecott,United States of America,Magna UT,electrorefining,,,,,,,intermediate_only,Cu2Te,20,,,yes,yes,in_house,reported,S0067;S0068;S0001;S0040,B,Cu2Te circuit $2.9m since 2022; refined by 5N Plus Montreal for First Solar; output withheld (USGS W)
+R0002,El Paso refinery,Freeport-McMoRan,Freeport-McMoRan,United States of America,El Paso TX,electrorefining,410,217.8,2023,1100,,,intermediate_only,Cu2Te,,,,yes,yes,in_house,reported,S4003;S4006;S0001;S0017,B,anode_slime_t estimate = 217.8 kt x 5.0-5.3 kg/t (S0017) grade D; Cu2Te by cementation; exported; buyer undisclosed; autoclaved PM slimes sold
+R0003,Amarillo copper refinery,Grupo Mexico (Asarco),Asarco,United States of America,Amarillo TX,electrorefining,,,,,1.45,,none,,,,,,yes,unknown,reported,S0012;S4046;S3001;S4002,B,Idle since Oct 2019 (S0012); now rod production; historical ~50 t/y Te (S3001 2017 data >3 yrs old); slime Te 1.45% (S4002)
+R0004,5N Plus Montreal (specialist refiner),5N Plus,5N Plus,Canada,Montreal QC,,,,,,,,refined_metal,Te metal 5N+ and CdTe,,,,,,,reported,S0067;S0087;S0088;S0001,B,Not a copper refinery; refines imported Kennecott Cu2Te; Canada 28 t (2025) likely mostly this (double-count risk with US)
+R0005,CCR refinery,Glencore,Glencore Canada,Canada,Montreal-Est QC,electrorefining,325,,,,,,unknown,,,,,yes,yes,unknown,reported,S4025;S4026;S4002,C,Conflict: Glencore says CCR produces tellurium; 2024 review says no Te/Se recovery currently
+R0006,Naoshima smelter & refinery + Onahama Te refinery,Mitsubishi Materials,Mitsubishi Materials / Materials Eco-Refining,Japan,Naoshima / Iwaki,electrorefining,234,,2024,,,,refined_metal,Te powder 3N from Cu2Te,32,,,yes,yes,in_house,reported,S4007;S0014;S4039;S4040;S4041,B,Te refinery at Onahama since Mar 2015; Cu2Te ~52-53% Te (patent); 234 kt/y refined Cu capacity started Oct 2024; historically processed PT Smelting slimes
+R0007,Saganoseki smelter & refinery,JX Advanced Metals,JX Metals Smelting,Japan,Saganoseki Oita,electrorefining,,,,2500,,,partial,Se+Te products combined,,,,yes,yes,in_house,derived,S4009;S4002;S0014,B,Se+Te combined 273 t FY2024 / 269 FY2023 / 311 FY2022; slime plant 206 t/month x 12 = ~2500 t/y design
+R0008,Niihama/Toyo refinery,Sumitomo Metal Mining,Sumitomo Metal Mining,Japan,Niihama Ehime,electrorefining,,,,,,,partial,TeO2 powder,,,,yes,yes,in_house,reported,S4002,C,Hydromet flowsheet yields TeO2 powder of unspecified purity; volumes unknown
+R0009,Dowa refineries,Dowa Holdings,Dowa Metals & Mining,Japan,Kosaka,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,S0014,D,No Te evidence found this session
+R0010,Onsan smelter & refinery,LS MnM,LS MnM,Korea Republic of,Onsan Ulsan,electrorefining,,,,,,,refined_metal,Te granules 99.99%,50,,,yes,yes,in_house,reported,S4010;S4011;S4012,C,Te 50 t/y from secondary profile (capacity vs output unclear); Se capacity 680 t/y; Korea absent from USGS Te table
+R0011,Onsan refinery,Korea Zinc,Korea Zinc,Korea Republic of,Onsan Ulsan,,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched this session
+R0012,Guixi smelter,Jiangxi Copper,Jiangxi Copper,China,Guixi Jiangxi,electrorefining,,,,,,,refined_metal,Te,,148.17,2025,yes,yes,in_house,reported,S3030;S3031,A,Only audited plant-level Te output found globally
+R0013,Tongling refineries,Tongling Nonferrous,Tongling Nonferrous,China,Tongling Anhui,electrorefining,,,,,,,unknown,,,,,,,in_house,reported,S3051,C,2025 AR gives no Te tonnage
+R0014,Zijin copper smelters,Zijin Mining,Zijin Mining,China,various,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,S4037,C,2025 annual summary gives no Te figure
+R0015,Yunnan Copper refineries,Chinalco,Yunnan Copper,China,Kunming,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0016,Daye smelter,China Daye Nonferrous,Daye Nonferrous,China,Huangshi Hubei,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0017,Jinchuan copper refinery,Jinchuan Group,Jinchuan Group,China,Jinchang Gansu,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0018,Baiyin high-purity Te centre,CNMN / Baiyin Nonferrous,Baiyin Nonferrous,China,Baiyin Gansu,electrorefining,,,,,,,refined_metal,high-purity Te,,,,,,,reported,S3053,C,40 t cumulative only; annual output unknown
+R0019,Henan Yuguang (lead smelter),Henan Yuguang Gold & Lead,Henan Yuguang,China,Jiyuan Henan,,,,,,,,partial,Te,,,,,,,reported,S3052,C,other_byproduct (lead route); Te recorded without tonnage
+R0020,Zhuzhou Smelter,Zhuzhou Smelter Group,Zhuzhou Smelter,China,Zhuzhou Hunan,,,,,,,,unknown,,,,,,,,reported,S3055,C,Zinc/lead smelter; no Te tonnage
+R0021,Xiangguang copper,Shandong Xiangguang,Xiangguang,China,Yanggu Shandong,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched
+R0022,Dongying Fangyuan,Dongying Fangyuan,Fangyuan,China,Dongying Shandong,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched
+R0023,Vital Materials (specialist),Vital Materials,Vital Materials,China,Guangdong,,,,,,,,unknown,,,,,,,,reported,,D,Purchased-intermediate refiner; not verified this session
+R0024,Uralelektromed,UMMC,UMMC,Russian Federation,Verkhnyaya Pyshma,electrorefining,,,,,,,refined_metal,Te,,,,yes,yes,in_house,reported,S3032;S3033;S3034;S0001,C,Te section 2013; Russia 67 t (2025) not split by plant
+R0025,Kyshtym Copper Electrolyte Plant,Russian Copper Company,RCC,Russian Federation,Kyshtym,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0026,Norilsk copper refinery,Nornickel,Nornickel,Russian Federation,Norilsk,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0027,Almalyk MMC copper refinery,Almalyk MMC,AGMK,Uzbekistan,Almalyk,electrorefining,,,,,,,refined_metal,Te,50,18,2025,,,in_house,estimate,S3036;S3037;S0001,C,USGS country 18 t output / 50 t capacity attributed to sole Uzbek refinery (our attribution)
+R0028,Balkhash refinery,Kazakhmys,Kazakhmys Smelting,Kazakhstan,Balkhash,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced; Kazakhstan absent from USGS Te table
+R0029,Ronnskar smelter,Boliden,Boliden,Sweden,Skelleftehamn,electrorefining,,,,,,,unknown,,,,,,yes,in_house,reported,S3015;S4017,C,Te from Cu slimes not evidenced; Boliden reports Te only for Kankberg
+R0030,Kankberg mine / Boliden Area plant (non-refinery),Boliden,Boliden,Sweden,Boliden,,,,,,,,intermediate_only,Te concentrate (cement),,46,2024,,,,reported,S0001;S4017;S4018;S3007,A,Gold-Te ore not Cu slimes; sold mainly to China; 48 t 2025e (USGS)
+R0031,Harjavalta smelter / Pori refinery,Boliden,Boliden,Finland,Harjavalta / Pori,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,S0050,D,SCRREEN lists Finland as possible Te producer; unverified
+R0032,Hamburg smelter & refinery,Aurubis,Aurubis,Germany,Hamburg,electrorefining,,,,,1.5,,partial,Te (form undisclosed),,,,yes,yes,in_house,reported,S4015;S4016;S4002;S0050,B,Company cites Te production sites; Hamburg slime Te ~1.5% (S4002); excess Te to slag
+R0033,Olen refinery,Aurubis,Aurubis,Belgium,Olen,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0034,Pirdop smelter & refinery,Aurubis,Aurubis Bulgaria,Bulgaria,Pirdop,electrorefining,230,,,,,,unknown,,,,,,,unknown,reported,S4023;S4022,B,USGS attributes Bulgarian Te to Gorubso Kardzhali (not Pirdop)
+R0035,Hoboken precious metals refinery,Umicore,Umicore,Belgium,Hoboken,,,,,,,,refined_metal,Te metal,,,,yes,yes,,reported,S4013;S0050,B,Treats purchased anode slimes/residues; tonnage undisclosed
+R0036,Glogow / Legnica,KGHM,KGHM,Poland,Glogow,electrorefining,,,,,,,unknown,,,,,,yes,unknown,reported,S0050,D,SCRREEN: possibly very small Te in slimes
+R0037,Huelva smelter & refinery,Freeport-McMoRan,Atlantic Copper,Spain,Huelva,electrorefining,,,,,,,unknown,,,,,,,sold_third_party,reported,S4056,C,Markets precious metals in slimes (buyer undisclosed)
+R0038,Bor smelter & refinery,Zijin Mining,Serbia Zijin Copper,Serbia,Bor,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0039,PASAR Leyte,Glencore,PASAR,Philippines,Isabel Leyte,electrorefining,,,,,,,partial,Te (form unclear),,,,,,unknown,estimate,S0001,C,Inferred: Philippines = 14% of US Te imports 2021-24
+R0040,Birla Copper Dahej,Hindalco,Hindalco,India,Dahej Gujarat,electrorefining,,219,2021,,,,unknown,,,,,,yes,in_house,reported,S4019;S4020,B,R&D on Se/Te from effluent only; output FY2020-21
+R0041,Sterlite Copper Tuticorin,Vedanta,Vedanta,India,Thoothukudi,electrorefining,,,,,,,none,,,,,,,exported,reported,S4027;S4028,B,Closed; historically separated Cu2Te and exported slimes (UAE/Belgium)
+R0042,Kutch Copper,Adani,Kutch Copper,India,Mundra,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,S0076,B,Projected 504 t/y Cu2Te and 96 t/y Te by design (not production)
+R0043,Indian Copper Complex,Hindustan Copper,HCL,India,Ghatsila,electrorefining,,,,,,,none,,,,,,,exported,reported,S3054;S4028,B,No Te since 2004-05; slimes to South Korea (2015)
+R0044,PT Smelting Gresik,PT Smelting (Freeport majority),PT Smelting,Indonesia,Gresik,electrorefining,,,,2000,,,intermediate_only,Cu2Te,,,,,,sold_third_party,reported,S4029;S4030;S4031;S4054;S4004,D,~2000 t/y slimes historically to Japan; now to PTFI PMR; Cu2Te export per profile only
+R0045,Manyar smelter & PMR,PT Freeport Indonesia,PTFI,Indonesia,Gresik,electrorefining,,42.6,2025,1900,,,unknown,,,,,yes,yes,in_house,reported,S4004;S4005;S4043;S4048,B,PMR 6000 t/y slime capacity; 1900 t processed 2025; products omit Te
+R0046,Amman smelter,Amman Mineral,Amman Mineral,Indonesia,Sumbawa,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched
+R0047,Townsville refinery,Glencore,Glencore,Australia,Townsville,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0048,Olympic Dam refinery,BHP,BHP,Australia,Roxby Downs,both,,,,,,,unknown,,,,,,yes,in_house,reported,S4002,D,Cyanidation slime route (S4002); Te unknown
+R0049,Codelco refineries (Chuquicamata / Ventanas / Potrerillos),Codelco,Codelco,Chile,various,both,,,,,,,unknown,,,,,,yes,sold_third_party,reported,S4034;S4049;S4002,B,Slime revenue inside US$622m other products 2025; surplus slimes sold; Ventanas slime Au up to 11%
+R0050,ENAMI Paipote,ENAMI,ENAMI,Chile,Copiapo,,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched
+R0051,Ilo refinery,Southern Copper,Southern Peru,Peru,Ilo,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Se/Te not verified this session
+R0052,La Caridad refinery,Southern Copper,Mexicana de Cobre,Mexico,Nacozari,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not evidenced
+R0053,Palabora refinery,Palabora Copper,Palabora,South Africa,Phalaborwa,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,S0001,C,South Africa 5 t (USGS) not attributed to a plant
+R0054,Tsumeb smelter,Sinomine,Namibia Custom Smelters,Namibia,Tsumeb,,,,,,,,unknown,,,,,,,unknown,reported,S3041,D,Smelter; refinery and Te not evidenced
+R0055,DRC and Zambia refineries (aggregate),various,various,Democratic Republic of the Congo / Zambia,various,both,,,,,,,unknown,,,,,,,unknown,reported,S4001;S0002,C,DRC refined output 100% SX-EW (no slimes)
+R0056,Trail Operations,Teck,Teck,Canada,Trail BC,,,,,,,,unknown,,,,,,,unknown,reported,,D,Lead-zinc; not researched
+R0057,Copper Cliff,Vale,Vale Base Metals,Canada,Sudbury ON,electrorefining,,,,,,,unknown,,,,,,,unknown,reported,,D,Not researched

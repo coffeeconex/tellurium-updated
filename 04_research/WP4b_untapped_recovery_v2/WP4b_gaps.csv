@@ -1,0 +1,20 @@
+gap_id,wp,description,impact,workaround,status
+G004,WP4a;WP4b,Te content of slimes and recovery by plant,high,Process-route recoveries (Kaldo ~60; wet 70-75; ~30 production data) and implied capture at Daye/Jinguan/Southwest (S4203;S4205;S4237;S4242),partly_closed
+G005,WP4a;WP6,Cross-border slime/Cu2Te flows: new links RL4A01-RL4A11 (Codelco-PRM; PT Smelting; Atlantic Copper; Kamoa anodes; Amarillo; El Paso); still no tonnages,high,Customs HS 2804.50 / 2842.90 / 7112 by partner,partly_closed
+G401,WP4a;WP4b,Chinese plant output beyond Jiangxi,high,~230 t identified (Daye 34; Southwest 50; Jinlong ~88; Jinguan ~17-22; Hengbang ~40); ~420 t still unattributed,partly_closed
+G402,WP4a,Japan Te split,medium,No new data,open
+G403,WP4a,CCR Te conflict: RESOLVED - Glencore CCR operations page and 2024 DD report state Te is converted to TeO2 and shipped to customers (S4601;S4602); tonnage and purity still undisclosed,medium,R0005 amended to intermediate_only TeO2; within Canada total,closed
+G404,WP4a,"Aurubis and Umicore Te tonnage: still undisclosed after Environmental Reports 2024/2026, Annual Report 2025/26 and Umicore Te page; USGS lists Germany and Belgium only as may-have-produced; supply rows F4A-002/F4A-003 left blank",high,Aurubis IR question; EU CRM/JRC studies; German/Belgian customs 2804.50 exports,partly_closed
+G405,WP4a,Russia plant split,low,No new data,open
+G406,WP4a,LS MnM capacity vs output: no new plant data; USGS MCS 2026 gives no Korea figure (see G496),medium,Korean customs 2804.50 exports; company disclosure,open
+G407,WP4a,PASAR Te product: confirmed Cu2Te in 2024 (S4634); plant idle from Feb 2025 and sold Sep 2025; tonnage and buyer still unknown,low,Philippine customs; new owner disclosures,partly_closed
+G408,WP4a;WP4b,PTFI PMR Te circuit: PMR design yields and PTFI product page omit Te (S4620;S4621) - treated as no circuit; open only for a future addition,medium,FCX filings,partly_closed
+G409,WP4a;WP4b,Global slime volume,medium,Cross-checked top-down vs bottom-up (1700-2700 t Te),partly_closed
+G421,WP4b,Te assay of Grasberg/PTFI slimes,high,Porphyry 1-4% range,open
+G422,WP4b,Adani Kutch Te circuit: Te 96 t/y and Cu2Te 504 t/y gross traced to 2017 EIA design (S4619); company language aspirational; no production evidence,medium,Kutch Copper annual report; Gujarat PCB consent,partly_closed
+G423,WP4b,Hengbang Te ingot 39.6 vs 275.86 t/a,medium,Read full EIA,open
+G424,WP4b,Daye 2026 Te 36.2 vs 45 t,low,Use range,open
+G425,WP4b,Electrolytic copper forecast to 2035 by country,high,ICSG to 2027 + IEA 2035 gap as proxy,open
+G426,WP4b,"Candidates: NICICO (R0206/R0207, Te unknown), Mexicana de Cobre La Caridad (R0052, none), KAZ/Kazakhmys Zhezkazgan (R0205, unknown) and Kazzinc (R0204, Te concentrate) checked; Eti Bakir, Paranapanema, Maaden, Baiyin, Chifeng not reached",medium,"See G483, G465 and the China gap G489",partly_closed
+G427,WP4b,China refined 2025 conflict (NBS 13.64 vs ICBCS 14.7 vs USGS ~14.0 Mt),low,USGS used; growth indices only,open
+G428,WP4b,No ERC price-based curve,medium,Layer 3 is a qualitative screen; no price assumed,open

@@ -1,0 +1,25 @@
+gap_id,wp,description,impact,workaround,status
+G004,WP4a;WP4b;WP4c,Te content of slimes and recovery by plant,high,WP4c: route-yield benchmarks 24-75% compiled; plant assays missing | earlier: Process-route recoveries (Kaldo ~60; wet 70-75; ~30 production data) and implied capture at Daye/Jinguan/Southwest (S4203;S4205;S4237;S4242),partly_closed
+G032,WP1;WP4a;WP4c,Kennecott Te circuit capacity conflict (MYB 2021 10 t/y vs Rio Tinto 20 t/y) and actual output unknown,low,"WP4c: research cites Rio Tinto FY2021 20-F as ~10 t/y (unverified, G456), so the conflict may be within Rio Tinto filings; case uses 10-20 t/y range (WP1 prefers 20) | earlier: Rio Tinto annual reports; 5N Plus disclosures",open
+G033,WP1;WP7;WP4c,Volumes and prices in 5N Plus-First Solar supply agreements (4 Jun 2024; 5 Aug 2025) not disclosed,low,WP4c: relative volume changes only | earlier: 5N Plus MD&A and AIF; First Solar 10-K,open
+G306,WP3;WP4c,Redlinger et al. 2013 Te cost-supply curve thresholds,medium,WP4c: WP4c break-evens used instead | earlier: Obtain NREL/CSM report; current thresholds are illustrative,open
+G408,WP4a;WP4b;WP4c,PTFI PMR Te circuit: PMR design yields and PTFI product page omit Te (S4620;S4621) - treated as no circuit; open only for a future addition,medium,WP4c: Case 1 models a new circuit | earlier: FCX filings,partly_closed
+G421,WP4b;WP4c,Te assay of Grasberg/PTFI slimes,high,WP4c: 1-4% range used | earlier: Porphyry 1-4% range,open
+G422,WP4b;WP4c,Adani Kutch Te circuit: Te 96 t/y and Cu2Te 504 t/y gross traced to 2017 EIA design (S4619); company language aspirational; no production evidence,medium,WP4c: no new evidence | earlier: Kutch Copper annual report; Gujarat PCB consent,partly_closed
+G428,WP4b;WP4c,No ERC price-based curve,medium,WP4c: break-evens ~US$40/kg (China incremental) to ~US$80-120/kg (new non-China) | earlier: Layer 3 is a qualitative screen; no price assumed,partly_closed
+G491,WP4a;WP4c,Atlantic Copper Cu2Te tonnage and buyer not public; 2025 slime tonnage conflict (88 t press vs 816-939 t EMAS),medium,WP4c: not addressed | earlier: EMAS 2025 declaration; Spanish customs HS 2842.90/2804.50 exports,open
+G494,WP4a;WP4c,PRM Mejillones (Chile) Te circuit: design reportedly 20 t/y Te (secondary) but Te not among products PRM sells; possible flow to LS MnM Onsan unevidenced,medium,WP4c: design 20 t/y confirmed; 2023 due diligence lists no Te product | earlier: Chile SEIA environmental filings for PRM; LS MnM disclosures; Chilean customs,partly_closed
+G503,WP4a;WP4c,Hindalco Cu2Te pilot: whether commissioned after FY2022-23 not found,low,WP4c: IAR 2022-23: lab complete; pilot pending; no capex | earlier: Hindalco IAR 2023-24 to 2025-26,partly_closed
+G018,WP7;WP4c,Company filings (5N Plus Umicore Boliden Aurubis JX MMC Sumitomo MM LS MnM Vital Glencore Southern Copper Codelco Teck Nyrstar) not reviewed in WP0,medium,WP4c: First Solar 10-Ks and Rio Tinto 6-K reviewed | earlier: WP7 review,partly_closed
+G441,WP4c,No public opex for any Te circuit,high,bottom-up estimates (D),open
+G442,WP4c,No public Te payables in slime or Cu2Te contracts,high,payable 60-85% assumption,open
+G443,WP4c,Basel/national classification of slimes and Cu2Te not verified,medium,flagged qualitatively,open
+G444,WP4c,Current First Solar qualification duration,medium,6-18 month estimate,open
+G445,WP4c,PTFI PMR Te deportment and AMDAL requirements,high,configuration assumed,open
+G446,WP4c,Kennecott slime tonnage and Te assay,medium,cells blank,open
+G447,WP4c,Daye slime Te assay,medium,1-2% assumption,open
+G448,WP4c,PRM DIA update (Dec 2023) not readable,low,2013/2014 releases used,open
+G449,WP4c,Engineering firms' Te-circuit references not found,low,listed as unverified,open
+G454,WP4c,Energy/water per kg Te not extracted from LCA inventories,medium,qualitative only,open
+G455,WP4c,Whether Indonesia allows export of Cu2Te/TeO2,high,Case 1 assumes local refining,open
+G456,WP4c,Rio Tinto FY2021 20-F statement of ~10 t/y Kennecott Te (cited by the research) not verified; document located (S4448) but the passage was not found in the part read,low,Kennecott kept as 10-20 t/y capacity range; verify by searching the 20-F/A text for tellurium,open

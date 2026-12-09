@@ -1,0 +1,20 @@
+gap_id,wp,description,impact,workaround,status
+G004,WP4a;WP4b,Te content of slimes and recovery by plant,high,Process-route recoveries (Kaldo ~60; wet 70-75; ~30 production data) and implied capture at Daye/Jinguan/Southwest (S4203;S4205;S4237;S4242),partly_closed
+G005,WP4a;WP6,Cross-border slime/Cu2Te flows,medium,PT Smelting slimes now to Manyar PMR (S4219); Kennecott Cu2Te to 5N Plus confirmed (S4214); no tonnages,partly_closed
+G401,WP4a;WP4b,Chinese plant output beyond Jiangxi,high,~230 t identified (Daye 34; Southwest 50; Jinlong ~88; Jinguan ~17-22; Hengbang ~40); ~420 t still unattributed,partly_closed
+G402,WP4a,Japan Te split,medium,No new data,open
+G403,WP4a,CCR Te conflict,medium,1993 patent shows historic Te circuit (S4208); current status unresolved,open
+G404,WP4a,Aurubis/Umicore Te tonnage,medium,Aurubis confirms Te metal and TeO2 production (S4230); tonnage still undisclosed,partly_closed
+G405,WP4a,Russia plant split,low,No new data,open
+G406,WP4a,LS MnM capacity vs output,medium,No new data; Korea kept outside baseline,open
+G407,WP4a,PASAR Te product,low,No new data,open
+G408,WP4a;WP4b,PTFI PMR Te circuit,high,Restart confirmed (S4217); still no Te disclosure; modelled as possible,open
+G409,WP4a;WP4b,Global slime volume,medium,Cross-checked top-down vs bottom-up (1700-2700 t Te),partly_closed
+G421,WP4b,Te assay of Grasberg/PTFI slimes,high,Porphyry 1-4% range,open
+G422,WP4b,Adani Kutch Te circuit status,medium,Design-only figure (S0076),open
+G423,WP4b,Hengbang Te ingot 39.6 vs 275.86 t/a,medium,Read full EIA,open
+G424,WP4b,Daye 2026 Te 36.2 vs 45 t,low,Use range,open
+G425,WP4b,Electrolytic copper forecast to 2035 by country,high,ICSG to 2027 + IEA 2035 gap as proxy,open
+G426,WP4b,Candidates not checked (NICICO; Eti Bakır; Paranapanema; Mexicana de Cobre; KAZ; Ma'aden; Baiyin; Chifeng),medium,Excluded from list until evidence,open
+G427,WP4b,China refined 2025 conflict (NBS 13.64 vs ICBCS 14.7 vs USGS ~14.0 Mt),low,USGS used; growth indices only,open
+G428,WP4b,No ERC price-based curve,medium,Layer 3 is a qualitative screen; no price assumed,open

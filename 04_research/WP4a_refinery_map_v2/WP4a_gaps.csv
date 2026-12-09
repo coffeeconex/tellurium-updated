@@ -1,0 +1,14 @@
+gap_id,wp,description,impact,workaround,status
+G002,WP3;WP4a,US Te output (Cu2Te at Kennecott and Freeport El Paso) withheld by USGS; MCS 2026 confirms both produce Cu2Te and export it; El Paso capacity 410 kt and output 217.8 kt (2023) found; Kennecott capacity ~20 t/y; volumes and El Paso buyer still undisclosed,high,Slime model 1100 t/y El Paso slime x 1-4% Te; FOIA/NPRI; 5N Plus AIF,partly_closed
+G004,WP4a;WP4b,Te content of anode slimes and recovery rate by refinery; now have rates 5.0-5.3 kg/t (Nassar) and 5-10 kg/t; Te 0.14-22 wt%; Aurubis 1.5% / Amarillo 1.45%; plant recovery rates still missing,high,Nassar country model; S4002 Appendix table; S0050 recovery up to 90%,partly_closed
+G005,WP4a;WP6,Cross-border flows of slimes and Cu2Te; slimes classified 7112 (Indian order) with 2620 declared alternatively; Cu2Te likely 2842.90; PT Smelting ~2000 t/y to Japan; no official tonnages,high,Company disclosures; aggregator shipment data (grade D),partly_closed
+G014,WP4a,ICSG electrolytic vs SX-EW data; Factbook 2025 free download page located (https://icsg.org/download/2025-10-the-world-copper-factbook/) but not parsed; secondary SX-EW 17.4% refined (2024) and 79.6% mined via smelting (2023) used,medium,Parse Factbook PDF tables,partly_closed
+G401,WP4a,Plant-level Te output for Chinese refineries other than Jiangxi Copper (~650 t unattributed),high,Chinese annual reports 年报 碲; CNIA/Antaike free press,open
+G402,WP4a,Japan Te split: JX Se+Te combined 273 t; Sumitomo TeO2 volumes unknown,medium,METI/JOGMEC statistics; company IR,open
+G403,WP4a,Glencore CCR Te recovery conflict (company vs 2024 review),medium,CCR product list; NPRI; permits,open
+G404,WP4a,Aurubis and Umicore Te tonnage and product form undisclosed,medium,LCA reports; EU CRM studies,open
+G405,WP4a,Russia 67 t not split by plant (Uralelektromed / Kyshtym / Nornickel),medium,Russian company reports,open
+G406,WP4a,LS MnM 50 t/y unclear capacity vs output; Korea not in USGS table,medium,Korean customs 2804.50 exports; company disclosure,open
+G407,WP4a,PASAR Te product inferred only from US import shares,low,US Census import data by country HTS 2804.50.0020,open
+G408,WP4a,Freeport Manyar PMR Te circuit not disclosed,medium,FCX filings; Indonesian ESDM,open
+G409,WP4a,Global slime volume estimate (~120 kt) rests on literature rate and ICSG secondary share,medium,ICSG Factbook direct parse,open

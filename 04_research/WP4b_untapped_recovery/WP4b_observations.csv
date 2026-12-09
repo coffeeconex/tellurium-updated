@@ -1,0 +1,13 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O4201,WP4b,SLM,share of anode Te recovered,World,,,2018,actual,26,18,33,%,contained,,,reported,S0017,results,B,source estimate (95% CI)
+O4202,WP4b,SLM,anode Te reporting to slimes,World,,,2018,actual,98,,,%,contained,,,reported,S0017,methods,B,>98%
+O4203,WP4b,TRC,Te recovery Kaldo / semi-wet / full-wet / combined,China,China,China,2025,actual,60,40,75,%,contained,,,reported,S4203,,C,Kaldo ~60; semi-wet >70; full-wet ~75; combined ~40
+O4204,WP4b,TRC,slime-to-Te-slag recovery (production data),China,China,China,,actual,30,,,%,contained,Te slag,,reported,S4205,intro,B,10-30% lost in pretreatment
+O4205,WP4b,SLM,Te in Cu2Te slag,Jinlong Copper,China,China,2023,actual,38.85,,,%,gross,Cu2Te,,reported,S4207,Table 1,B,Cu 37.65%
+O4206,WP4b,REF,Te output,China Daye,China,China,2025,actual,34.27,,,t,contained,Te,,reported,S4237,,C,2026 target 36.2
+O4207,WP4b,INT,Cu2Te design output,Tongling Jinguan,China,China,,actual,43.84,,,t/y,gross,Cu2Te,,reported,S4242,,B,slime 5000 t/y
+O4208,WP4b,SLM,global contained Te in slimes,World,,,2025,base,2100,1700,2700,t,contained,,,estimate,S0017;S0002,,D,Layer 1
+O4209,WP4b,TRC,global technically recoverable Te,World,,,2025,base,1600,1000,2400,t,contained,,,estimate,S0017;S4203,,D,Layer 2
+O4210,WP4b,ERC,commercially accessible untapped Te,World,,,2025,base,300,50,800,t,contained,,,estimate,S0017;S0001,,D,Layer 3; price not modelled
+O4211,WP4b,TRC,PTFI contained Te at full rates,PTFI,Indonesia,Other Asia,2028,base,80,40,170,t,contained,,,estimate,S4217,,D,800 kt x 5.0-5.3 kg/t x 1-4%
+O4212,WP4b,TRC,doré slag loss of leached-slime Te (LCA assumption),Generic,,,2026,actual,92,,,%,contained,,,reported,S4204,,B,author assumption

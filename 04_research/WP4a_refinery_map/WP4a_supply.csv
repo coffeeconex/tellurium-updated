@@ -1,0 +1,12 @@
+year,scenario,supply_source,country,region,asset_id,capacity_t,output_t,probability_class,value_type,source_ids,confidence,notes
+2025,actual,cu_refinery_existing,China,China,R0012,,148,operating,reported,S3030,A,Jiangxi Copper audited Te output 148.17 t
+2025,actual,cu_refinery_existing,China,China,,,650,operating,derived,S0001;S3030,C,Unattributed China = 800 (USGS) - 148; may include non-copper sources
+2025,actual,cu_refinery_existing,Japan,Japan,,43,61,operating,derived,S0001,A,Japan excl. R0006: capacity = USGS 75 - 32 (R0006); output_t = USGS country total 61 (cannot be split; R0006 output not listed separately)
+2025,actual,cu_refinery_existing,Japan,Japan,R0006,32,,operating,reported,S0014,A,Mitsubishi Materials Onahama Te refinery capacity 32 t/y (USGS Japan page 2024 MYB); output not disclosed and sits inside the Japan remainder row
+2025,actual,cu_refinery_existing,United States of America,North America,R0001,20,,operating,reported,S0068;S0001,B,Cu2Te capacity; output withheld
+2025,actual,cu_refinery_existing,United States of America,North America,R0002,,,operating,reported,S4003;S0001,B,Cu2Te producer; volume withheld
+2025,actual,cu_refinery_existing,Korea Republic of,South Korea,R0010,50,,operating,reported,S4011;S4010,C,Capacity vs output unclear
+2025,actual,cu_refinery_existing,Russian Federation,Russia & CIS,,80,67,operating,reported,S0001,A,USGS country total; plant split unknown (R0024 Uralelektromed main known plant; not listed separately)
+2025,actual,cu_refinery_existing,Uzbekistan,Russia & CIS,R0027,50,18,operating,estimate,S0001;S3036,C,Country total attributed to Almalyk
+2025,actual,cu_refinery_existing,Canada,North America,R0004,30,28,operating,reported,S0001,B,USGS Canada country total attributed to 5N Plus; likely refining of imported US Cu2Te (R0001/R0002 capacity rows carry no output so no output double count)
+2025,actual,cu_refinery_existing,South Africa,Africa,,10,5,operating,reported,S0001,A,Plant not identified

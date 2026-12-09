@@ -1,0 +1,31 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O4001,WP4a,CON,mine_production,World,World,,2025,actual,23000,,,kt Cu,,Cu in concentrate + SX-EW,,reported,S0002,Copper chapter world table,A,Copper context row
+O4002,WP4a,CON,mine_production,Chile,Chile,Latin America,2025,actual,5300,,,kt Cu,,mine,,reported,S0002,Copper chapter,A,
+O4003,WP4a,CON,mine_production,Democratic Republic of the Congo,Democratic Republic of the Congo,Africa,2025,actual,3200,,,kt Cu,,mine,,reported,S0002,Copper chapter,A,
+O4004,WP4a,CON,mine_production,Peru,Peru,Latin America,2025,actual,2700,,,kt Cu,,mine,,reported,S0002,Copper chapter,A,
+O4005,WP4a,CON,mine_production,China,China,China,2025,actual,1800,,,kt Cu,,mine,,reported,S0002,Copper chapter,A,
+O4006,WP4a,SLM,refinery_production,World,World,,2025,actual,29000,,,kt Cu,,refined cathode,,reported,S0002,Copper chapter,A,Includes SX-EW and secondary
+O4007,WP4a,SLM,refinery_production,China,China,China,2025,actual,14000,,,kt Cu,,refined cathode,,reported,S0002,Copper chapter,A,48% of world
+O4008,WP4a,SLM,refinery_production,Japan,Japan,Japan,2025,actual,1400,,,kt Cu,,refined cathode,,reported,S0002,Copper chapter,A,
+O4009,WP4a,SLM,sxew_share_refined,World,World,,2024,actual,17.4,,,%,,SX-EW cathode,,reported,S4001,ICSG cited,C,Secondary citing ICSG Factbook 2025
+O4010,WP4a,SLM,smelt_ER_share_mined,World,World,,2023,actual,79.6,,,%,,electrorefined,,reported,S4002,Section 1,B,SX-EW ~20.4% of mine output
+O4011,WP4a,SLM,refining_capacity,World,World,,2024,actual,32600,,,kt Cu,,refined,,reported,S4044,,C,Utilisation 84.3%
+O4012,WP4a,SLM,electrolytic_cathode,World,World,,2024,actual,23000,22000,23000,kt Cu,,electrorefined cathode,,derived,S0002;S4001,,D,27600 x (1-0.174)
+O4013,WP4a,SLM,slime_generation_rate,World,World,,2018,actual,5.2,5.0,5.3,kg slime/t anode,,anode slime,,reported,S0017,Results,B,Refinery range 0.7-28
+O4014,WP4a,SLM,anode_slime_volume,World,World,,2024,estimate,120000,115000,122000,t slime,,anode slime,,estimate,S0017;S0002;S4001,,D,23000 kt x 5.0-5.3 kg/t
+O4015,WP4a,SLM,anode_slime_volume,China,China,China,2025,estimate,72000,70000,74000,t slime,,anode slime,,estimate,S0002;S0017,,D,Assumes negligible SX-EW in China
+O4016,WP4a,SLM,te_in_slimes,World,World,,2018,actual,1930,,,t,contained,anode slime,,reported,S0017,,B,~26% recovered
+O4017,WP4a,SLM,te_in_slime_pct,Range,World,,2024,actual,,0.14,22,wt%,contained,anode slime,,reported,S4002,Section 2.1,B,>100 smelters
+O4018,WP4a,SLM,slime_export,PT Smelting,Indonesia,Other Asia,2016,actual,2000,,2149,t/y slime,,anode slime,,reported,S4030;S4029;S4031,,C,To Japan; quota 2149 t
+O4019,WP4a,SLM,slime_processed,PTFI PMR,Indonesia,Other Asia,2025,actual,1900,,,t slime,,anode slime,,reported,S4004,,B,Capacity 6000 t/y
+O4020,WP4a,SLM,slime_plant_capacity,Saganoseki,Japan,Japan,2024,actual,2500,,,t/y slime,,anode slime,,derived,S4002,Section 3.2,C,206 t/month x 12
+O4021,WP4a,INT,te_output,Kankberg,Sweden,Europe,2024,actual,46,,,t,contained,Te concentrate,,reported,S0001,Te table,A,Non-copper source
+O4022,WP4a,REF,te_production,Japan,Japan,Japan,2024,actual,70,61,72,t,contained,refined Te,,reported,S0014;S0001;S4045,,A,USGS Japan series 65-72 t 2020-24
+O4023,WP4a,REF,se_te_output,JX Saganoseki,Japan,Japan,2024,actual,273,,,t,,Se+Te combined,,reported,S4009,ESG data,B,FY2024; Te share unknown
+O4024,WP4a,REF,te_production,Bulgaria,Bulgaria,Europe,2019,actual,2.9,2.9,5.1,t,contained,refined Te,,reported,S4022,Table 1,A,Gorubso Kardzhali lead-zinc
+O4025,WP4a,SLM,us_electrolytic_vs_ew,United States of America,United States of America,North America,2024,actual,423,,,kt Cu,,electrolytic cathode,,reported,S4036,Table 4,A,Electrowon 459 kt
+O4026,WP4a,INT,cu2te_assay,Mitsubishi patent,Japan,Japan,1992,actual,52.5,52,53,wt%,contained,Cu2Te,,reported,S4039,Examples,C,Use over stoichiometric 50.1%
+O4027,WP4a,INT,intermediate_grade,EU factsheet,World,,2023,actual,,10,70,wt%,contained,crude TeO2/Cu2Te/concentrate,,reported,S0050,,C,TeO2 ~70; Cu2Te 20-45; conc ~10
+O4028,WP4a,REF,te_cumulative,Baiyin,China,China,2025,actual,40,,,t,contained,high-purity Te,,reported,S3053,,C,Cumulative not annual
+O4029,WP4a,INT,te_design_capacity,Adani Kutch,India,India,2019,actual,96,,,t/y,contained,refined Te,,reported,S0076,,B,Design projection only (not production); Cu2Te 504 t/y
+O4030,WP4a,SLM,slime_volume,El Paso,United States of America,North America,2023,estimate,1100,1090,1150,t slime,,anode slime,,estimate,S4003;S0017,,D,217.8 kt x 5.0-5.3 kg/t

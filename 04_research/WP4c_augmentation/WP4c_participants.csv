@@ -1,0 +1,13 @@
+company_id,name,hq_country,roles,assets,te_activity,est_te_volume_t,listed_exchange,status,source_ids,notes
+C4401,Metso Oyj,Finland,technology_provider;engineering,Kaldo TBRC; PMR technology,slime smelting; Hindalco PMR order Oct 2024,,Nasdaq Helsinki,active,S4410;S4411,no Te circuit reference
+C4402,Chiyoda Corporation,Japan,engineering,PTFI Gresik PMR,PMR EPC; no Te circuit,,Tokyo,active,S4441,
+C4403,Planta Recuperadora de Metales SpA,Chile,te_refiner,R0208 Mejillones,design 20 t/y Te; no Te product evidenced,,,operating,S4429;S4430;S4431,LS MnM 66%/Codelco 34%
+C4404,Jinlong Copper Co.,China,cu_refiner;te_refiner,R0102 Te-rich slag line,~81.5 t/y refined Te design (May 2025),,,permitted,S4417,capacity not production
+C4405,Chifeng Yunnan Copper Nonferrous Metals,China,smelter;cu_refiner,Cu2Te line,16.84 t/y crude TeO2,,,EIA notice Feb 2026,S4416,
+C4406,Baiyin Nonferrous Group,China,smelter;te_refiner,high-purity Te centre,50 t/y 4N line; trial May 2024,,Shanghai,operating,S3053,~40 t by early 2025
+C4407,Shimian Kuoshan New Material Technology,China,te_refiner,refined Te plant,100 t/y phase 1,,,permitted 2018,S4434,
+C4408,Yongxing Hesheng Environmental Technology,China,recycler;te_refiner,Te line,80 t/y + 10 t/y high-purity planned,,,EIA notice 2025,S4435,
+C4409,Hunan Jinrun Tellurium,China,recycler;te_refiner,Te wet system,accepted Te hydromet system,,,operating,S4445,
+C4410,Central South University,China,technology_provider,research,vacuum distillation for Southwest Copper,,,active,S4438,
+C4411,CSIR-IMMT,India,technology_provider,research,hydromet Te patent; Hindalco work,,,active,S4616;S4614,
+C4412,Missouri University of Science and Technology,United States,technology_provider,research,Te LCA,,,active,S4204,
