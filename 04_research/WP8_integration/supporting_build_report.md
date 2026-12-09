@@ -1,0 +1,39 @@
+# WP8 build report
+
+- Demand: 271 rows from 04_research/WP2_demand_v3/supporting_demand_annual.csv
+- Demand values withheld (no source in WP2): other_emerging, phase_change_memory; 4 t in 2025 - coverage stays partial until sourced
+- Supply: 374 rows (15 WP1 history rows; 11 pre-2025 candidate mine/refinery rows dropped as inside the USGS world total)
+- D01 fill supply asset_id=M0001 years=2026-2035 scenarios=low;base;high: 27 rows
+- D02 exclude supply probability_class=speculative years=all scenarios=all: 48 rows
+- D03 add supply =F8-CRUCIBLE years=2030-2035 scenarios=high: 6 rows
+- D04 copy_scenario supply =base years=all scenarios=stress_low_scrap_recovery: 200 rows
+- D05 scale supply flow_id=F5-001 years=2026-2035 scenarios=stress_low_scrap_recovery: 10 rows
+- D06 copy_scenario supply =base years=all scenarios=stress_low_cdte_intensity: 200 rows
+- D07 scale demand application=cdte_pv years=2026-2035 scenarios=stress_low_cdte_intensity: 19 rows
+- D08 copy_scenario supply =base years=all scenarios=stress_crucible_full: 200 rows
+- D09 add supply =F8-CRUCIBLE years=2030-2035 scenarios=stress_crucible_full: 6 rows
+
+| year | scenario | demand_t | supply_t | coverage D/S |
+|---|---|---|---|---|
+| 2015 | actual |  | 411 | unknown/partial |
+| 2020 | actual |  | 814 | unknown/partial |
+| 2024 | actual | 1304 | 1157 | partial/partial |
+| 2025 | actual | 1317 | 1204.4 | partial/partial |
+| 2026 | base | 1368.4 | 1208.4 | partial/partial |
+| 2026 | high | 1494.7 | 1275.9 | partial/partial |
+| 2026 | low | 1270.9 | 1141.4 | partial/partial |
+| 2026 | stress_crucible_full | 1368.4 | 1208.4 | partial/partial |
+| 2026 | stress_low_cdte_intensity | 1036.4 | 1208.4 | partial/partial |
+| 2026 | stress_low_scrap_recovery | 1368.4 | 1174.65 | partial/partial |
+| 2030 | base | 1420 | 1409.2 | partial/partial |
+| 2030 | high | 2197 | 1754.2 | partial/partial |
+| 2030 | low | 1029 | 1091.4 | partial/partial |
+| 2030 | stress_crucible_full | 1420 | 1519.2 | partial/partial |
+| 2030 | stress_low_cdte_intensity | 1087.99 | 1409.2 | partial/partial |
+| 2030 | stress_low_scrap_recovery | 1420 | 1379.2 | partial/partial |
+| 2035 | base | 1346 | 1582.1 | partial/partial |
+| 2035 | high | 2698 | 2031.4 | partial/partial |
+| 2035 | low | 757 | 1004 | partial/partial |
+| 2035 | stress_crucible_full | 1346 | 1692.1 | partial/partial |
+| 2035 | stress_low_cdte_intensity | 1064.95 | 1582.1 | partial/partial |
+| 2035 | stress_low_scrap_recovery | 1346 | 1559.6 | partial/partial |

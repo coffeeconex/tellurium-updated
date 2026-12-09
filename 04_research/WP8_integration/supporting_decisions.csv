@@ -1,0 +1,10 @@
+rule_id,action,side,match_field,match_value,years,scenarios,value,set_field,set_value,value_type,source_ids,confidence,notes
+D01,fill,supply,asset_id,M0001,2026-2035,low;base;high,carry,,,assumption,S3010,D,"Kankberg: carry latest value in scenario (else base, else 2025 actual 48.4 t) until WP3 mine-life evidence or gap-fill G-Kankberg replaces it"
+D02,exclude,supply,probability_class,speculative,all,all,,,,,,,"Speculative supply never enters low/base/high; use a stress case if needed"
+D03,add,supply,,F8-CRUCIBLE,2030-2035,high,55,supply_source=cu_refinery_new_circuit;country=United States of America;region=North America;probability_class=possible;access=unknown,,assumption,S7001,D,"Korea Zinc Crucible: announced 110 t/yr from 2030, risked at 50% and in high only (WP7 recommendation 2; SC-08). Not base supply"
+D04,copy_scenario,supply,,base,all,stress_low_scrap_recovery,,,,,,,"Stress: First Solar new-scrap recovery 0.65 instead of base 0.80 (SC-06)"
+D05,scale,supply,flow_id,F5-001,2026-2035,stress_low_scrap_recovery,0.8125,,,assumption,S5001,D,"0.65/0.80 applied to the captive new-scrap loop"
+D06,copy_scenario,supply,,base,all,stress_low_cdte_intensity,,,,,,,"Stress: CdTe intensity at the low published value (G708)"
+D07,scale,demand,application,cdte_pv,2026-2035,stress_low_cdte_intensity,0.667,,,assumption,S7020,D,"40 t/GW instead of WP2's 60 t/GW gross (G708 range 38-60 t/GW)"
+D08,copy_scenario,supply,,base,all,stress_crucible_full,,,,,,,"Stress: Crucible at full announced 110 t/yr from 2030 in base"
+D09,add,supply,,F8-CRUCIBLE,2030-2035,stress_crucible_full,110,supply_source=cu_refinery_new_circuit;country=United States of America;region=North America;probability_class=possible;access=unknown,,assumption,S7001,D,"Announced capacity, unrisked: upper bound only"
