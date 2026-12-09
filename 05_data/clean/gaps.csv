@@ -190,15 +190,15 @@ G522,WP5,"FS India capacity conflict (9,514 vs 21,900 t/yr)",low,"Prefer newer 2
 G601,WP6,Te lines in 2026 catalogue; technology catalogue,medium,Read S6004,open
 G602,WP6,Full texts of 2025 Nos. 55-58 and 61-62,medium,Exclusion inferred (S6005),open
 G603,WP6,Licence approval rates and exporter whitelist,high,USGS 45-day estimate,open
-G604,WP6,Japan; Korea; China 2016 plan; Russia; Central Asia; Africa; LatAm; AD/CVD; NZIA; ALMM,high,Marked unclear. Japan/Korea refiners per WP4a R0006-R0010; Korea cross-ref WP4a G496/G406. Japan/Korea refiners in WP4a R0006-R0010; Korea see G496/G406,open
+G604,WP6,Japan; Korea; China 2016 plan; Russia; Central Asia; Africa; LatAm; AD/CVD; NZIA; ALMM,high,"Marked unclear. Japan/Korea refiners in WP4a R0006-R0010; Korea see G496/G406. No WP6_policy.csv rows until instruments are sourced (placeholder rows for Japan, Korea and Russia removed 2026-12-09)",open
 G605,WP6,EU Strategic Projects; RESourceEU; joint purchasing,medium,Low prior,open
-G606,WP6,Basel/OECD/EU WSR codes for slimes,high,Linked to G005. Same scope as G443 (WP4c); also G005,open
+G606,WP6,Basel/OECD/EU WSR codes for slimes,high,Linked to G005. Same scope as G443 (WP4c),open
 G607,WP6,OELs; REACH/CLP; RoHS; WEEE; India; China PV recycling,medium,Brief values flagged,open
 G608,WP6,Section 232 polysilicon coverage of CdTe modules,high,Check Proclamation annexes,open
 G609,WP6,Section 232 critical minerals outcome after 180 days,medium,Duty-free assumed,open
-G610,WP6,Te in NDS or Project Vault,medium,Base case 0 t. WP1: USGS says NDS holds no Te (S0001; S0071); cross-ref WP1 G010/G031. NDS holds no Te per USGS (S0001); see G010 and G031,open
+G610,WP6,Te in NDS or Project Vault,medium,Base case 0 t. USGS says the NDS holds no Te (S0001; S0071); see G010 and G031,open
 G611,WP6,Final FEOC/PFE guidance,high,Expected late 2026/early 2027,open
-G612,WP6,Conflicting China 4N price series,low,Prefer S0030. Cross-ref WP1 G007. See G007 (WP1 price history),partly_closed
+G612,WP6,Conflicting China 4N price series,low,Prefer S0030. See G007 (WP1 price history),partly_closed
 G613,WP6,2024 CdTe export conflict; Te-content check; 2025 total,medium,Closed in WP6 v2: 2024 tonnage settled by WP1 (1214.668 t preferred); 2025 full year tracked in G022; Te-content interpretation follows WP1 scope explanation (G016),closed
 G614,WP6,Customs enforcement statistics unverified,low,Not used,open
 G615,WP6,Canada/Australia incentive eligibility,medium,Listed status only,open
