@@ -1,0 +1,50 @@
+country,counted_in_2025_supply,assessed,what_was_checked,result,refinery_ids,gap_ids
+Argentina,no,no,not reached in this pass,not assessed,,G461
+Armenia,no,no,not reached in this pass,not assessed,,G462
+Australia,no,no,not reached in this pass,not assessed,,G463
+Austria,no,no,not reached in this pass,not assessed,,G464
+Belgium,no,yes,Umicore Te page; Hageluken 2006; SCRREEN2 factsheet; IBM 2022 trade table; Aurubis Environmental Report 2026,Umicore Hoboken refined Te confirmed (tonnage not public); Aurubis Olen Te status not found,R0035;R0033,G404
+Brazil,no,no,not reached,not assessed,,G465
+Bulgaria,no,partly,USGS MCS 2026 production table; IBM 2022 (BGS) table; Aurubis Annual Report 2025/26,USGS 1 t Te 2024 and 2025 (capacity 5 t); plant attribution conflicting,R0034,G490
+Canada,yes,partly,Glencore CCR pages and 2022/2024 DD reports; Teck 2024 annual report and MD&A,CCR produces TeO2 (conflict resolved); Trail Te status not disclosed; within country total,R0005;R0056;R0211,G403
+Chile,no,partly,Codelco Chuquicamata page; Reporte Minero and Energiminas Jan 2026; El Ciudadano,Codelco slimes tolled at PRM Mejillones; PRM Te status unknown; Altonorte/Chagres/Paipote not found,R0049;R0208,G494;G502
+China,yes,no,USGS MCS 2026 only (province audit not reached),not re-audited; within country total,R0012-R0023;R0101-R0105,G489
+DR Congo,no,partly,Ivanhoe and Kamoa Copper pages; Ivanhoe Q2 2025 release; sulphuric-acid.com; Lobito Corridor profile,Kamoa-Kakula anode smelter (no slimes) and Lualaba blister smelter added; anode destinations unknown,R0201;R0202;R0055,G493;G498
+Finland,no,no,not reached in this pass,not assessed,,G466
+Georgia,no,no,not reached in this pass,not assessed,,G467
+Germany,no,yes,Aurubis product pages; Environmental Reports 2022/2024/2026; Annual Report 2025/26,Aurubis Hamburg Te metal and TeO2 confirmed; tonnage not public; Lunen Te not documented,R0032,G404
+India,no,yes,IBM yearbooks 2012/2013/2021/2022; Hindalco web and IAR 2022-23; CSIR-IMMT; Adani pages; MoEFCC EC file,Hindalco no commercial Te (pilot planned); Adani design figures only; HCL none since 2004-05,R0040;R0042;R0043,G503;G422
+Indonesia,no,partly,FCX Indonesia page; PTFI products page; Indonesia Miner; Industry.co.id,PTFI PMR and PT Smelting no Te product; Amman PMR not re-researched,R0044;R0045;R0046,G408;G500
+Iran,no,partly,Int J Engineering slime characterisation; J Sustainable Metallurgy 2021 (Sarcheshmeh R&D),Te in slimes and R&D only; no product,R0206;R0207,G499
+Italy,no,no,not reached in this pass,not assessed,,G468
+Japan,yes,no,not re-audited,within country total,R0006-R0009,G402
+Kazakhstan,no,partly,Kazzinc product and site pages; USGS MYB 2008 and 2020-21,Kazzinc Te status unknown (inconsistent listing; USGS 2020-21 unknown); Zhezkazgan added Te unknown; Balkhash no new evidence,R0204;R0205;R0028,G492
+Laos,no,no,not reached in this pass,not assessed,,G469
+Mexico,no,yes,SCC 10-K FY2025; Penoles metals page; USGS MYB 2018,La Caridad no Te; Met-Mex no Te; Amarillo material exported to Mexico in 2018 (recipient unknown),R0052;R0209,G495
+Mongolia,no,no,not reached in this pass,not assessed,,G470
+Myanmar,no,no,not reached in this pass,not assessed,,G471
+Namibia,no,no,not reached in this pass,not assessed,,G472
+North Korea,no,no,not reached in this pass,not assessed,,G473
+Norway,no,no,not reached in this pass,not assessed,,G474
+Oman,no,no,not reached in this pass,not assessed,,G475
+Papua New Guinea,no,no,not reached in this pass,not assessed,,G476
+Peru,no,partly,SCC 10-K FY2025/2022/2018,Ilo no Te; Toquepala SX-EW; La Oroya not researched,R0051;R0210,G501
+Philippines,no,yes,Glencore PASAR 2024 DD report; Glencore FY2025 production report; Engineering News; USGS MCS 2026 import shares,PASAR Cu2Te 2024; idle from Feb 2025; sold Sep 2025,R0039,G407
+Poland,no,yes,KGHM Management Board report 2025; investor presentation May 2026,No Te (PM plant products Ag Au Pt-Pd Se),R0036,
+Russia,yes,no,not re-audited,within country total,R0024-R0026,G405
+Saudi Arabia,no,no,not reached in this pass,not assessed,,G477
+Serbia,no,no,not reached in this pass,not assessed,,G478
+Slovakia,no,no,not reached in this pass,not assessed,,G479
+South Africa,yes,no,not reached in this pass,not assessed,,G488
+South Korea,yes,partly,USGS MCS 2026 footnote 8,USGS gives no Korea figure,R0010;R0011,G406;G496
+Spain,no,yes,Atlantic Copper web pages; EMAS 2023 and 2024; Interempresas; 2025 results release,Cu2Te producer (tonnage not public),R0037,G491
+Sweden,yes,no,not reached in this pass,not assessed,,G480
+Taiwan,no,no,not reached in this pass,not assessed,,G481
+Thailand,no,no,not reached in this pass,not assessed,,G482
+Turkey,no,no,not reached in this pass,not assessed,,G483
+United Arab Emirates,no,no,not reached in this pass,not assessed,,G484
+United States,yes,partly,USGS MCS 2026; USGS MYB 2018,Two refineries produce Cu2Te (withheld); Amarillo status conflict,R0001;R0002;R0003,G495
+Uzbekistan,yes,no,not reached in this pass,not assessed,,G485
+Vietnam,no,no,not reached in this pass,not assessed,,G486
+Zambia,no,partly,Mopani refinery page; SAIMM 2018 paper; Wikipedia list,Mopani Mufulira electrorefinery added (Te unknown); other smelters not reached,R0203;R0055,G497
+Zimbabwe,no,no,not reached in this pass,not assessed,,G487

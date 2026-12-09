@@ -1,0 +1,11 @@
+year,intensity_t_per_gw,low,high,basis,module_eff_pct,absorber_um,value_type,source_ids,confidence,notes
+2008,100,,,gross feedstock,,,reported,S2016,C,Fthenakis 2009 via Marwede
+2010,91,,,consumption (basis not stated),,,reported,S0076,B,Zweibel 2010 via USGS; used by USGS until 2019
+2010,60,,,content in module,11.7,2,reported,S2016,B,
+2010,,82,187,gross feedstock (scenarios),11.3,2-3,reported,S2016,B,utilisation 55-75%
+2021,37.7,,,content (Series 6),,,reported,S2017,C,abstract only
+2024,49,,,content in module,19,3,reported,S2014,B,no Se alloying assumed
+2024,60,,,gross first-use (implied),,,derived,S0035;S2010;S2014,D,Vital x 73% / 15.8 GW
+2025,60,50,70,gross first-use (WP2 choice),~19-20,~2.5-3,assumption,S2014;S0035,D,before crediting in-house scrap recycling
+2030,50,44,56,gross first-use (base; low-demand; high-demand paths),~20.5-21,~2-2.5,assumption,S2014,D,-3.5%/yr base; -6% low; -1.5% high
+2035,42,32,52,gross first-use,~21-22,~1.5-2,assumption,S2014,D,"Sartor aggressive case (1.2 um, 23%) would imply ~16 t/GW content - not used"

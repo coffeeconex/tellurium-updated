@@ -1,0 +1,4 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O3001,WP3,CON,Te production in concentrate,Kankberg,Sweden,Europe,2025,actual,48.4,,,t,contained,Te concentrate (oxide cement),,reported,S3010,Boliden Area production table,A,
+O3002,WP3,ORE,Head grade lifetime average,Kankberg,Sweden,Europe,2024,actual,164,,,g/t,contained,ore,,reported,S3002,section 3,A,Lifetime to end-2024 (5.26 Mt)
+O3003,WP3,ORE,Implied mine-to-concentrate recovery,Kankberg,Sweden,Europe,2018,actual,52,,,%,contained,,,derived,S3006;S3008,,D,44.641 t / (0.457 Mt x 188.3 g/t)

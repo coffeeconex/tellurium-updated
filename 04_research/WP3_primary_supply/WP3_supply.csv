@@ -1,0 +1,19 @@
+year,scenario,supply_source,country,region,asset_id,capacity_t,output_t,probability_class,value_type,source_ids,confidence,notes
+2012,actual,mine_primary,Sweden,Europe,M0001,,6.8,operating,reported,S3008,A,Te in concentrate; start-up year
+2013,actual,mine_primary,Sweden,Europe,M0001,,24.5,operating,reported,S3008,A,
+2014,actual,mine_primary,Sweden,Europe,M0001,,30.9,operating,reported,S3009,A,
+2015,actual,mine_primary,Sweden,Europe,M0001,,33.0,operating,reported,S3008,A,
+2016,actual,mine_primary,Sweden,Europe,M0001,,38.7,operating,reported,S3008,A,
+2017,actual,mine_primary,Sweden,Europe,M0001,,35.0,operating,reported,S3008;S3016,A,
+2018,actual,mine_primary,Sweden,Europe,M0001,,44.6,operating,reported,S3008;S3016,A,
+2019,actual,mine_primary,Sweden,Europe,M0001,,41.0,operating,reported,S3008,A,
+2023,actual,mine_primary,Sweden,Europe,M0001,,35.5,operating,reported,S3011,A,
+2024,actual,mine_primary,Sweden,Europe,M0001,,45.8,operating,reported,S3010;S3011,A,
+2025,actual,mine_primary,Sweden,Europe,M0001,,48.4,operating,reported,S3010;S0001,A,USGS 48 t concurs
+2014,actual,mine_primary,China,China,M0002,,20,operating,estimate,S3001,D,Dashuigou+Majiagou 10-30 t/y (Anderson 2015 via USGS); midpoint; >5 yr old
+2030,base,mine_primary,Sweden,Europe,M0001,,45,operating,estimate,S3010;S3013,D,Method: 2023-25 average ~43 t; reserves to 2036
+2035,base,mine_primary,Sweden,Europe,M0001,,40,operating,estimate,S3013;S3014,D,End-of-life taper assumed
+2035,low,mine_primary,Sweden,Europe,M0001,,0,operating,assumption,S3004,D,If Kankberg closes on the earlier 2031 forecast
+2030,base,mine_primary,China,China,M0002,40,,probable,derived,S3027;S3001,D,"capacity = 2,000 t ore/y x ~2% Te; output unknown, not production"
+2030,base,mine_primary,Canada,North America,M0004,,,speculative,reported,S3017,B,No source states Te capacity/output
+2035,base,mine_primary,China,China,M0003,,,speculative,reported,S3024;S3026,C,Mining licence lapsed; exploration only

@@ -1,0 +1,16 @@
+Stage,Source (ID),Publisher,Years,Countries,Units / Te basis,Grade
+RES,MCS reserves tables (S0003–S0011),USGS,to 2024 (dropped in MCS 2026),"~8 countries + ""other""","t contained; Te in copper reserves, assuming more than half of the Te in anodes is recoverable; China and Sweden are reported Te reserves","A (method), D as a resource estimate"
+RES,NI 43-101 / JORC Te projects,companies,,not reviewed in WP0,,gap
+ORE/CON,"none systematic; Sweden ""tellurium concentrate"" in USGS/BGS (S0012, S0019)","USGS, BGS",2013–2025,Sweden only,t contained,A
+SLM,Nassar et al. 2022 model (S0017),"Resources, Conservation & Recycling (RCR) / USGS",1986–2018,by country,"t Te in slimes, with 95% confidence interval",B
+SLM,ICSG Factbook (electrolytic vs SX-EW copper),ICSG,,not accessed (gap),,
+INT,"MYB / MCS US text on copper telluride (S0001, S0012); Rio Tinto statements (S0040, S0041)","USGS, Rio Tinto",2021–2025,US,Cu2Te (50.1% Te); volumes withheld (W),A/C
+REF,MCS refinery production (S0001–S0011),USGS,2013–2025,8–10 named countries,"t contained, excl. US",A (many values marked e = estimate)
+REF,MYB Table 7 (S0012),USGS,2018–2022,9 countries,kg contained,A
+REF,World Mineral Production (S0019–S0021),BGS,2013–2024,about 9 countries,t; * = estimate,A/B
+REF,World Mining Data (S0022–S0028),Austrian Ministry of Finance (BMF; Reichl & Schatz),2010–2024,"about 15–18 countries incl. Peru, India, Kazakhstan, Serbia",t,B (compilation)
+REF,"Chinese industry (Vital Materials, CNIA, Antaike) via press (S0035, S0037, S0012)",secondary,2021–2024,"China, world",t,C
+HPT,SMM free 5N/7N price lines (S0030); 5N Plus filings,SMM; 5N Plus,2026,China,US$/kg,C; 5N Plus not reviewed
+SEC,"MCS recycling text; First Solar 10-K (S0046); EU CRM factsheets (S0049, S0050)","USGS, SEC, EU",2021–2025,"US, EU",qualitative; end-of-life recycling input rate (EOL-RIR) about 0–1%,A/B; no tonnages
+Demand,"MCS end-use shares (S0001, S0005); Vital/CNIA (S0035); Antaike (S0012)",USGS; secondary,2021–2025,"world, China",% / t,B/C
+Trade,US Census via MYB (S0012); GAC CdTe (S0036–S0039); UN Comtrade/WITS (S0045),various,2017–2026,"US, China, world",kg gross; purity unknown,A/C

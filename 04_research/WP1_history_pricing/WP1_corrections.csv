@@ -1,0 +1,12 @@
+source_id,source,wp0_value,wp1_finding,status
+S0003,MCS 2025 Tellurium,China 2023 725 t (revised from 430),"Snippet shows China 725 (2023), 750e (2024), ~75% share 2024; corroborated by S0079 and S0015 (725 t, 77%); full PDF fetch blocked",confirmed (snippet)
+S0004,MCS 2024 Tellurium,China 2023 430 t,"Snippet: China 380 (2022), 430 (2023), 67% share; imports 59/12/42/37/10 (2019-23e); new 50 t/y refinery expected Oct 2023",confirmed (snippet)
+S0007,MCS 2021,China 300 t (2020),Snippet shows world 520 (2019) / 490e (2020) and prices 36/38/73/60/55; China row not visible,could not verify
+S0008,MCS 2020,world 470 t (2019),Snippet: world 460 (2018) / 470 (2019); China 280/290; Canada 25/30; Japan 58/55; Russia 42/40; Sweden 45/40; Bulgaria 5/5; South Africa 6/5,confirmed (snippet)
+S0009,MCS 2017,world ~400 t (2016),Snippet: 'about 400 tons' for 2016; imports 36/65/109/76/70 (2012-16e),confirmed (snippet)
+S0010,MCS 2016 Tellurium,world NA; text ~400 t,Fetched: world total NA NA; text 2015 'estimated at 400 tons',confirmed (original PDF)
+S0011,MCS 2015 Tellurium,world NA; text ~400 t,Fetched: world total NA; no tonnage estimate in text ('detailed information ... not available'),corrected: no 400 t estimate in MCS 2015
+S0013,MYB 2021 Se & Te,WP0 values,"Fetch blocked; snippet: world 609 (2021), 611r (2020); Kennecott 10 t/y at full capacity (conflicts 20 t/y)",partly verified (snippet); conflict flagged
+S0019,BGS WMP 2020-2024,Russia 55-73 t 2020-24,"Front matter fetched (Idoine et al., Mar 2026); Te table via snippet: Russia 55/56*/70*/73*/70*; Bulgaria 4/3/3/1/2; Sweden 42/41/33/36/46",confirmed (snippet); China and Japan rows not seen
+S0020,BGS WMP 2019-2023,China 461/330/330*/380*/430*; Japan 75 (2023),Snippet: China as WP0; Japan 50/70/75/75*/75*; Uzbekistan 50*/50*/48/3/3*,confirmed (snippet)
+S0021,BGS WMP 2013-2017,China 150*/180*/210/279/281,Not retrieved,could not verify

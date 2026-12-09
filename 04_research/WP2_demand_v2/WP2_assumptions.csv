@@ -1,0 +1,13 @@
+assumption,unit,low,base,high,applies,value_type,basis_source_ids,notes
+CdTe GW World 2030,GW DC,16.6,21.2,31.6,cdte_pv,assumption,S2501;S2502;S2014,base 2028/29 20.3/20.7; 2031-34 21.4-22.0
+CdTe GW World 2035,GW DC,13.8,22.2,41.9,cdte_pv,assumption,S0046;S2014,
+US (North America) GW 2035,GW DC,10.0,14.5,27.0,cdte_pv,assumption,S0001;S2001,high = two more US front-end fabs
+India GW 2035,GW DC,1.5,2.6,4.5,cdte_pv,assumption,S2502;S0046,ALMM efficiency floor risk
+Other Asia GW 2035,GW DC,1.5,2.6,4.4,cdte_pv,assumption,S2502,Malaysia 1.8 GW binary decision
+China GW 2035,GW DC,0.8,2.5,6.0,cdte_pv,assumption,S2519;S0035,BIPV
+Te intensity gross 2030,t Te/GW,40,47,54,cdte_pv,assumption,S2014;S0035;S2515,
+Te intensity gross 2035,t Te/GW,28,38,48,cdte_pv,assumption,S2014,
+Thermoelectric growth,%/yr,1,5,9,thermoelectric,assumption,S2526;S2527,
+Metallurgical growth,%/yr,-1,0.5,2,metallurgical,assumption,S0001,
+Semiconductor/IR growth,%/yr,3,7,12,semiconductor_ir,assumption,S2525,
+Scrap credit (net vs gross),% of PV Te,10,,25,cdte_pv,assumption,S2518;S2517,not applied to demand

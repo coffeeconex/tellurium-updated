@@ -1,0 +1,21 @@
+gap_id,wp,description,impact,workaround,status
+G008,WP2;WP7,FS Te intensity/sourcing/contracts,high,5N Plus +33%/+25% volume terms found; tonnage undisclosed; Asian plants were fed by Chinese CdTe (651 t Te 2024),partly_closed
+G009,WP2,Non-PV tonnages,high,Vital split (PV 954; 'semiconductors' 175) used; rest allocated,partly_closed
+G016,WP2,China consumption definitions,medium,CNIA 262 t = China first use excl. exported CdTe (PV 17 t); our 2024 China 238 t,partly_closed
+G030,WP1;WP2,Regional consumption,high,Region = deposition/manufacture site; FS country data 2023/2025,partly_closed
+G034,WP1;WP8,Vital 1308 vs USGS 981,medium,"Vital output 1,179 t (China 803 vs USGS 750; non-USGS countries ~145 t); remaining 129 t = recycled scrap + stocks",partly_closed
+G201,WP2;WP5,FS gross vs net Te / scrap share,high,Implied deposition yield 71-82% (derived); FS ships unrefined material out,open
+G202,WP2,FS production by plant 2023-24,medium,2023 split found (US 4.4/IN 0.6/MY+VN 7.1); 2024 only by series,partly_closed
+G203,WP2,Chinese CdTe capacity/output,medium,CNIA-implied 0.3 GW 2024; Longyan 0.5 GW line; CPIA vs FS conflict unresolved,partly_closed
+G204,WP2,Thermoelectric Te tonnage,high,Vital 175 t (interpreted); no second source,partly_closed
+G205,WP2,Detector/PCM/OTS tonnage,low,Siemens/Canon capacity qualitative only,open
+G206,WP2,Metallurgical/rubber tonnage,medium,Residual allocation only,open
+G207,WP2;WP6,Policy effect post-2030,high,45X phase-down 2030-32 and 48E/45Y deadlines confirmed (10-K); effect modelled in scenarios,partly_closed
+G208,WP1;WP2,Vital/Argus scope,medium,Argus fetch blocked again; Vital production figure found,open
+G209,WP2,Non-PV regional split,medium,Fixed-share assumption calibrated to CNIA,open
+G210,WP2,IEA GCMO Te projections,medium,GCMO 2026 snippet lists Te as strategic minor mineral; no tonnage; IEA 2021 High CdTe 1400 t (2040),partly_closed
+G211,WP2;WP8,FS Malaysia decision H1 2027,medium,1.8 GW binary confirmed (~85-100 t/yr at 47-58 t/GW),open
+G251,WP2,Full long-format demand file and draft rows C2001-C2014 not reproduced,medium,Rules given; regenerate programmatically,open
+G252,WP2,China 2025 full-year CdTe exports,high,Only Jan-May 2025 (88 t) and Feb-Apr 2026,open
+G253,WP2,CPIA 2025-26 roadmap CdTe output figure,medium,Not fetched,open
+G254,WP2,Conflicting CdTe market share (Joule ~5% vs DOE ~3%),low,Use 2-5% range,open

@@ -1,0 +1,14 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O2501,WP2,REF,end-use share solar,USGS,,World,2025,actual,70,,,%,contained,,,reported,S0001,p.1,A,
+O2502,WP2,REF,end-use share solar,USGS,,World,2024,actual,60,,,%,contained,,,reported,S0003,p.1,A,snippet
+O2503,WP2,REF,refinery production excl US,USGS,,World,2025,actual,1000,,,t,contained,refined,,reported,S0001,p.2,A,
+O2504,WP2,REF,refinery capacity,USGS,,World,2025,actual,1300,,,t,contained,refined,,reported,S0001,p.2,A,
+O2505,WP2,REF,global consumption,Vital,,World,2024,actual,1308,,,t,contained,,,reported,S0035,,C,source estimate
+O2506,WP2,REF,global production,Vital,,World,2024,actual,1179,,,t,contained,,,reported,S0035,,C,source estimate
+O2507,WP2,REF,China consumption,CNIA,China,China,2024,actual,262,,,t,contained,,,reported,S0035,,C,PV 17 t
+O2508,WP2,HPT,CdTe exports,China customs,China,China,2024,actual,1223,1215,1223,t,gross,CdTe,,reported,S2510;S2511,,B,=651 t Te
+O2509,WP2,HPT,CdTe exports Jan-May,China customs,China,China,2025,actual,88,,,t,gross,CdTe,,reported,S0035,,C,vs 468 t 2024
+O2510,WP2,HPT,module production,First Solar,,World,2026,actual,12.9,,,GW,,,,derived,S2506;S2507;S2508,10-Qs,A,4.3+4.3+4.3 (Q1-Q3)
+O2511,WP2,HPT,Te intensity content,Joule,,World,2024,actual,49,,,t/GW,contained,,,reported,S2014,p.7,B,
+O2512,WP2,HPT,CdTe use per GW,Argus,,World,2024,actual,130,,,t CdTe/GW,gross,CdTe,,reported,S0035,,C,=69 t Te/GW; Argus does not attribute this figure to Vital
+O2513,WP2,REF,price US warehouse,USGS,United States,North America,2025,actual,120,,,USD/kg,,metal,3N5,reported,S0001,p.1,A,Europe 150

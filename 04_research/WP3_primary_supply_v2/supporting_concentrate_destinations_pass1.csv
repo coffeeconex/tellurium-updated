@@ -1,0 +1,7 @@
+asset_id,asset_name,country,product_shipped,destination_plant,destination_country,refinery_id,destination_te_status_wp4b,source_ids,notes
+M0103,Grasberg,Indonesia,Cu concentrate,PT Smelting Gresik; Manyar smelter & PMR; exports,Indonesia; others not public,R0044;R0045,intermediate_only (R0044); none (R0045),S4004;S4048,PT Smelting slimes now to PTFI PMR whose products omit Te (WP4b)
+M0104,KGHM Lubin-Glogow district,Poland,Cu concentrate,Glogow and Legnica smelters,Poland,R0036,unknown (Mikulski 2014: Te not recovered),S3105,"Propose WP4 sets R0036 te_recovery_status=none, citing S3105"
+,Kamoa-Kakula (not registered: no Te evidence),DR Congo,Cu concentrate / blister,Lualaba Copper Smelter (CNMC); Kamoa-Kakula smelter; offtake CITIC Metal and Zijin,DR Congo; blister refining location not public,not in register,not evidenced,S3109;S3110;S3144,Conflicts with WP4a note that DRC Cu is 100% SX-EW: DRC blister carries Te to refineries abroad
+,Kajaran (not registered: no Te evidence),Armenia,Cu concentrate (2001),Alaverdi smelter -> blister to Germany,Armenia; Germany,not in register,not evidenced,S3134;S3135,Data from 2001 (>5 yr old); Alaverdi copper smelting stopped 2019 (USGS)
+M0107,Kumtor,Kyrgyzstan,Au dore,Kyrgyzaltyn refinery,Kyrgyzstan,not in register,none expected (dore),S3138,Te not in dore route; lost to tailings (inference)
+M0001,Kankberg (v1),Sweden,Te concentrate,Chinese buyers (v1),China,R0030,recovered_on_site,S3010,Unchanged from v1; listed for completeness

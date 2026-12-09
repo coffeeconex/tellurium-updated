@@ -1,0 +1,11 @@
+Indicator,Basis,Frequency,Access,Latest free point
+"USGS / Argus, US (S0001)","99.95% min, free on board (FOB) US warehouse",annual average,free (Argus is paid),$120/kg 2025e; $74.77 2024; $79.09 2023
+"USGS / Argus, Europe (S0001)","99.99% min, in warehouse Rotterdam",annual,free,$150/kg 2025e; $81.54 2024
+Earlier USGS single series (S0006),"99.95%, Rotterdam",annual,free,"38, 74, 60, 56, 68 $/kg for 2017–2021 (the basis differs from the later series)"
+SMM China 99.99% (S0030),"ex-works China, US$/kg (VAT treatment of the USD series unverified)",daily,free snapshot; history paid,"$103.94–106.18 (average 105.06), 8 Oct 2026"
+SMM China 5N / 7N (S0030),HPT,daily,free snapshot,5N $118.75; 7N $394.72 (8 Oct 2026)
+SMM Rotterdam 99.99% (S0030),in warehouse Rotterdam,daily,free snapshot,$111–116 (8 Oct 2026)
+SMM RMB (S0029),"99.99%, China",daily,free news,"RMB 798.5/kg average, week to 16 Oct 2026"
+Argus via secondary (S0056),99.95% FOB US; 99.99% duty unpaid Rotterdam; 99.99% ex-works China,,C,12 May 2026: $80–135; $80–150; RMB 785–805/kg
+Customs unit values,"CdTe, China exports; US imports",annual,free,about $81/kg CdTe (2024); about $100/kg US imports (2022)
+"Aggregator sites (S0057, S0058)",unclear,,D,$122 (24 Aug 2026); $124.43 (5 Dec 2026). Method opaque; do not use

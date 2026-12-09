@@ -1,0 +1,20 @@
+gap_id,wp,description,impact,workaround,status
+G001,WP3;WP4a,China refined Te output and capacity by plant; USGS gives only a national estimate (750-800 t) and conflicts with Vital (803 t),high,Triangulate USGS/BGS/WMD/Vital; Chinese company annual reports (Jiangxi Copper Zijin Tongling Yunnan Copper); copper refinery capacity,partly_closed
+G002,WP3;WP4a,US Te output (Cu2Te at Kennecott and Freeport El Paso) withheld by USGS,high,Kennecott ~20 t/y statements; Nassar slime model; Freeport filings,open
+G003,WP3;WP4a,Refined output in Belgium Germany Korea Philippines India Australia Chile Indonesia Kazakhstan Mexico Poland not estimated by USGS,high,Company reports (Umicore Aurubis LS MnM Pasar Boliden); EU CRM supply shares,open
+G004,WP4a;WP4b,Te content of anode slimes and recovery rate by refinery,high,Nassar et al. 2022 country model; tank-house surveys; technical papers,partly_closed
+G005,WP4a;WP6,Cross-border flows of anode slimes and Cu2Te; no dedicated HS lines,high,Company disclosures (US Cu2Te exported to Canada/Mexico); mirror trade in precious-metal residue codes (unverified),open
+G006,WP1;WP6,China tellurium metal (2804500001) export tonnages 2023-2026 not found free,high,Query GAC online portal at 10-digit; CdTe exports as proxy,open
+G007,WP1,Paid benchmark daily/monthly price history (Fastmarkets Argus Asian Metal SMM),high,USGS annual Argus averages; SMM free snapshots; customs unit values,partly_closed
+G008,WP2;WP7,First Solar Te intensity (g/W) sourcing split and contract terms; 10-K gives no tonnages,high,10-K risk factors; GW output; literature intensity values (to source in WP2),open
+G009,WP2,Demand by application outside CdTe; USGS shares changed 40%->70% solar,medium,USGS + Vital + CNIA; thermoelectric industry data,open
+G010,WP8,Inventories and stockpiles (producer W in US; China state reserve unknown; US Government stockpile none),medium,Price/flow inference,open
+G011,WP5,Recycling volumes (CdTe new scrap and EOL); no tonnages published,medium,First Solar recycling facilities and liability; EU EOL-RIR ~1%,open
+G012,WP3,Code-compliant Te resources (NI 43-101/JORC/S-K 1300); USGS dropped reserves in MCS 2026,medium,Targeted project search in WP3,open
+G013,WP1,USGS MCS editions 2011-2014 and Data Series 140 not retrieved (2010-2012 gap),medium,Retrieve archived MCS PDFs,open
+G014,WP4a,ICSG electrolytic vs SX-EW refinery data not accessed,medium,ICSG Factbook (free) and USGS copper chapters,open
+G015,WP6,Japan 2804.50-000 mixes boron and Te; Korea line unverified for HSK 2022,medium,Use USGS assumption; verify Korea K-stat,partly_closed
+G016,WP2,China consumption conflict (Antaike 600 t 2022 vs CNIA 262 t 2024),medium,Clarify definitions in WP2,open
+G017,WP5;WP6,HS lines for Te waste/scrap and compounds (other than China CdTe) unverified,low,Check national tariffs,open
+G018,WP7,Company filings (5N Plus Umicore Boliden Aurubis JX MMC Sumitomo MM LS MnM Vital Glencore Southern Copper Codelco Teck Nyrstar) not reviewed in WP0,medium,WP7 review,open
+G019,WP0,NRCan/StatCan Japan METI/JMIA Korea KOMIR China CGS IEA data explorer not checked,low,Check in WP1/WP3,open

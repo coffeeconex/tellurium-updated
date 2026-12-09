@@ -1,0 +1,9 @@
+rank,assumption,base_value,flex_low_high,total_2035_low_t,total_2035_base_t,total_2035_high_t,swing_t,value_type,notes
+1,CdTe module production 2035 (GW),base path 24 GW,low path 13.8 GW / high path 46 GW,1078,1507,2431,1353,estimate,one assumption flexed at a time; all others at base
+2,CdTe gross Te intensity 2035 (t/GW),42 t/GW (-3.5%/yr),32 t/GW (-6%/yr) / 52 t/GW (-1.5%/yr),1274,1507,1736,462,estimate,one assumption flexed at a time; all others at base
+3,2025 starting gross intensity (60 t/GW),60 t/GW,50 / 70 t/GW,1339,1507,1675,336,estimate,one assumption flexed at a time; all others at base
+4,Thermoelectric growth,4%/yr,1%/yr / 8%/yr,1439,1507,1630,192,estimate,one assumption flexed at a time; all others at base
+5,Semiconductor/IR growth,6%/yr,3%/yr / 12%/yr,1496,1507,1540,44,estimate,one assumption flexed at a time; all others at base
+6,Metallurgical growth,1.5%/yr,0%/yr / 3%/yr,1487,1507,1529,42,estimate,one assumption flexed at a time; all others at base
+7,Emerging uses,5 t by 2035,0 t / 30 t,1502,1507,1532,30,estimate,one assumption flexed at a time; all others at base
+8,Phase-change memory growth,3%/yr,0%/yr / 10%/yr,1505,1507,1513,8,estimate,one assumption flexed at a time; all others at base

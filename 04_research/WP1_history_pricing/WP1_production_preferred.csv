@@ -1,0 +1,32 @@
+year,country,preferred_t,value_low,value_high,preferred_source,source_ids,value_type,confidence,alternatives,notes
+2010,World,,450,500,Indian Minerals Yearbook 2012,S0081,reported,C,none,average annual estimate; no country-complete series
+2011,World,,500,550,USGS (George),S0080,reported,B,,
+2012,World,,550,600,USGS MYB2012 text,S0069,reported,A,,source estimate
+2011,China,315,,,Metal-Pages via USGS MYB2012,S0069,reported,C,,
+2012,China,175,,,Metal-Pages via USGS MYB2012,S0069,reported,C,,
+2013,China,255,,,USGS MYB2017 Table 7,S0070,reported,A,BGS 150*,
+2014,China,320,,,USGS MYB2017 Table 7,S0070,reported,A,BGS 180*; vol III 320,
+2015,China,285,,,USGS MYB2017 Table 7,S0070,reported,A,BGS 210; vol III 285,
+2016,China,280,,,USGS MYB2017 Table 7,S0070,reported,A,BGS 279; vol III 279,
+2017,China,290,,,USGS MYB2017 Table 7,S0070,reported,A,BGS 281; vol III 291,
+2018,China,310,,,USGS MYB2022 Table 7,S0012,reported,A,MCS2019 300; MCS2020 280; vol III 307,source estimate
+2019,China,450,,,USGS MYB vol III China 2023,S0079,reported,B,MYB2022 330; BGS 461,latest USGS revision; snippet only
+2020,China,575,,,USGS MYB vol III China 2023,S0079,reported,B,MYB2022 350; BGS 330,latest USGS revision; snippet only
+2021,China,650,,,USGS MYB vol III China 2023,S0079,reported,B,MYB2022 360; BGS 330*,latest USGS revision; snippet only
+2022,China,675,,,USGS MYB vol III China 2023,S0079,reported,B,MYB2022 380; BGS 380*,latest USGS revision; snippet only
+2023,China,725,,,USGS MYB vol III China 2023,S0079,reported,B,MCS2024 430; BGS 430*; WMD2025 500,latest USGS revision; snippet only
+2024,China,750,,,USGS MCS2026,S0001,reported,A,Vital 803,range 750-800 per WP0
+2025,China,800,,,USGS MCS2026,S0001,reported,A,,source estimate
+2013,World,365,,,USGS MYB2017 Table 7,S0070,reported,A,MCS world NA; MCS2016 text 400 (2015),excl US and non-reporting producers
+2014,World,439,,,USGS MYB2017 Table 7,S0070,reported,A,MCS world NA; MCS2016 text 400 (2015),excl US and non-reporting producers
+2015,World,411,,,USGS MYB2017 Table 7,S0070,reported,A,MCS world NA; MCS2016 text 400 (2015),excl US and non-reporting producers
+2016,World,416,,,USGS MYB2017 Table 7,S0070,reported,A,MCS world NA; MCS2016 text 400 (2015),excl US and non-reporting producers
+2017,World,467,,,USGS MYB2017 Table 7,S0070,reported,A,MCS world NA; MCS2016 text 400 (2015),excl US and non-reporting producers
+2018,World,553,,,USGS MYB2022,S0012,reported,A,440 MCS2019; 460 MCS2020; 503 MYB2019,excl US
+2019,World,683,,,WP1 derived China-adjusted,S0012;S0079,derived,D,563 MYB2022,MYB2022 world - MYB2022 China + vol III China
+2020,World,814,,,WP1 derived China-adjusted,S0012;S0079,derived,D,589 MYB2022; 459 WMD,MYB2022 world - MYB2022 China + vol III China
+2021,World,868,,,WP1 derived China-adjusted,S0012;S0079,derived,D,578 MYB2022; 742 WMD,MYB2022 world - MYB2022 China + vol III China
+2022,World,879,,,WP1 derived China-adjusted,S0012;S0079,derived,D,584 MYB2022; 681 WMD,MYB2022 world - MYB2022 China + vol III China
+2023,World,940,,,WP1 derived (725/0.77),S0079;S0015,derived,D,640 MCS2024; 917 WMD2026,
+2024,World,981,,,USGS MCS2026,S0001,reported,A,958 WMD; 1179 Vital,excl US
+2025,World,1000,,,USGS MCS2026,S0001,reported,A,,source estimate; excl US

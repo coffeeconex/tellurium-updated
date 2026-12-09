@@ -1,0 +1,52 @@
+source_id,title,publisher,author,publication_date,url,source_type,default_grade,paywalled,access_date,local_file,notes
+S3001,"Tellurium, chap. R of Critical Mineral Resources of the United States (PP 1802-R)",USGS,"Goldfarb, Berger, George, Seal",2017,https://pubs.usgs.gov/pp/1802/r/pp1802r.pdf,geological_survey,A,no,2026-12-08,,Grades cite older literature
+S3002,Boliden Summary Report R&R 2024 Kankberg,Boliden,Boliden,2025,https://www.boliden.com/490349/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/2024/resources-and-reserves-kankberg-2024-12-31.pdf,technical_report,A,no,2026-12-08,,PERC
+S3003,Boliden Summary Report R&R 2023 Kankberg,Boliden,Boliden,2024,https://www.boliden.com/490ad4/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/2023/resources-and-reserves-kankberg-2023-12-31.pdf,technical_report,A,no,2026-12-08,,
+S3004,Boliden Summary Report R&R 2020 Kankberg,Boliden,Boliden,2021,https://www.boliden.com/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/2020/resources-and-reserves-kankberg-2020-12-31.pdf,technical_report,A,no,2026-12-08,,Mine life to 2031
+S3005,Boliden Summary Report R&R 2019 Kankberg,Boliden,Boliden,2020,https://www.boliden.com/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/2019/resources_and_reserves_kankberg_2019-12-31.pdf,technical_report,A,no,2026-12-08,,96% revenue Au
+S3006,Boliden Summary Report R&R 2018 Kankberg,Boliden,Boliden,2019,https://www.boliden.com/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/resources-and-reserves-kankberg-2018-12-31.pdf,technical_report,A,no,2026-12-08,,188.3 g/t Te 2018
+S3007,Boliden Annual and Sustainability Report 2018,Boliden,Boliden,2019-03,https://investors.boliden.com/sites/boliden-ir/files/pr/201903076646-1.pdf,company_filing,A,no,2026-12-08,,Reserve Te grades
+S3008,Boliden Annual and Sustainability Report 2019,Boliden,Boliden,2020-03,https://investors.boliden.com/sites/boliden-ir/files/pr/202003107199-1.pdf,company_filing,A,no,2026-12-08,,Te kg 2012-2019
+S3009,Boliden Annual Report 2014,Boliden,Boliden,2015-03,https://investors.boliden.com/sites/boliden-ir/files/pr/Boliden_ar14_2015-03-10_ENG.pdf,company_filing,A,no,2026-12-08,,
+S3010,Boliden Interim Report Q4 2025,Boliden,Boliden,2026-02-03,https://investors.boliden.com/sites/boliden-ir/files/pr/202602025006-1.pdf,company_filing,A,no,2026-12-08,,Te kg 2025/2024
+S3011,Boliden Interim Report Q4 2024,Boliden,Boliden,2025-02-06,https://investors.boliden.com/sites/boliden-ir/files/pr/202502052475-1.pdf,company_filing,A,no,2026-12-08,,
+S3013,Boliden Q4 2025 Interim and Year-End presentation,Boliden,Boliden,2026-02-03,https://investors.boliden.com/sites/boliden-ir/files/pr/Boliden_Q4_2025_presentation.pdf,company_presentation,B,no,2026-12-08,,Reserves to 2036
+S3014,Mineral Resources and Mineral Reserves 2025,Boliden,Boliden,2026-02-03,https://investors.boliden.com/en/press/mineral-resources-and-mineral-reserves-2025-2422519,company_filing,A,no,2026-12-08,,
+S3015,Boliden Annual and Sustainability Report 2025,Boliden,Boliden,2026-03,https://mb.cision.com/Main/997/4316518/3967049.pdf,company_filing,A,no,2026-12-08,,Te only in Kankberg
+S3016,2018 Minerals Yearbook Selenium and Tellurium,USGS,USGS,2019,https://pubs.usgs.gov/myb/vol1/2018/myb1-2018-selenium-tellurium.pdf,gov_stats,A,no,2026-12-08,,
+S3017,NI 43-101 Technical Report PEA Deer Horn,First Tellurium/Deer Horn Capital,QP authors,2018-05-30,https://firsttellurium.com/wp-content/uploads/2022/08/Deer-Horn-PEA-NI-43-101-30MAY2018-r1-low-res.pdf,technical_report,A,no,2026-12-08,,Resource >5 yr old
+S3018,Deer Horn Property,First Tellurium Corp.,,2026,https://firsttellurium.com/deer-horn-property/,company_presentation,B,no,2026-12-08,,
+S3020,Deer Horn Capital releases PEA,Investing News Network,,2018,https://investingnews.com/daily/resource-investing/critical-metals-investing/tellurium-investing/deer-horn-capital-pea-gold-silver-tellurium-project/,trade_press,C,no,2026-12-08,,NPV/IRR
+S3021,Panxi pilot zone resource tax reform (Dashuigou resources),每日经济新闻,,2014-11-25,https://www.mrjjxw.com/articles/2014-11-25/877928.html,trade_press,C,no,2026-12-08,,332+333+334
+S3022,Shimian Te-Bi mine article,Ya'an Municipal Government,,2016-09-11,https://www.yaan.gov.cn/htm/articview.htm?id=20160911100807760,other,C,no,2026-12-08,,
+S3023,Shimian County resource overview,Ya'an Economic Cooperation Bureau,,,https://jhwsj.yaan.gov.cn/xinwen/show/6d476872113731a7d52996a533318775.html,other,C,no,2026-12-08,,Te+Bi 1-4%
+S3024,Dashuigou Te-Bi-Pb-Zn exploration licence,Sichuan Dept. of Natural Resources,,2025-06-19,https://dnr.sc.gov.cn/scdnr/sctkqsp/2025/6/19/0b79e49b425946f9b325b741f1c1c81e.shtml,regulation,A,no,2026-12-08,,
+S3026,Notice of intended cancellation of Dashuigou mining licence,Ya'an Natural Resources and Planning Bureau,,2025-12-17,https://zrzyhghj.yaan.gov.cn/xinwen/show/a0d583f920f662ea480ef05f6964bc5f.html,regulation,A,no,2026-12-08,,Read via search snippet
+S3027,Majiagou mining licence approval,Ya'an Natural Resources and Planning Bureau,,2024-07-22,https://zrzyhghj.yaan.gov.cn/xinwen/show/c5bfe25c8f943813bf771749b881e81a.html,regulation,A,no,2026-12-08,,Via subagent
+S3028,Ya'an Mineral Resources Master Plan 2021-2025,Ya'an Municipal Government,,,https://www.yaan.gov.cn/zfxxgk/zfwj/13a33d22cbce08122bedd1d6198b48e6.html,regulation,A,no,2026-12-08,,Protective mining
+S3029,Te resources and production (encyclopedia),Asian Metal (free page),,,http://baike.asianmetal.cn/metal/te/resources&production.shtml,other,D,no,2026-12-08,,Undated
+S3030,Jiangxi Copper 2025 Annual Report,Jiangxi Copper,,2026-03-27,https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600362&id=12021454,company_filing,A,no,2026-12-08,,Te 148.17 t
+S3031,Jiangxi Copper 2025 Interim Report,Jiangxi Copper,,2025-08-29,https://static.cninfo.com.cn/finalpage/2025-08-29/1224607183.PDF,company_filing,A,no,2026-12-08,,
+S3032,Uralelektromed new Te section,UMMC,,2013-04-01,http://old.ugmk.com/ru/press-center/news/index.php?id15=13152,company_filing,B,no,2026-12-08,,
+S3033,Russia produces little tellurium,Prometall.info,,,https://www.prometall.info/corp/drugie/tellura_v_rossii_proizvodyat_nemnogo,trade_press,C,no,2026-12-08,,Cites Infomine
+S3034,How rare elements are produced in the Urals,Profile.ru,,,https://profile.ru/dk/ugmk/kak-na-urale-proizvodyat-redkie-elementy-bez-kotoryx-nemyslimy-texnologii-xxi-veka-213242/,trade_press,C,no,2026-12-08,,
+S3036,AGMK metallurgy,Almalyk MMC,,2026,https://agmk.uz/ru/metallurgija,company_presentation,B,no,2026-12-08,,
+S3037,Almalyk MMC 2024 results,dprom.kz,,2025,https://dprom.kz/novosti/almalikskeeyi-gmk-pyeryevipolneel-plan/,trade_press,C,no,2026-12-08,,
+S3038,Tuvatu NI 43-101 Technical Report,Lion One Metals,,2024-06-24,https://minedocs.com/26/Tuvatu-TR-06242024.pdf,technical_report,A,no,2026-12-08,,Te assayed only
+S3039,Lion One discovers copper porphyry mineralization at Tuvatu,Lion One Metals,,2024,https://liononemetals.com/news/news-releases/lion-one-discovers-copper-porphyry-mineralization-at-tuvatu/,company_filing,B,no,2026-12-08,,
+S3040,Lion One sells 25% of Fiji project,Mining.com.au,,2026-12,https://mining.com.au/lion-one-sells-25-of-fiji-project-for-45-million/,trade_press,C,no,2026-12-08,,
+S3041,DPM sells Tsumeb smelter,MINING.COM,,2024,https://www.mining.com/dundee-precious-metals-sells-tsumeb-smelter-in-namibia-for-49-million/,trade_press,C,no,2026-12-08,,
+S3042,DPM Chelopech mine life extension,DPM via Yahoo,,2022-03-31,https://sports.yahoo.com/dundee-precious-metals-announces-mine-210000608.html,company_filing,B,no,2026-12-08,,
+S3043,Removal of impurities from copper sulfide concentrates (ALTA 2016),Orway Mineral Consultants,,2016,https://www.orway.com.au/s/ALTA-2016-NCC-Oz-Minerals-Orway-Mineral-Consultants.pdf,conference,C,no,2026-12-08,,
+S3044,Critical minerals from mine to metal in the copper chain,MMSA,M. Moats,2021-05-11,https://mmsa.net/wp-content/uploads/2022/08/CriticalMineralsintheCopperSupplyChain20210511-1.pdf,conference,C,no,2026-12-08,,
+S3045,Tellurium enrichment in copper tailings,Missouri S&T,,,https://scholarsmine.mst.edu/cgi/viewcontent.cgi?article=2863&context=min_nuceng_facwork,peer_reviewed,B,no,2026-12-08,,
+S3046,Global occurrence of Te-rich ferromanganese crusts,Earth and Planetary Science Letters,"Hein, Koschinsky, Halliday",2003,https://www.researchgate.net/publication/264416914_Global_occurrence_of_tellurium-rich_ferromanganese_crusts_and_a_model_for_the_enrichment_of_tellurium,peer_reviewed,B,no,2026-12-08,,
+S3047,Seamount mineral deposits,Oceanography 23(1),"Hein, Conrad, Staudigel",2010,https://tos.org/oceanography/assets/docs/23-1_hein.pdf,peer_reviewed,B,no,2026-12-08,,
+S3048,Mineral resource potential of Atlantic Fe-Mn crusts (Tropic Seamount),Minerals 8(8):327,,2018,https://www.mdpi.com/2075-163X/8/8/327,peer_reviewed,B,no,2026-12-08,,
+S3049,The geology of cobalt-rich ferromanganese crusts,SPC/GEOMAR,"Hein, Petersen",2013,https://oceanrep.geomar.de/id/eprint/24639/1/Seiten%20aus%202013%20SPC-1C.pdf,agency_report,B,no,2026-12-08,,
+S3050,Material availability assessment using system dynamics: tellurium,Progress in Photovoltaics,Hanna et al.,2024,https://onlinelibrary.wiley.com/doi/full/10.1002/pip.3760,peer_reviewed,B,no,2026-12-08,,Model output not forecast
+S3051,Tongling Nonferrous 2025 Annual Report,Tongling Nonferrous,,2026-04-20,http://static.cninfo.com.cn/finalpage/2026-04-20/1225119697.PDF,company_filing,A,no,2026-12-08,,No Te tonnage
+S3052,Henan Yuguang 2024 Annual Report,Henan Yuguang Gold & Lead,,2025-04-28,https://www.yggf.com.cn/UserFiles/upload/file/20250428/20250428081355124.pdf,company_filing,A,no,2026-12-08,,Record Te; no tonnage
+S3053,Baiyin high-purity Te centre,CNMN,,2025,https://www.cnmn.com.cn/ShowNews1.aspx?id=459126,trade_press,C,no,2026-12-08,,40 t cumulative
+S3054,Indian Minerals Yearbook 2022 Selenium and Tellurium,Indian Bureau of Mines,,2024,https://ibm.gov.in/writereaddata/files/171015812565eef12d8fd7dSelenium_Tellurium_2022.pdf,gov_stats,A,no,2026-12-08,,HCL no Te since 2004-05
+S3055,Zhuzhou Smelter 2024 Annual Report,Zhuzhou Smelter Group,,2025-04-11,http://static.cninfo.com.cn/finalpage/2025-04-11/1223057777.PDF,company_filing,A,no,2026-12-08,,No Te tonnage

@@ -1,0 +1,26 @@
+country,assets_checked,sources_searched,te_evidence,result,asset_ids,gap_id
+Sweden,"Kankberg/Boliden Area; Aitik, Garpenberg, Kristineberg/Renstrom",Boliden Q4 2024/Q4 2025 interim; AR 2025; MRR 2024,grade found (Kankberg); none public (others),"Te in concentrate 48,398 kg 2025; head grade 45-71 g/t by quarter",M0001,G340
+DR Congo,Kamoa-Kakula; Kamoa-Kakula smelter; Lualaba smelter,Ivanhoe releases Nov 2025; IDP23/2019 TR excerpts,none public,Only As in excerpts; IDP23 minor-element tables unread,,G311;G347
+Zambia,"Kansanshi, Sentinel; Mopani, KCM, Lumwana",First Quantum AIF excerpts 2019/2024/2025,none public,No Te in excerpts,,G312
+Chile,"Santo Domingo; Chuquicamata; Escondida, Collahuasi, El Teniente, Los Pelambres, QB2",Capstone FS update; Yano 2013; McLemore 2017,grade found (Santo Domingo conc); qualitative (Chuquicamata mineral-scale),Santo Domingo 37-45 ppm; Chuquicamata tennantite 19-220 ppm,M0118;M0122,G313
+Peru,"La Oroya; Cobriza; Antamina, Las Bambas, Cerro Verde, Toquepala, Cuajone, Quellaveco",Doe Run SEC filings; AMEC ICSID exhibit,qualitative (La Oroya historical); none public (mines),La Oroya historically shipped Te,,G314;G350
+Ecuador,Cascabel/Alpala,Cornerstone/ALS release 2019,grade found (conc testwork),4.8/5.4/7.7 g/t; Mirador not searched,M0119,G334
+Mongolia,Oyu Tolgoi; Erdenet,OT S-K 1300 TRS 2022; OT IDP 2010,qualitative,TRS omits Te; IDP Se/Te in hessite/clausthalite,M0124,G319
+Indonesia,Batu Hijau/Elang; Grasberg (M0103),"Amman website, releases, 2023 presentation",none public (mine); qualitative (refinery),"Conc extremely clean; refinery products Au, Ag, Se",,G342;G349
+Eritrea,Bisha,Nevsun 6-K Ex 99-1 2014; Nevsun overview,grade found,Cu conc 85/140/320 g/t; Zn conc 29/36 g/t,M0117,G338;G348
+Turkiye,Cayeli; Murgul,Cayeli NI 43-101 2025; Eti Bakir; USGS 1997,none public,No Te in sections read,,G331
+Portugal/Spain,Neves-Corvo; Spanish IPB not searched,Gaspar 2002; Boliden 2025,qualitative (Neves-Corvo),Te sulfosalts; no grade,M0121,G332;G355
+Georgia,Madneuli,Gialli 2012; Migineishvili; USGS MYB 2020-21,qualitative,Pyrite-telluride-gold corridor,M0120,G339
+Fiji,Vatukoula/Emperor (M0013 update),MiningDataOnline; mindat,qualitative + status update,Now exports gold concentrate to China,M0013,G304
+United Kingdom,Curraghinalt (M0101 update),Dalradian; PAC; Statement of Case; trade press,development intent,Inquiry closed Nov 2026; report by Feb 2028,M0101,G344
+Iran,"Sarcheshmeh, Khatoon Abad (slime)",IJE; SAIMM 2016,qualitative (slime),Recovery research only,,G320
+South Africa,Palabora,Palabora brochure; USGS MYB 2014,qualitative (slime),Te recovery not documented,,G335
+Russia,Udokan,USGS MYB 2017-18; mindat,qualitative (occurrence),No grade; GKZ not accessible,M0126,G317
+Mexico,Cananea (Capote),Yano 2013,qualitative (mineral-scale),Enargite up to 11 ppm,M0123,G315
+Greece/USA,Skouries; Bingham (updates),John & Taylor 2016,grade found (old),Skouries conc 4 and 18.5 ppm; Bingham 4.8 ppm,M0017;M0010,
+Cote d'Ivoire,Samapleu,Sama PEA 2024,reported low,Te <10 ppm in all six concentrates,M0125,
+Panama,Cobre Panama,2019 TR excerpts,none public,"Cu, Au, Mo, Ag only",,G321
+Papua New Guinea,"Lihir; Porgera, Ok Tedi, Wafi-Golpu",GCA 2013,qualitative (fluid only),Up to 4 ppb Te in fluids,,G323
+Bolivia,none,not searched,not assessed,Gap,,G353
+Hungary/Slovakia,none,not searched,not assessed,Gap,,G354
+All other countries,see memo,not searched this pass,not assessed,Pass-1 gaps G311-G346 carried forward,,

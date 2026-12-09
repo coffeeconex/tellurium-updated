@@ -1,0 +1,14 @@
+year,intensity_t_per_gw,low,high,basis,module_eff_pct,absorber_um,value_type,source_ids,confidence,notes
+1999,,90,130,gross,,,reported,S2529,D,NREL-commissioned estimate via secondary
+2008,100,,,gross feedstock,,,reported,S2016,B,Fthenakis via Marwede
+2010,91,,,gross,,,reported,S0076,D,stale; used by USGS to 2019
+2010,60,,,content,11.7,2,reported,S2016,B,feedstock 82-187 t/GW
+2021,37.7,,,content,,,reported,S2017,D,abstract only
+2024,49,,,content (deposited),19,3,reported,S2014,B,pure CdTe assumption
+2024,60,60,63,gross,,,derived,S2515;S2014,C,954/15.8 (range 954/16 to 954/15.1)
+2024,69,,,gross,,,derived,S0035,C,130 t CdTe/GW x 0.532
+2025,58,55,60,gross,~19.5,,assumption,,D,
+2030,47,40,54,gross,~21,,assumption,S2014,D,
+2030,28,,,content,22,2,derived,S2014,B,Joule moderate
+2030,16,,,content,23,1.2,derived,S2014,B,Joule aggressive (research target)
+2035,38,28,48,gross,~22,,assumption,,D,

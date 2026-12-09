@@ -1,0 +1,41 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O2001,WP2,,production,First Solar,World,World,2024,actual,15.5,,,GW,,CdTe modules,,reported,S2010;S2038,,C,Series 6 ~10 GW and Series 7 5.9 GW per S2010; Sartor (S2014) gives 15.1 GW global CdTe 2024; prefer company-derived 15.5
+O2002,WP2,,production,CdTe PV industry (Sartor et al.),World,World,2024,actual,15.1,,,GW,,CdTe modules,,reported,S2014,text,B,conflicts with S2010 15.5 GW FS alone; may be shipments or DC rating basis
+O2003,WP2,,production,First Solar,World,World,2025,actual,16.1,,,GW,,CdTe modules,,reported,S2001;S2002,,A,record; Series 6 6.7 GW / Series 7 9.4 GW
+O2004,WP2,,production,First Solar US plants,United States of America,North America,2025,actual,10.0,,,GW,,CdTe modules,,reported,S2002;S2001,,A,
+O2005,WP2,,production,First Solar India (Chennai),India,India,2025,actual,2.8,,,GW,,CdTe modules,,reported,S2001,,A,Series 7
+O2006,WP2,,production,First Solar Malaysia + Vietnam,Malaysia;Viet Nam,Other Asia,2025,actual,3.3,,,GW,,CdTe modules,,reported,S2001,,A,Series 6; scaled back during 2025
+O2007,WP2,,capacity_nameplate,First Solar US,United States of America,North America,2025,actual,13,,,GW,,CdTe modules,,reported,S2001,shareholder letter,A,approximately; from ~6 GW in 2020
+O2008,WP2,,capacity_nameplate,First Solar international,Malaysia;Viet Nam;India,,2025,actual,10.2,,,GW,,CdTe modules,,reported,S2001,,A,of which India 3.2 GW (S2011 gives 3.3 GW at inauguration)
+O2009,WP2,,capacity_nameplate,First Solar global,World,World,2025,actual,23.5,,,GW,,CdTe modules,,reported,S2008,,C,after Louisiana COD Q3 2025
+O2010,WP2,,capacity_announced,First Solar US (incl. South Carolina finishing),United States of America,North America,2027,base,17,,,GW,,CdTe modules,,reported,S2001;S2013,,B,"projection, six US facilities; SC (3.7 GW) finishes Series 6 deposited abroad - adds no US Te demand; company guidance/announcement, not production (scenario=base used because no controlled value fits)"
+O2011,WP2,,capacity_announced,First Solar global target (superseded),World,World,2026,base,25,,,GW,,CdTe modules,,reported,S2010;S2011,,C,">25 GW by 2026 target from 2024; not reached (23.5 GW end-2025); company guidance/announcement, not production (scenario=base used because no controlled value fits)"
+O2012,WP2,,production_guidance,First Solar US,United States of America,North America,2026,base,13.3,,,GW,,CdTe modules,,reported,S2002,,C,"""up to""; Feb 2026 guidance; company guidance/announcement, not production (scenario=base used because no controlled value fits)"
+O2013,WP2,,production_guidance,First Solar India,India,India,2027,base,2.4,2.2,2.6,GW,,CdTe modules,,reported,S2006,,C,"Oct 2026 guidance; CuRe conversion from Q1 2027; company guidance/announcement, not production (scenario=base used because no controlled value fits)"
+O2014,WP2,,sales_guidance,First Solar,World,World,2026,base,16.5,16.0,17.0,GW,,CdTe modules,,reported,S2005;S2007,,C,"cut in Oct 2026 from 17.0-18.2 GW (S2003); company guidance/announcement, not production (scenario=base used because no controlled value fits)"
+O2015,WP2,,utilisation,First Solar fleet,World,World,2026,actual,87,,,%,,CdTe modules,,reported,S2005,Q3 2026,C,"US 98%, India 87%"
+O2016,WP2,,backlog,First Solar,World,World,2026,actual,44,,,GW,,CdTe modules,,reported,S2005;S2007,end Sep 2026,C,deliveries through 2030
+O2017,WP2,,capacity_nameplate,First Solar Malaysia,Malaysia,Other Asia,2026,actual,1.8,,,GW,,CdTe modules,,reported,S2004,,C,binary run/close decision H1 2027
+O2018,WP2,,production,CdTe PV industry (CPIA),World,World,2018,actual,2.7,,,GW,,CdTe modules,,reported,S2018,,C,CPIA via Qianzhan
+O2019,WP2,,production,CdTe PV industry (CPIA),World,World,2022,actual,9.12,,,GW,,CdTe modules,,reported,S2018,,C,vs FS ~9.1 GW (WP1 derived)
+O2020,WP2,,production,CdTe PV industry (CPIA),World,World,2023,actual,11,,,GW,,CdTe modules,,reported,S2018,,C,"""over 11 GW""; conflicts with FS 12.1 GW (S0096) – prefer FS"
+O2021,WP2,,capacity_nameplate,CdTe PV industry,World,World,2024,actual,20,,,GW,,CdTe modules,,reported,S2014,,B,about 20 GW DC global capacity
+O2022,WP2,,market_share,CdTe in world PV market,World,World,2022,actual,3,,,%,,CdTe modules,,reported,S2015,Section 1,B,US utility-scale ~34%
+O2023,WP2,,market_share,c-Si share of PV production,World,World,2024,actual,98,,,%,,,,reported,S2034,Quick facts,B,ITRPV via Fraunhofer
+O2024,WP2,,production,PV modules all technologies,World,World,2024,actual,726,,,GW,,PV modules,,reported,S2033,,B,"China 627, India 24, USA 23"
+O2025,WP2,,production,PV modules all technologies (CPIA),World,World,2025,actual,693.6,,,GW,,PV modules,,reported,S2032,,C,"down 4.4%; capacity 1,430 GW"
+O2026,WP2,HPT,te_intensity_content,CdTe module (Sartor et al.),World,World,2024,actual,49,,,t/GW,contained,CdTe absorber,,reported,S2014,text,B,"Te in module; 3 um pure CdTe, 19% module; no recycling credit"
+O2027,WP2,HPT,te_intensity_content,First Solar Series 6 (AGU abstract),World,World,2021,actual,37.7,,,t/GW,contained,CdTe absorber,,reported,S2017,abstract,C,basis inferred as content
+O2028,WP2,HPT,te_intensity_content,CdTe module (Marwede & Reller),World,World,2010,actual,60,,,t/GW,contained,CdTe absorber,,reported,S2016,Section 3,B,"0.06 g/Wp; 11.7%, 2 um"
+O2029,WP2,HPT,te_intensity_feedstock,CdTe industry scenarios (Marwede & Reller),World,World,2010,actual,,82,187,t/GW,contained,Te feedstock,,reported,S2016,Section 4,B,"gross feedstock incl. utilisation losses, scenario range; source estimate"
+O2030,WP2,HPT,te_intensity_feedstock,CdTe industry (Fthenakis 2009 via Marwede),World,World,2008,actual,100,,,t/GW,contained,Te feedstock,,reported,S2016,,C,2008 demand; personal communication
+O2031,WP2,HPT,te_intensity_consumption,"CdTe panels (USGS, from Zweibel 2010)",World,World,2010,actual,91,,,t/GW,contained,Te consumed,,reported,S0076,text,B,used by USGS through MYB 2019; dated
+O2032,WP2,HPT,te_intensity_gross_implied,CdTe PV industry,World,World,2024,actual,60,,,t/GW,contained,Te consumed,,derived,S0035;S2010;S2014,,D,"1,308 t x 73% / ~15.8 GW (FS 15.5 + ~0.3 non-FS)"
+O2033,WP2,,end_use_share_solar,World (USGS),World,World,2025,actual,70,,,%,contained,,,reported,S0001,,A,"source estimate; thermo 15, metallurgy 10, other 5"
+O2034,WP2,,end_use_share_solar,World (SCRREEN2 citing SDTA 2019),World,World,2019,actual,40,,,%,contained,,,reported,S0050,Table 2,B,"thermo 30, metallurgy 15, chemical 10, rubber 5; same stale split as USGS"
+O2035,WP2,SEC,recycling_recovery_rate,First Solar recycling,World,World,2025,actual,95,,,%,,all module materials,,reported,S2035,,C,"average material recovery; semiconductor reuse ""up to 90%"" (S2036)"
+O2036,WP2,,market_value_tec,Global TEC modules (DIResearch),World,World,2025,actual,1222,,,USD million,,TEC modules,,reported,S2028,abstract,D,source estimate; CAGR 11.9% to 2032
+O2037,WP2,,market_value_microtec,Global micro-TEC (Intel MR),World,World,2025,actual,1350,,,USD million,,micro-TEC,,reported,S2029,abstract,D,source estimate; CAGR 14% to 2034; telecom 38%
+O2038,WP2,,market_value_te,EU thermoelectric market (baseline),EU,Europe,2029,actual,258,199,343,USD million,,TE devices,,reported,S2025,,B,source estimate; CAGR 9.1%
+O2039,WP2,HPT,sales_7N_te,Shandong Humon (Hengbang),China,China,2025,actual,,12,16,t,contained,Te metal,7N,reported,S2030,,D,uncorroborated investor blog
+O2040,WP2,,units_deployed,Phononic TECs for optics,World,World,2025,actual,25,,,million units,,TEC modules,,reported,S2027,,D,"cumulative, "">25 million"""

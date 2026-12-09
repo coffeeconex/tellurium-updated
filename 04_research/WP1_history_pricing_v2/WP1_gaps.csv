@@ -1,0 +1,20 @@
+gap_id,wp,description,impact,workaround,status
+G006,WP1;WP6,China Te metal (HS 2804500001) export/import tonnages and values 2023-2026: still not found in any free source after WP1 search,high,Manual GAC online query (stats.customs.gov.cn); partner mirror data (Japan Korea Malaysia Viet Nam India imports from China); CdTe exports as proxy,open
+G007,WP1,Paid benchmark daily/monthly price history (Argus Fastmarkets Asian Metal SMM) not used; WP1 built annual series 2008-2025 on three USGS bases plus dated monthly points 2012-2020 and 2025-2026,high,USGS annual averages; dated intra-year points; SMM free snapshots; customs unit values,partly_closed
+G013,WP1,"2010-2012 data: MYB 2012 (fetched) fills country values, US trade and prices; MCS 2011-2014 seen as snippets only; Data Series 140 not retrieved",medium,See G020 and G021,partly_closed
+G016,WP2,China consumption conflict (Antaike 600 t 2022 vs CNIA 246-262 t 2023-24): definitions not published; arithmetic supports CNIA = end-use excl. Te in exported CdTe and Antaike = first-use incl. CdTe for export (inference),medium,Use inferred scope labels; request methodology from CNIA rare-metals branch and Antaike,partly_closed
+G020,WP1,Original PDFs of MCS 2011-2014 not fetched; MCS 2011 numeric tables unseen,medium,Fetch per-commodity sheets from USGS archive (mcs-2011..2014-tellu.pdf),open
+G021,WP1,USGS Data Series 140 tellurium sheet and SIR 2012-5188 (Metal prices in the US through 2010) not retrieved,medium,Search usgs.gov ds140 tellurium and pubs.usgs.gov/sir/2012/5188,open
+G022,WP1;WP6,China full-year 2025 CdTe exports and monthly CdTe exports Jan 2026 and May-Nov 2026 not found,high,SMM/Mysteel free news; GAC portal,open
+G023,WP1,Rotterdam 99.99% annual prices 2018-2022 on an unambiguous basis; USGS labels the same numbers 99.95% and 99.99% in different editions,medium,Fetch MYB 2018-2021 Table 1 via mirrors,open
+G024,WP1,MYB 2018 and MYB 2020 Table 7 not read directly (Japan Russia Sweden Canada Uzbekistan 2014-2020 beyond values carried from MYB 2022),medium,Fetch MYB tables via search mirrors (e.g. IndexMundi),open
+G025,WP1,WMD 2020 and WMD 2022 editions not opened; BGS WMP 2013-2017 China values not re-verified,low,Download WMD PDFs from bmf.gv.at; BGS archive,open
+G026,WP1,2021 US imports by country and value not retrieved (MYB 2021 fetch blocked),low,USITC DataWeb HTS 2804500020,open
+G027,WP1;WP6,"Customs data not retrieved: UN Comtrade/WITS HS 280450 (boron+Te), Eurostat CN 28045090, Japan, Korea, Canada, Hong Kong, Philippines",medium,Comext and national portals; clean boron component at 8-10 digit,open
+G028,WP1,Many USGS values 2018-2025 (MCS 2020 2021 2024 2025; MYB 2019-2022) and BGS 2019-2024 rest on search snippets because pubs.usgs.gov blocked fetches,medium,Spot-check against PDFs in the WP1 review pass (08_reviews),open
+G029,WP1;WP3,USGS China series jumps 307 t (2018) to 450 t (2019) in the revised China chapter; coverage/definition change (e.g. secondary refining) unexplained,high,Compare with BGS 2019 461 t; Chinese company and industry data; ask USGS country specialist,open
+G030,WP1;WP2,No public dataset of Te consumption by region,medium,Proxy from CdTe export destinations and First Solar plant locations,open
+G031,WP1;WP8,No public evidence on Chinese State Reserve Bureau Te purchases or on producer/consumer stocks since the 2019 Fanya auction,medium,Monitor Chinese press; treat stock change as assumption in balances,open
+G032,WP1;WP4a,Kennecott Te circuit capacity conflict (MYB 2021 10 t/y vs Rio Tinto 20 t/y) and actual output unknown,low,Rio Tinto annual reports; 5N Plus disclosures,open
+G033,WP1;WP7,Volumes and prices in 5N Plus-First Solar supply agreements (4 Jun 2024; 5 Aug 2025) not disclosed,low,5N Plus MD&A and AIF; First Solar 10-K,open
+G034,WP1;WP8,"Vital 2024 global consumption 1,308 t exceeds USGS 2024 output 981 t (excl US); gap unexplained (US output, unreported countries, stock draw or double counting)",medium,Reconcile in WP8 balance with ranges,open

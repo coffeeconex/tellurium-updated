@@ -1,0 +1,10 @@
+company,plant,country,region,series,status,nameplate_gw,nameplate_as_of,output_gw,output_year,te_deposited_here,source_ids,value_type,confidence,notes
+First Solar,US fleet (Perrysburg/Lake Twp OH; Trinity AL; New Iberia LA),United States,North America,S6/S7,operating,~13 (to 14 at full ramp),2025-12-31,4.4|10.0,2023|2025,yes,S2001;S0001;S2503,reported|derived,A,2025 US derived 16.1-2.8-3.3; LA ramp H1 2027
+First Solar,Chennai (Tamil Nadu),India,India,S7,operating,3.2,2025-12-31,0.6|2.8,2023|2025,yes,S0046;S2001,reported,A,CuRe conversion Q1 2027; 2027 output 2.2-2.6 guided
+First Solar,Kulim,Malaysia,Other Asia,S6,operating (low throughput),1.8,2026-10-29,,,yes,S2502,reported,B,binary run/shut decision H1 2027
+First Solar,Ho Chi Minh City,Vietnam,Other Asia,S6,operating,~5.2,2025-12-31,3.3 (MY+VN),2025,yes,S2008;S2001,derived,C,7.0-1.8
+First Solar,Gaffney SC finishing,United States,North America,S6 finishing,operating phase 1 / announced phase 2,3.7,2026-10-29,2.2-2.5 (2027 guide),2027,no,S2008;S2502,reported,B,no Te deposited in US
+First Solar,US total incl. SC,United States,North America,,announced,>17,2027,,,,S2001,reported,B,not production
+Advanced Solar Power (Longyan),Hangzhou line,China,China,large-format,operating (ramping),0.5,2025,,,yes,S2519,reported,C,2.9 million m2/yr; 17.4% module eff.
+CNBM/Triumph (Chengdu; Handan; others),multiple,China,China,BIPV,announced/partly operating,unverified (1.5 GW phase-1 plans),2022,,,yes,S2520;S2019;S2020,reported,D,
+Global CdTe,all,World,World,,operating,~20,2024,~15.1|16,2024,,S2014;S2516,reported,B,

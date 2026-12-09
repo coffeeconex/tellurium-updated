@@ -1,0 +1,69 @@
+source_id,title,publisher,author,publication_date,url,source_type,default_grade,paywalled,access_date,local_file,notes
+S0001,Mineral Commodity Summaries 2026 - Tellurium,USGS,D.M. Flanagan,2026-02-06,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf,geological_survey,A,no,2026-12-07,,fetched; prices from Argus
+S0002,Mineral Commodity Summaries 2026 (full),USGS,,2026-02-06,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf,geological_survey,A,no,2026-12-07,,Table 4 export controls
+S0003,Mineral Commodity Summaries 2025 - Tellurium,USGS,D.M. Flanagan,2025-01,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-tellurium.pdf,geological_survey,A,no,2026-12-07,,snippet only (fetch blocked)
+S0004,Mineral Commodity Summaries 2024 - Tellurium,USGS,D.M. Flanagan,2024-01,https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-tellurium.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0005,Mineral Commodity Summaries 2023 - Tellurium,USGS,D.M. Flanagan,2023-01,https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-tellurium.pdf,geological_survey,A,no,2026-12-07,,fetched
+S0006,Mineral Commodity Summaries 2022 - Tellurium,USGS,C.S. Anderson,2022-01,https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-tellurium.pdf,geological_survey,A,no,2026-12-07,,fetched
+S0007,Mineral Commodity Summaries 2021,USGS,,2021-01,https://pubs.usgs.gov/periodicals/mcs2021/mcs2021.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0008,Mineral Commodity Summaries 2020,USGS,,2020-01,https://pubs.usgs.gov/periodicals/mcs2020/mcs2020.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0009,Mineral Commodity Summaries 2017,USGS,,2017-01,https://apps.usgs.gov/minerals-information-archives/mcs/mcs2017.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0010,Mineral Commodity Summaries 2016 - Tellurium,USGS,,2016-01,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/selenium/mcs-2016-tellu.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0011,Mineral Commodity Summaries 2015 - Tellurium,USGS,,2015-01,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/selenium/mcs-2015-tellu.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0012,2022 Minerals Yearbook - Selenium and Tellurium [advance release],USGS,D.M. Flanagan,2025-09,https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-selenium-tellurium.pdf,geological_survey,A,no,2026-12-07,,fetched; Tables 1 5 7
+S0013,2021 Minerals Yearbook - Selenium and Tellurium [advance release],USGS,,2025-02,https://pubs.usgs.gov/myb/vol1/2021/myb1-2021-selenium-tellurium.pdf,geological_survey,A,no,2026-12-07,,snippet only
+S0014,Japan country page (2024 Minerals Yearbook),USGS,,2026,https://www.usgs.gov/centers/national-minerals-information-center/japan,geological_survey,A,no,2026-12-07,,
+S0015,Production of mineral commodities ... of China (OFR 2026-1018),USGS,,2026,https://pubs.usgs.gov/publication/ofr20261018/full,geological_survey,A,no,2026-12-07,,China Te 725 t 77%
+S0016,Methodology ... 2025 U.S. List of Critical Minerals (OFR 2025-1047),USGS,,2025,https://pubs.usgs.gov/publication/ofr20251047/full,geological_survey,A,no,2026-12-07,,US output modelled from slimes
+S0017,Global tellurium supply potential from electrolytic copper refining,Resources Conservation & Recycling 184:106434,Nassar Kim Frenzel Moats Hayes,2022-06-05,https://pubs.usgs.gov/publication/70232114,peer_reviewed,B,no,2026-12-07,,
+S0018,USGS Critical Minerals Review 2022,USGS / Mining Engineering,,2023-05,https://apps.usgs.gov/minerals-information-archives/articles/USGS-Critical-Minerals-Review-2022.pdf,geological_survey,B,no,2026-12-07,,
+S0019,World Mineral Production 2020-2024,BGS,,2026,https://nora.nerc.ac.uk/id/eprint/541620/1/WMP_2020%20to%202024.pdf,geological_survey,A,no,2026-12-07,,snippet
+S0020,World Mineral Production 2019-2023,BGS,,2025,https://nora.nerc.ac.uk/id/eprint/539285/1/WMP_2019-2023_COMPLETE.pdf,geological_survey,A,no,2026-12-07,,snippet
+S0021,World Mineral Production 2013-2017,BGS,,2019,https://nora.nerc.ac.uk/id/eprint/534467/1/WMP_2013_2017.pdf,geological_survey,A,no,2026-12-07,,snippet
+S0022,World Mining Data 2026,Austrian Federal Ministry of Finance,Reichl Schatz,2026,https://www.bmf.gv.at/dam/jcr:b778238b-9952-4fee-84ab-f3293b00c4e9/WMD%202025.pdf,gov_stats,B,no,2026-12-07,,file name says 2025
+S0023,World Mining Data 2025,Austrian Federal Ministry of Finance,Reichl Schatz,2025,https://www.world-mining-data.info/wmd/downloads/PDF/WMD%202025.pdf,gov_stats,B,no,2026-12-07,,
+S0024,World Mining Data 2024,Austrian Federal Ministry of Finance,Reichl Schatz,2024,https://www.world-mining-data.info/wmd/downloads/PDF/WMD%202024.pdf,gov_stats,B,no,2026-12-07,,
+S0025,World Mining Data 2023,Austrian Federal Ministry of Finance,Reichl Schatz,2023,https://world-mining-data.info/wmd/downloads/PDF/WMD2023.pdf,gov_stats,B,no,2026-12-07,,
+S0026,World Mining Data 2022,Austrian Federal Ministry,Reichl Schatz,2022,https://www.world-mining-data.info/wmd/downloads/PDF/WMD2022.pdf,gov_stats,B,no,2026-12-07,,
+S0027,World Mining Data 2017,Austrian Federal Ministry,Reichl Schatz Zsak,2017,https://www.world-mining-data.info/wmd/downloads/PDF/WMD2017.pdf,gov_stats,B,no,2026-12-07,,2011-15 totals far below later editions
+S0028,World Mining Data 2020,Austrian Federal Ministry,Reichl Schatz,2020,https://www.world-mining-data.info/wmd/downloads/PDF/WMD2020.pdf,gov_stats,B,no,2026-12-07,,
+S0029,SMM tellurium weekly (RMB 798.5/kg),Shanghai Metals Market,,2026-10,https://news.metal.com/newscontent/104165088-several-mt-in-metal-content-of-crude-selenium-traded-successfully-at-a-major-plant-in-northwest-china-smm-selenium,trade_press,C,no,2026-12-07,,
+S0030,SMM Bismuth/Selenium/Tellurium price page,Shanghai Metals Market,,2026-10-08,https://www-old.metal.com/Bismuth-Selenium-Tellurium,trade_press,C,no,2026-12-07,,free snapshot; history paid
+S0031,MOFCOM/GAC Announcement No.10 of 2025 (reproduced),SMM news,,2025-02-04,https://news.metal.com/newscontent/103158882-ministry-of-commerce-and-general-administration-of-customs-export-controls-imposed-on-tungsten-tellurium-bismuth-molybdenum-and-indium-related-items,regulation,A,no,2026-12-07,,2804500001
+S0032,Decision to implement export controls ... (policy record),IEA Policies Database,,2025,https://www.iea.org/policies/26795-decision-to-implement-export-controls-on-tungsten-tellurium-bismuth-molybdenum-and-indium-related-items,regulation,B,no,2026-12-07,,
+S0033,Commercial Information Circular 135/2025,HKSAR Trade and Industry Dept,,2025-02-07,https://www.tid.gov.hk/en/tradecircular/2025/ci1352025.html?categoryId=27,regulation,A,no,2026-12-07,,
+S0034,China's export controls on critical raw materials inventory,Global Trade Alert,,2025,https://globaltradealert.org/blog/chinese-export-controls-on-critical-raw-materials-inventory,other,C,no,2026-12-07,,41 HS10 codes
+S0035,Tepid demand may cut China's tellurium prices further,Argus Media (free news),,2025-07-07,https://www.argusmedia.com/metals-platform/newsandanalysis/article/2707371-Tepid-demand-may-cut-China-s-tellurium-prices-further,trade_press,C,no,2026-12-07,,via subagent snippet; cites Vital and CNIA
+S0036,Market reacts cautiously to China's export control,Fastmarkets (free insight),,2025-02,https://www.fastmarkets.com/insights/market-reacts-cautiously-to-chinas-immediate-export-control-on-certain-critical-metals/,trade_press,C,no,2026-12-07,,
+S0037,Jiemian report on Te export controls (Sina),Jiemian/Sina Finance,,2025-02-06,https://finance.sina.com.cn/jjxw/2025-02-06/doc-ineiptny1596624.shtml,trade_press,C,no,2026-12-07,,GAC CdTe; SMM prices
+S0038,CdTe export 2024 summary,Gelonghui,,2025,https://m.gelonghui.com/p/1738277,trade_press,C,no,2026-12-07,,
+S0039,China refined bismuth output... (CdTe exports 2026),SMM,,2026-06-03,https://news.metal.com/newscontent/103936281-Chinas-Refined-Bismuth-Output-to-Drop-17-in-May-2026-Amid-Tight-Raw-Material-Supply,trade_press,C,no,2026-12-07,,
+S0040,Rio Tinto Kennecott interview,GBR Western USA Mining 2025,,2025,https://projects.gbreports.com/western-usa-mining-2025/rio-tinto-kennecott-interview,company_presentation,C,no,2026-12-07,,about 20 t/y
+S0041,Utah's Kennecott mine recovers tellurium,Utah Business,,2024-04-24,https://www.utahbusiness.com/industry/2024/04/24/utah-kennecott-mine-recovers-tellurium/,trade_press,C,no,2026-12-07,,
+S0042,Combined Nomenclature 2011 Section VI,CBS / EU,,2010-09-30,https://www.cbs.nl/-/media/imported/onze-diensten/methoden/classificaties/documents/2012/29/2011-cn-06.pdf?sc_lang=en-gb,customs,A,no,2026-12-07,,
+S0043,Export Control Handbook for Chemicals,EC JRC,,2019,https://publications.jrc.ec.europa.eu/repository/bitstream/JRC117839/kjna29879enn.pdf,regulation,A,no,2026-12-07,,Te 2804.50.90 6C002.a
+S0044,HTS 2804 tariff (2804.50.00.20 Tellurium),Flexport (USITC HTS mirror),,2026,https://www.flexport.com/data/hs-code/2804-hydrogen-rare-gases-and-other-nonmetals/,customs,B,no,2026-12-07,,verify on hts.usitc.gov
+S0045,Boron; tellurium imports by country 2019,WITS/UN Comtrade,,2019,https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2019/tradeflow/Imports/partner/WLD/product/280450,customs,B,no,2026-12-07,,
+S0046,First Solar Form 10-K FY2025,First Solar / SEC,,2026-02,https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm,company_filing,A,no,2026-12-07,,no Te tonnages
+S0047,China export HS8 boron; tellurium,CEIC,,2026,https://www.ceicdata.com/en/china/rmb-hs28-inorganic-chemicals-organic-or-inorganic-compounds-of-precious-metals-of-rareearth-metals-of-radioactive-elements-or-of-isotopes/cn-export-hs-8-boron-tellurium,customs,C,yes,2026-12-07,,snippet only
+S0048,Japan Customs tariff schedule Ch.28 (2024),Japan Customs,,2024-04-01,https://www.customs.go.jp/english/tariff/2024_04_01/data/e_28.htm,customs,A,no,2026-12-07,,2804.50-000 combined
+S0049,Study on the Critical Raw Materials for the EU 2023,European Commission,,2023,https://cepi.eoi.es/sites/default/files/documents/Study%202023%20CRM%20Assessment.pdf,agency_report,B,no,2026-12-07,,
+S0050,SCRREEN2 factsheet Tellurium,SCRREEN2 (EU H2020),,2023-08,https://scrreen.eu/wp-content/uploads/2023/08/SCRREEN2_factsheets_TELLURIUM.pdf,agency_report,B,no,2026-12-07,,EOL-RR <1%
+S0051,China adds export restrictions for thin-film solar minerals,pv magazine USA,,2025-02-07,https://pv-magazine-usa.com/2025/02/07/china-adds-export-restrictions-for-thin-film-solar-minerals/,trade_press,C,no,2026-12-07,,cites Dongguan Securities 750 t
+S0052,Sri Lanka Customs tariff Chapter 28,Sri Lanka Customs,,2023,https://www.customs.gov.lk/wp-content/uploads/2023/05/Chapter-28.pdf,customs,A,no,2026-12-07,,Te waste line example
+S0053,KORUS FTA Korean tariff schedule,Korea MOTIE,,2007,https://fta.motir.go.kr/webmodule/_PSD_FTA/us/doc/kor/05-02MarketAccess_KORnotes_kor.pdf,customs,B,no,2026-12-07,,via subagent; HSK 2804502000
+S0054,China's mineral export restrictions: market impacts,Swedish Institute of International Affairs,,2025,https://www.ui.se/globalassets/ui.se-eng/publications/other-publications/chinas-mineral-export-restrictions_market-impacts-and-implications_nkk_2025.pdf,agency_report,B,no,2026-12-07,,Te not quantified
+S0055,China export controls status tracker,Materials Dispatch,,2026-10,https://www.materialsdispatch.com/en/policy-tracker,other,C,no,2026-12-07,,
+S0056,Tellurium price history (quotes Argus 12 May 2026),vester.si,,2026,https://vester.si/our-elements/elements/tellurium/market/,other,C,no,2026-12-07,,secondary of paywalled Argus
+S0057,Tellurium Metal 99.99% price,ScrapMonster,,2026-08-24,https://www.scrapmonster.com/metal-prices/tellurium-metal-9999-min-price/805,other,D,no,2026-12-07,,method unknown
+S0058,Tellurium price today,MeltValue,,2026-12-05,https://meltvalue.com/tellurium-price,other,D,no,2026-12-07,,method unknown
+S0059,Fastmarkets tellurium price assessments,Fastmarkets,,,,trade_press,C,yes,2026-12-07,,gap
+S0060,Argus Non-Ferrous Markets tellurium,Argus Media,,,,trade_press,C,yes,2026-12-07,,USGS price source
+S0061,Asian Metal tellurium prices,Asian Metal,,,,trade_press,C,yes,2026-12-07,,gap
+S0062,SMM historical price database,Shanghai Metals Market,,,,trade_press,C,yes,2026-12-07,,gap
+S0063,Project Blue / CRU / BNEF tellurium market reports,various,,,,other,C,yes,2026-12-07,,gap
+S0064,ICSG World Copper Factbook,International Copper Study Group,,,,agency_report,B,no,2026-12-07,,not accessed in WP0
+S0065,China export controls summary table (suspensions and still-valid measures),Pillsbury Winthrop Shaw Pittman,,2025-11,,other,C,no,2026-12-07,,via enricher; URL not captured
+S0066,MOFCOM suspension extension report,ChemRadar,,2026-11,,trade_press,C,no,2026-12-07,,via enricher; URL not captured
+S0067,Rio Tinto starts tellurium production at Kennecott (media release; Form 6-K),Rio Tinto,,2022-05-11,,company_filing,A,no,2026-12-07,,via enricher and USGS MYB 2022 reference; URL not captured
+S0068,Rio Tinto Form 6-K (Kennecott tellurium plant investment),Rio Tinto / SEC,,2021-03-08,,company_filing,A,no,2026-12-07,,via enricher; URL not captured

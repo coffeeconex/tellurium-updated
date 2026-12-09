@@ -1,0 +1,12 @@
+relationship_id,supplier,buyer,product,agreement,binding,volume_t,qualification,evidence_date,source_ids,notes
+RL4A01,Codelco (Chuquicamata; Ventanas; Potrerillos refineries),PRM Mejillones (LS MnM 66% / Codelco 34%),anode slimes,toll processing since 2016,unknown,,unknown,2026-01-14,S4646;S4647,"Au and Ag returned to Codelco; PRM sells Pd, Pt, Se; Te fate unknown"
+RL4A02,PT Smelting Gresik,unnamed buyers in Japan,anode slimes,"sales (historical, until ~2024)",unknown,,unknown,2023-04-05,S4620,About 2000 t/y slimes per WP4a; flow ended when PMR started
+RL4A03,PT Smelting Gresik,PTFI Precious Metals Refinery Gresik,anode slimes,intra-group processing from 2025,unknown,,unknown,2026,S4004,PMR products omit Te
+RL4A04,Atlantic Copper Huelva,specialised refineries mainly in Asia (unnamed),anode slimes,sales,unknown,,unknown,,S4640,Separate from Cu2Te product; buyer names not public
+RL4A05,Kamoa Copper,CITIC Metal (HK) and Gold Mountains International (Zijin),Cu anodes (Te-bearing),offtake: 80% of anode combined (split between the two buyers not disclosed),yes,,unknown,2025-07-08,S4608;S3110,Te follows anodes to unnamed refineries
+RL4A06,Kamoa Copper,Trafigura Asia Trading,Cu anodes (Te-bearing),offtake: 20% of anode; 3-year term signed June 2025,yes,,unknown,2025-07-08,S4608,Advance-payment detail from Ivanhoe Jan 2025 release (URL not captured)
+RL4A07,Kamoa Copper,Lualaba Copper Smelter,Cu concentrate (toll smelted to blister),toll smelting,unknown,,unknown,2026,S3109;S4607,S3109 describes a 10-year processing deal
+RL4A08,Asarco Amarillo refinery,unnamed processor in Mexico,semirefined Se and Te,sales/export,unknown,,unknown,2018,S3016,USGS MYB 2018; current status unknown (R0003 idle since 2019)
+RL4A09,Freeport El Paso refinery,unnamed buyer in Asia,Te-bearing semirefined material,export,unknown,,unknown,2018,S3016,Consistent with MCS 2026 statement that US Cu2Te is exported
+RL4A10,Glencore Horne smelter,Glencore CCR Montreal-Est,Cu anodes (Te-bearing),intra-group,yes,,unknown,2025,S4602,CCR also refines anodes from other Glencore smelters and third parties
+RL4A11,Glencore CCR Montreal-Est,unnamed customers,TeO2,sales,unknown,,unknown,,S4601,Buyer not named; possibly 5N Plus (not evidenced)

@@ -1,0 +1,16 @@
+company,plant,country,region,series,status,nameplate_gw,nameplate_as_of,output_gw,output_year,te_deposited_here,source_ids,value_type,confidence,notes
+First Solar,Perrysburg + Lake Township OH (2 plants),United States of America,North America,Series 6,operating,3.6,2023,,,yes,S2008;S2010,reported,C,combined after 0.6 GW expansion
+First Solar,Ohio third plant,United States of America,North America,Series 7,operating,3.5,2023,,,yes,S2011,reported,B,
+First Solar,Lawrence County AL,United States of America,North America,Series 7,operating,3.5,2024,,,yes,S2012,reported,A,commissioned 2024
+First Solar,Iberia Parish LA,United States of America,North America,Series 7,operating (ramping),3.5,2025-08,,,yes,S2008;S2012,reported,C,COD Aug 2025; ramp to full in 2026
+First Solar,US total,United States of America,North America,,operating,13,2025,10.0,2025,yes,S2001;S2002,reported,A,~13 GW nameplate end-2025
+First Solar,Gaffney SC finishing plant,United States of America,North America,Series 6 finishing,announced/started 2026,3.7,2026,,,no,S2008;S2037,reported,C,finishes modules deposited in Vietnam/Malaysia; no extra Te demand
+First Solar,US total incl. SC,United States of America,North America,,announced,17,2027,,,partly,S2001;S2013,reported,A,projection
+First Solar,Chennai (Tamil Nadu),India,India,Series 7,operating,3.2,2025,2.8,2025,yes,S2001;S2011,reported,A,CuRe conversion from Q1 2027
+First Solar,Kulim,Malaysia,Other Asia,Series 6,operating (decision H1 2027),1.8,2026,,,yes,S2004,reported,C,run full or close
+First Solar,Ho Chi Minh City,Viet Nam,Other Asia,Series 6,operating (semi-finished for SC),,,,,yes,S2004;S2038,reported,C,Malaysia+Vietnam ~7 GW nameplate (S2008) and 3.3 GW output 2025 (S2001); 9.13 M modules/yr
+First Solar,Global,World,World,,operating,23.5,2025,16.1,2025,,S2008;S2001,reported,C,
+CNBM (Triumph/Kaisheng),Chengdu,China,China,CdTe power glass,operating,,,,,yes,S2020,reported,C,capacity not published
+CNBM (Triumph/Kaisheng),Handan,China,China,CdTe power glass,operating,,,,,yes,S2019,reported,C,~1 million m2/yr = ~0.15-0.2 GW at 15-17% (our derivation)
+Advanced Solar Power (Hangzhou),Hangzhou,China,China,CdTe modules,operating,,,,,yes,S2018,reported,C,capacity not found
+All China non-FS CdTe,,China,China,,estimate,,,0.3,2025,yes,,estimate,D,WP2 assumption (G203)

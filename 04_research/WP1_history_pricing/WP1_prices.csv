@@ -1,0 +1,79 @@
+date,period,price,currency,unit,product,purity,location_basis,price_type,source_ids,confidence,notes
+2008,year,210.58,US$,US$/kg,metal,99.95%,UK,annual_average,S0069,B,indicative; Mining Journal UK lump & powder 99.95% basis; revised; differs from 2009+
+2009,year,157.5,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0069,B,indicative; Metal-Pages; revised
+2010,year,221.25,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0069,B,indicative; Series A; Metal-Pages via USGS MYB2012 Table 1; MCS2013/2015 label same values 99.95%
+2011,year,349.35,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0069,B,indicative; Series A; Metal-Pages via USGS MYB2012 Table 1; MCS2013/2015 label same values 99.95%
+2012,year,149.66,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0069,B,indicative; Series A; Metal-Pages via USGS MYB2012 Table 1; MCS2013/2015 label same values 99.95%
+2013,year,112.05,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,annual_average,S0070,B,indicative; Series A; Argus via USGS MYB2017 Table 1
+2014,year,119.37,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,annual_average,S0070,B,indicative; Series A; Argus via USGS MYB2017 Table 1
+2015,year,78.12,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,annual_average,S0070,B,indicative; Series A; Argus via USGS MYB2017 Table 1
+2016,year,31.45,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,annual_average,S0070,B,indicative; Series A; Argus via USGS MYB2017 Table 1; revised
+2017,year,37.63,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,annual_average,S0070,B,indicative; Series A; Argus via USGS MYB2017 Table 1
+2014,year,117,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS),annual_average,S0011,B,indicative; MCS2015 source estimate; superseded (MCS2016 119)
+2014,year,113,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0071,B,indicative; Series B; MCS2019
+2015,year,79,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0071,B,indicative; Series B; MCS2019
+2016,year,36,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0071,B,indicative; Series B; MCS2019
+2017,year,38,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0071,B,indicative; Series B; MCS2019
+2018,year,79,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0071,B,indicative; Series B; MCS2019; source estimate
+2016,year,36,US$,US$/kg,metal,99.95%,in warehouse Rotterdam (label per MCS2021),annual_average,S0007,B,indicative; MCS2021 snippet; basis label inconsistent with later FOB US series
+2017,year,38,US$,US$/kg,metal,99.95%,in warehouse Rotterdam (label per MCS2021),annual_average,S0007,B,indicative; MCS2021 snippet; basis label inconsistent with later FOB US series
+2018,year,73,US$,US$/kg,metal,99.95%,in warehouse Rotterdam (label per MCS2021),annual_average,S0007,B,indicative; MCS2021 snippet; basis label inconsistent with later FOB US series
+2019,year,60,US$,US$/kg,metal,99.95%,in warehouse Rotterdam (label per MCS2021),annual_average,S0007,B,indicative; MCS2021 snippet; basis label inconsistent with later FOB US series
+2020,year,55,US$,US$/kg,metal,99.95%,in warehouse Rotterdam (label per MCS2021),annual_average,S0007,B,indicative; MCS2021 snippet; basis label inconsistent with later FOB US series; source estimate
+2018,year,74,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS2022),annual_average,S0006,B,indicative; MCS2022; basis label inconsistent; WP0 memo value
+2019,year,60,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS2022),annual_average,S0006,B,indicative; MCS2022; basis label inconsistent; WP0 memo value
+2020,year,56,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS2022),annual_average,S0006,B,indicative; MCS2022; basis label inconsistent; WP0 memo value
+2021,year,68,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS2022),annual_average,S0006,B,indicative; MCS2022; basis label inconsistent; WP0 memo value
+2017,year,38,US$,US$/kg,metal,99.95%,Rotterdam (label per MCS2022),annual_average,S0006,B,indicative; from WP0 O0075; older basis
+2025,year,120,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0001,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0063; source estimate
+2024,year,74.77,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0001,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0064
+2023,year,79.09,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0001,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0065
+2022,year,70.34,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0001;S0012,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0066
+2021,year,69.72,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0001;S0012,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0067
+2020,year,59.37,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0005,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0068
+2019,year,68.11,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0005,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0069
+2018,year,79.55,US$,US$/kg,metal,99.95%,FOB US warehouse,annual_average,S0005,B,indicative; Series B preferred (MCS2026); Argus via USGS; from WP0 O0070
+2025,year,150,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0001,B,indicative; Series C; Argus via USGS; from WP0 O0071; source estimate
+2024,year,81.54,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0001,B,indicative; Series C; Argus via USGS; from WP0 O0072
+2023,year,76.74,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,annual_average,S0001,B,indicative; Series C; Argus via USGS; from WP0 O0073
+2012-01,month,260,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,quote,S0069,C,indicative; Metal-Pages via USGS MYB2012; range 220-300; midpoint
+2012-08-14,day,110,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,quote,S0069,C,indicative; Metal-Pages via USGS MYB2012; range 90-130; midpoint
+2012-10,month,150,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,quote,S0069,C,indicative; Metal-Pages via USGS MYB2012; late Oct; range 140-160; midpoint
+2012-12,month,117.5,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,quote,S0069,C,indicative; Metal-Pages via USGS MYB2012; year-end; range 105-130; midpoint
+2013-01,month,125,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,quote,S0070,B,indicative; Argus monthly average via USGS MYB2017; about; stable to early 2015
+2016-Q4,quarter,29,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,quote,S0070,B,indicative; Argus monthly average via USGS MYB2017; low
+2017-01,month,30.09,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,quote,S0070,B,indicative; Argus monthly average via USGS MYB2017
+2017-11,month,48.52,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,quote,S0070,B,indicative; Argus monthly average via USGS MYB2017
+2017-12,month,43.03,US$,US$/kg,metal,99.99%,duties unpaid in warehouse Rotterdam,quote,S0070,B,indicative; Argus monthly average via USGS MYB2017
+2018-01,month,52,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0071,B,indicative; USGS text; about
+2018-07,month,100,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0071,B,indicative; USGS text
+2019-01,month,80,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0008,B,indicative; USGS text; about; snippet only
+2019-10,month,65,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0008,B,indicative; USGS text; snippet only
+2020-01,month,65,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0007,B,indicative; USGS text; about; snippet only
+2020-08,month,55,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0007,B,indicative; USGS text; snippet only
+2020-09,month,60,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0007,B,indicative; USGS text; about; snippet only
+2018,year,82,US$,US$/kg,metal,99.95%,US (USGS monthly price),quote,S0071,B,indicative; average Jan to mid-Oct 2018 only
+2023-H1,,582,RMB,RMB/kg,metal,99.99%,ex-works China,quote,S0082,C,indicative; SMM half-year average; no controlled period value for half-year; 2023 avg +22.4% vs 2022
+2024-H1,,577,RMB,RMB/kg,metal,99.99%,ex-works China,quote,S0082;S0037,C,indicative; SMM half-year average; no controlled period value for half-year
+2024,year,597.5,RMB,RMB/kg,metal,99.99%,ex-works China,quote,S0082,C,indicative; SMM 2024 trading range 555-640; midpoint (not an average)
+2025-02-06,day,675,RMB,RMB/kg,metal,99.99%,ex-works China,quote,S0037,C,indicative; SMM via Jiemian; range 670-680; midpoint; from WP0 O0120
+2026-05-12,day,795,RMB,RMB/kg,metal,99.99%,ex-works China,quote,S0056,C,indicative; Argus via vester.si; range 785-805; midpoint; paywalled origin
+2026-10-16,week,798.5,RMB,RMB/kg,metal,99.99%,China,quote,S0029,C,indicative; SMM weekly average to 16 Oct 2026; range 790-807; from WP0 O0118
+2019-12,month,306,RMB,RMB/kg,metal,,China (Yunnan auction of Fanya stock),quote,S0007,C,indicative; auction starting price (~US$43/kg per USGS); 170 t; snippet only
+2026-05-12,day,107.5,US$,US$/kg,metal,99.95%,FOB US warehouse,quote,S0056,C,indicative; Argus via vester.si; range 80-135; midpoint; from WP0 O0119
+2026-05-12,day,115,US$,US$/kg,metal,99.99%,duty unpaid in warehouse Rotterdam,quote,S0056,C,indicative; Argus via vester.si; range 80-150; midpoint; unchanged since 8 Jan 2026
+2026-10-08,day,105.06,US$,US$/kg,metal,99.99%,ex-works China,quote,S0030,C,indicative; SMM; range 103.94-106.18; VAT treatment unverified; from WP0 O0114
+2026-10-08,day,118.75,US$,US$/kg,metal,5N,ex-works China,quote,S0030,C,indicative; SMM; range 117.76-119.73; from WP0 O0115
+2026-10-08,day,394.72,US$,US$/kg,metal,7N,ex-works China,quote,S0030,C,indicative; SMM; range 355.25-434.20; from WP0 O0116
+2026-10-08,day,113.5,US$,US$/kg,metal,99.99%,in warehouse Rotterdam,quote,S0030,C,indicative; SMM; range 111-116; midpoint; from WP0 O0117
+2026-12-07,day,124.51,US$,US$/kg,metal,99.99%,China (aggregator),quote,S0058,D,indicative; aggregator; method opaque; do not use for analysis
+2026-01-07,day,104.39,US$,US$/kg,metal,99.99%,China (aggregator),quote,S0058,D,indicative; aggregator 52-week low; method opaque
+2011,year,185.0,US$,US$/kg,metal,,US imports (HTS 2804.50.00.20),customs_unit_value,S0069,D,indicative; 13.1/70.8 derived
+2011,year,186.8,US$,US$/kg,metal,,US exports (HTS 2804.50.00.20),customs_unit_value,S0069,D,indicative; 7.21/38.6 derived
+2012,year,242.26,US$,US$/kg,metal,,US imports (HTS 2804.50.00.20),customs_unit_value,S0069,A,indicative; stated by USGS
+2012,year,124.35,US$,US$/kg,metal,,US exports (HTS 2804.50.00.20),customs_unit_value,S0069,A,indicative; stated by USGS
+2016,year,67.1,US$,US$/kg,metal,,US imports (HTS 2804.50.00.20),customs_unit_value,S0070,D,indicative; 4.88/72.7 derived
+2017,year,77.9,US$,US$/kg,metal,,US imports (HTS 2804.50.00.20),customs_unit_value,S0070,D,indicative; 12.7/163 derived
+2022,year,102.7,US$,US$/kg,metal,,US imports (HTS 2804.50.00.20),customs_unit_value,S0012,D,indicative; 3.78/36.8 derived; WP0 O0082 rounded to 100
+2024,year,80.8,US$,US$/kg,CdTe,,China exports (GAC),customs_unit_value,S0038,D,indicative; 98.195181/1214.668 derived; gross CdTe; not a metal-price proxy
+2024,year,152.0,US$,US$/kg,CdTe (per kg contained Te),,China exports (GAC),customs_unit_value,S0038,D,indicative; 80.8/0.532 derived; reflects CdTe conversion value

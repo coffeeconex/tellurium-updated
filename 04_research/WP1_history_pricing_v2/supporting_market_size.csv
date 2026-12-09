@@ -1,0 +1,9 @@
+year,volume_t_low,volume_t_high,volume_basis,price_usd_kg_low,price_usd_kg_high,price_basis,value_usd_m_low,value_usd_m_high,value_type,source_ids,confidence,notes
+2011,500,550,USGS world estimate,349.35,349.35,Rotterdam 99.99% annual avg,175,192,derived,S0080;S0069,D,volume x price
+2012,550,600,USGS world estimate,149.66,149.66,Rotterdam 99.99% annual avg,82,90,derived,S0069,D,
+2014,439,439,USGS MYB2017 world,119.37,119.37,Rotterdam 99.99% annual avg,52,52,derived,S0070,D,excludes non-reporting producers
+2016,416,416,USGS MYB2017 world,31.45,31.45,Rotterdam 99.99% annual avg,13,13,derived,S0070,D,
+2017,467,467,USGS MYB2017 world,37.63,37.63,Rotterdam 99.99% annual avg,18,18,derived,S0070,D,
+2022,584,879,MYB2022 as published / China-adjusted,70.34,70.34,99.95% FOB US annual avg,41,62,derived,S0012;S0079;S0001,D,
+2024,981,981,MCS2026 world excl US,74.77,81.54,FOB US 99.95% / Rotterdam 99.99%,73,80,derived,S0001,D,
+2025,1000,1000,MCS2026 world excl US (source estimate),120,150,FOB US 99.95% / Rotterdam 99.99% (source estimates),120,150,derived,S0001,D,valuing China's 80% at China ex-works price gives ~105-115 (estimate)

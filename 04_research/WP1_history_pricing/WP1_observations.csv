@@ -1,0 +1,310 @@
+obs_id,wp,stage,metric,entity,country,region,year,scenario,value,value_low,value_high,unit,te_basis,product_form,purity,value_type,source_ids,page_ref,confidence,notes
+O0126,WP1,REF,refinery production,USGS MYB2012,Canada,North America,2010,actual,8,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0127,WP1,REF,refinery production,USGS MYB2012,Canada,North America,2011,actual,9,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate; r revised
+O0128,WP1,REF,refinery production,USGS MYB2012,Canada,North America,2012,actual,11,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate; p preliminary
+O0129,WP1,REF,refinery production,USGS MYB2012,Japan,Japan,2010,actual,47,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0130,WP1,REF,refinery production,USGS MYB2012,Japan,Japan,2011,actual,40,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0131,WP1,REF,refinery production,USGS MYB2012,Japan,Japan,2012,actual,45,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0132,WP1,REF,refinery production,USGS MYB2012,Russian Federation,Russia & CIS,2010,actual,34,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0133,WP1,REF,refinery production,USGS MYB2012,Russian Federation,Russia & CIS,2011,actual,34,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0134,WP1,REF,refinery production,USGS MYB2012,Russian Federation,Russia & CIS,2012,actual,35,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate
+O0135,WP1,REF,refinery production,USGS MYB2012,Peru,Latin America,2010,actual,0,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate; USGS '--'
+O0136,WP1,REF,refinery production,USGS MYB2012,Peru,Latin America,2011,actual,0,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate; USGS '--'
+O0137,WP1,REF,refinery production,USGS MYB2012,Peru,Latin America,2012,actual,0,,,t,contained,refined Te,,reported,S0069,Table 7,A,Table 7 'estimated world refinery production'; source estimate; USGS '--'
+O0138,WP1,REF,refinery production,Metal-Pages via USGS MYB2012,China,China,2011,actual,315,,,t,contained,refined Te,,reported,S0069,text p.65.3,C,99.99% min output; trade-press estimate quoted by USGS; not in Table 7
+O0139,WP1,REF,refinery production,Metal-Pages via USGS MYB2012,China,China,2012,actual,175,,,t,contained,refined Te,,reported,S0069,text p.65.3,C,approximate; trade-press estimate quoted by USGS; China 99.99% output fell 44%
+O0140,WP1,REF,refinery production,USGS (Earth Magazine),World,,2011,actual,,500,550,t,contained,refined Te,,reported,S0080,text,B,USGS estimate 500-550 t; snippet only
+O0141,WP1,REF,refinery production,USGS MYB2012,World,,2012,actual,,550,600,t,contained,refined Te,,reported,S0069,text p.65.3,A,USGS estimate from copper refinery data; source estimate; analysts thought 2012 20-30% below 2011
+O0142,WP1,REF,refinery production,Indian Minerals Yearbook 2012,World,,2010,actual,,450,500,t,contained,refined Te,,reported,S0081,text,C,'average world production estimated at 450-500 t per year'; not year-specific; snippet
+O0143,WP1,REF,refinery production,USGS MCS2012 (superseded),Canada,North America,2010,actual,8,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only
+O0144,WP1,REF,refinery production,USGS MCS2012 (superseded),Canada,North America,2011,actual,10,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0145,WP1,REF,refinery production,USGS MCS2012 (superseded),Japan,Japan,2010,actual,51,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only
+O0146,WP1,REF,refinery production,USGS MCS2012 (superseded),Japan,Japan,2011,actual,40,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0147,WP1,REF,refinery production,USGS MCS2012 (superseded),Peru,Latin America,2010,actual,30,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only
+O0148,WP1,REF,refinery production,USGS MCS2012 (superseded),Peru,Latin America,2011,actual,30,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0149,WP1,REF,refinery production,USGS MCS2012 (superseded),Russian Federation,Russia & CIS,2010,actual,34,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only
+O0150,WP1,REF,refinery production,USGS MCS2012 (superseded),Russian Federation,Russia & CIS,2011,actual,35,,,t,contained,refined Te,,reported,S0072,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0151,WP1,REF,refinery production,USGS MCS2013 (superseded),Canada,North America,2011,actual,6,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only
+O0152,WP1,REF,refinery production,USGS MCS2013 (superseded),Canada,North America,2012,actual,10,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0153,WP1,REF,refinery production,USGS MCS2013 (superseded),Japan,Japan,2011,actual,40,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only
+O0154,WP1,REF,refinery production,USGS MCS2013 (superseded),Japan,Japan,2012,actual,35,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0155,WP1,REF,refinery production,USGS MCS2013 (superseded),Russian Federation,Russia & CIS,2011,actual,34,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only
+O0156,WP1,REF,refinery production,USGS MCS2013 (superseded),Russian Federation,Russia & CIS,2012,actual,35,,,t,contained,refined Te,,reported,S0073,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0157,WP1,REF,refinery production,USGS MCS2014 (superseded),Canada,North America,2012,actual,11,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only
+O0158,WP1,REF,refinery production,USGS MCS2014 (superseded),Canada,North America,2013,actual,10,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0159,WP1,REF,refinery production,USGS MCS2014 (superseded),Japan,Japan,2012,actual,45,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only
+O0160,WP1,REF,refinery production,USGS MCS2014 (superseded),Japan,Japan,2013,actual,45,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0161,WP1,REF,refinery production,USGS MCS2014 (superseded),Russian Federation,Russia & CIS,2012,actual,35,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only
+O0162,WP1,REF,refinery production,USGS MCS2014 (superseded),Russian Federation,Russia & CIS,2013,actual,40,,,t,contained,refined Te,,reported,S0074,World Refinery Production table,B,superseded by later MYB; snippet only; source estimate (e)
+O0163,WP1,REF,refinery production,USGS MYB2017,Bulgaria,Europe,2013,actual,5.0,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0164,WP1,REF,refinery production,USGS MYB2017,Bulgaria,Europe,2014,actual,4.9,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0165,WP1,REF,refinery production,USGS MYB2017,Bulgaria,Europe,2015,actual,4.0,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0166,WP1,REF,refinery production,USGS MYB2017,Bulgaria,Europe,2016,actual,4.5,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0167,WP1,REF,refinery production,USGS MYB2017,Bulgaria,Europe,2017,actual,4.5,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0168,WP1,REF,refinery production,USGS MYB2017,Canada,North America,2013,actual,8,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; revised; excludes intermediates exported
+O0169,WP1,REF,refinery production,USGS MYB2017,Canada,North America,2014,actual,8,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; revised; excludes intermediates exported
+O0170,WP1,REF,refinery production,USGS MYB2017,Canada,North America,2015,actual,10,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; excludes intermediates exported
+O0171,WP1,REF,refinery production,USGS MYB2017,Canada,North America,2016,actual,18,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; revised; excludes intermediates exported
+O0172,WP1,REF,refinery production,USGS MYB2017,Canada,North America,2017,actual,49,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; excludes intermediates exported
+O0173,WP1,REF,refinery production,USGS MYB2017,China,China,2013,actual,255,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0174,WP1,REF,refinery production,USGS MYB2017,China,China,2014,actual,320,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0175,WP1,REF,refinery production,USGS MYB2017,China,China,2015,actual,285,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0176,WP1,REF,refinery production,USGS MYB2017,China,China,2016,actual,280,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0177,WP1,REF,refinery production,USGS MYB2017,China,China,2017,actual,290,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0178,WP1,REF,refinery production,USGS MYB2017,Japan,Japan,2013,actual,34.3,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0179,WP1,REF,refinery production,USGS MYB2017,Japan,Japan,2014,actual,36.9,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0180,WP1,REF,refinery production,USGS MYB2017,Japan,Japan,2015,actual,37.4,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7
+O0181,WP1,REF,refinery production,USGS MYB2017,Japan,Japan,2016,actual,32.9,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised
+O0182,WP1,REF,refinery production,USGS MYB2017,Japan,Japan,2017,actual,37.8,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0183,WP1,REF,refinery production,USGS MYB2017,Russian Federation,Russia & CIS,2013,actual,31,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0184,WP1,REF,refinery production,USGS MYB2017,Russian Federation,Russia & CIS,2014,actual,32.5,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0185,WP1,REF,refinery production,USGS MYB2017,Russian Federation,Russia & CIS,2015,actual,35,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0186,WP1,REF,refinery production,USGS MYB2017,Russian Federation,Russia & CIS,2016,actual,35,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0187,WP1,REF,refinery production,USGS MYB2017,Russian Federation,Russia & CIS,2017,actual,44,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate
+O0188,WP1,SLM,Te in anode slimes,USGS MYB2017,South Africa,Africa,2013,actual,7.2,,,t,contained,anode slimes,,reported,S0070,Table 7,A,Table 7
+O0189,WP1,SLM,Te in anode slimes,USGS MYB2017,South Africa,Africa,2014,actual,5.8,,,t,contained,anode slimes,,reported,S0070,Table 7,A,Table 7
+O0190,WP1,SLM,Te in anode slimes,USGS MYB2017,South Africa,Africa,2015,actual,6.3,,,t,contained,anode slimes,,reported,S0070,Table 7,A,Table 7
+O0191,WP1,SLM,Te in anode slimes,USGS MYB2017,South Africa,Africa,2016,actual,6.8,,,t,contained,anode slimes,,reported,S0070,Table 7,A,Table 7
+O0192,WP1,SLM,Te in anode slimes,USGS MYB2017,South Africa,Africa,2017,actual,7.2,,,t,contained,anode slimes,,reported,S0070,Table 7,A,Table 7; source estimate
+O0193,WP1,CON,concentrate production,USGS MYB2017,Sweden,Europe,2013,actual,24.5,,,t,contained,Te concentrate,,reported,S0070,Table 7,A,Table 7; WP0/MCS treat Sweden as concentrate
+O0194,WP1,CON,concentrate production,USGS MYB2017,Sweden,Europe,2014,actual,30.9,,,t,contained,Te concentrate,,reported,S0070,Table 7,A,Table 7; WP0/MCS treat Sweden as concentrate
+O0195,WP1,CON,concentrate production,USGS MYB2017,Sweden,Europe,2015,actual,33.0,,,t,contained,Te concentrate,,reported,S0070,Table 7,A,Table 7; WP0/MCS treat Sweden as concentrate
+O0196,WP1,CON,concentrate production,USGS MYB2017,Sweden,Europe,2016,actual,38.7,,,t,contained,Te concentrate,,reported,S0070,Table 7,A,Table 7; revised; WP0/MCS treat Sweden as concentrate
+O0197,WP1,CON,concentrate production,USGS MYB2017,Sweden,Europe,2017,actual,35.0,,,t,contained,Te concentrate,,reported,S0070,Table 7,A,Table 7; WP0/MCS treat Sweden as concentrate
+O0198,WP1,REF,refinery production,USGS MYB2017,World,,2013,actual,365,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised; excludes US and non-reporting producers
+O0199,WP1,REF,refinery production,USGS MYB2017,World,,2014,actual,439,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised; excludes US and non-reporting producers
+O0200,WP1,REF,refinery production,USGS MYB2017,World,,2015,actual,411,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised; excludes US and non-reporting producers
+O0201,WP1,REF,refinery production,USGS MYB2017,World,,2016,actual,416,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; revised; excludes US and non-reporting producers
+O0202,WP1,REF,refinery production,USGS MYB2017,World,,2017,actual,467,,,t,contained,refined Te,,reported,S0070,Table 7,A,Table 7; source estimate; excludes US and non-reporting producers
+O0203,WP1,REF,refinery production,USGS MCS2015 (superseded),Canada,North America,2013,actual,12,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; superseded by MYB2017
+O0204,WP1,REF,refinery production,USGS MCS2015 (superseded),Canada,North America,2014,actual,10,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0205,WP1,REF,refinery production,USGS MCS2015 (superseded),Japan,Japan,2013,actual,48,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; superseded by MYB2017
+O0206,WP1,REF,refinery production,USGS MCS2015 (superseded),Japan,Japan,2014,actual,45,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0207,WP1,REF,refinery production,USGS MCS2015 (superseded),Russian Federation,Russia & CIS,2013,actual,35,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; superseded by MYB2017
+O0208,WP1,REF,refinery production,USGS MCS2015 (superseded),Russian Federation,Russia & CIS,2014,actual,40,,,t,contained,refined Te,,reported,S0011,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0209,WP1,REF,refinery production,USGS MCS2016 (superseded),Canada,North America,2014,actual,9,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; superseded by MYB2017
+O0210,WP1,REF,refinery production,USGS MCS2016 (superseded),Canada,North America,2015,actual,10,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0211,WP1,REF,refinery production,USGS MCS2016 (superseded),Japan,Japan,2014,actual,32,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; superseded by MYB2017
+O0212,WP1,REF,refinery production,USGS MCS2016 (superseded),Japan,Japan,2015,actual,35,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0213,WP1,REF,refinery production,USGS MCS2016 (superseded),Russian Federation,Russia & CIS,2014,actual,32,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; superseded by MYB2017
+O0214,WP1,REF,refinery production,USGS MCS2016 (superseded),Russian Federation,Russia & CIS,2015,actual,35,,,t,contained,refined Te,,reported,S0010,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0215,WP1,CON,concentrate production,USGS MCS2016 (superseded),Sweden,Europe,2014,actual,31,,,t,contained,Te concentrate,,reported,S0010,World Refinery Production table,A,fetched; superseded by MYB2017
+O0216,WP1,CON,concentrate production,USGS MCS2016 (superseded),Sweden,Europe,2015,actual,40,,,t,contained,Te concentrate,,reported,S0010,World Refinery Production table,A,fetched; source estimate; superseded by MYB2017
+O0217,WP1,REF,refinery production,USGS MCS2016 text,World,,2015,actual,400,,,t,contained,refined Te,,reported,S0010,World Mine Production text,A,fetched; 'estimated at 400 tons'; table world total NA
+O0218,WP1,CON,concentrate production,USGS MCS2016 text,Sweden,Europe,2013,actual,7,,,t,contained,Te concentrate,,reported,S0010,Events text,A,fetched; '7 tons to 31 tons in 2014'; conflicts MYB2017 24.5 t; prefer MYB2017
+O0219,WP1,REF,refinery production,USGS MYB vol III China 2017-18,China,China,2014,actual,320,,,t,contained,refined Te,,reported,S0078,Table 1,B,snippet only
+O0220,WP1,REF,refinery production,USGS MYB vol III China 2017-18,China,China,2015,actual,285,,,t,contained,refined Te,,reported,S0078,Table 1,B,snippet only
+O0221,WP1,REF,refinery production,USGS MYB vol III China 2017-18,China,China,2016,actual,279,,,t,contained,refined Te,,reported,S0078,Table 1,B,snippet only; revised
+O0222,WP1,REF,refinery production,USGS MYB vol III China 2017-18,China,China,2017,actual,291,,,t,contained,refined Te,,reported,S0078,Table 1,B,snippet only
+O0223,WP1,REF,refinery production,USGS MYB vol III China 2017-18,China,China,2018,actual,307,,,t,contained,refined Te,,reported,S0078,Table 1,B,snippet only; source estimate
+O0224,WP1,REF,refinery production,USGS MCS2019 (superseded),China,China,2018,actual,300,,,t,contained,refined Te,,reported,S0071,World Refinery Production table,A,fetched; source estimate
+O0225,WP1,REF,refinery production,USGS MCS2019 (superseded),World,,2018,actual,440,,,t,contained,refined Te,,reported,S0071,World Refinery Production table,A,fetched; source estimate; excl US
+O0226,WP1,REF,refinery production,USGS MCS2020 (superseded),China,China,2018,actual,280,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0227,WP1,REF,refinery production,USGS MCS2020 (superseded),China,China,2019,actual,290,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0228,WP1,REF,refinery production,USGS MCS2020 (superseded),Canada,North America,2018,actual,25,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0229,WP1,REF,refinery production,USGS MCS2020 (superseded),Canada,North America,2019,actual,30,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0230,WP1,REF,refinery production,USGS MCS2020 (superseded),Japan,Japan,2018,actual,58,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0231,WP1,REF,refinery production,USGS MCS2020 (superseded),Japan,Japan,2019,actual,55,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0232,WP1,REF,refinery production,USGS MCS2020 (superseded),Russian Federation,Russia & CIS,2018,actual,42,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0233,WP1,REF,refinery production,USGS MCS2020 (superseded),Russian Federation,Russia & CIS,2019,actual,40,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0234,WP1,CON,concentrate production,USGS MCS2020 (superseded),Sweden,Europe,2018,actual,45,,,t,contained,Te concentrate,,reported,S0008,World Refinery Production table,B,snippet only
+O0235,WP1,CON,concentrate production,USGS MCS2020 (superseded),Sweden,Europe,2019,actual,40,,,t,contained,Te concentrate,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0236,WP1,REF,refinery production,USGS MCS2020 (superseded),Bulgaria,Europe,2018,actual,5,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0237,WP1,REF,refinery production,USGS MCS2020 (superseded),Bulgaria,Europe,2019,actual,5,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0238,WP1,REF,refinery production,USGS MCS2020 (superseded),South Africa,Africa,2018,actual,6,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only
+O0239,WP1,REF,refinery production,USGS MCS2020 (superseded),South Africa,Africa,2019,actual,5,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; source estimate
+O0240,WP1,REF,refinery production,USGS MCS2020 (superseded),World,,2018,actual,460,,,t,contained,refined Te,,reported,S0008,World Refinery Production table,B,snippet only; excl US
+O0241,WP1,REF,refinery production,USGS MYB2019 (superseded),World,,2018,actual,503,,,t,contained,refined Te,,reported,S0076,Table 7,B,snippet only; revised; excl US
+O0242,WP1,REF,refinery production,USGS MYB2019 (superseded),World,,2019,actual,519,,,t,contained,refined Te,,reported,S0076,Table 7,B,snippet only; excl US
+O0243,WP1,REF,refinery production,USGS MYB2019 (superseded),China,China,2019,actual,325,,,t,contained,refined Te,,reported,S0076,Table 7,B,snippet only; source estimate
+O0244,WP1,REF,refinery production,USGS MCS2021 (superseded),World,,2019,actual,520,,,t,contained,refined Te,,reported,S0007,World Refinery Production table,B,snippet only; excl US
+O0245,WP1,REF,refinery production,USGS MCS2021 (superseded),World,,2020,actual,490,,,t,contained,refined Te,,reported,S0007,World Refinery Production table,B,snippet only; source estimate; excl US
+O0246,WP1,REF,refinery production,USGS MYB2020 (superseded),World,,2019,actual,551,,,t,contained,refined Te,,reported,S0077,Table 7,B,snippet only; revised; excl US
+O0247,WP1,REF,refinery production,USGS MYB2020 (superseded),World,,2020,actual,562,,,t,contained,refined Te,,reported,S0077,Table 7,B,snippet only; excl US
+O0248,WP1,REF,refinery production,USGS MYB2020 (superseded),China,China,2020,actual,330,,,t,contained,refined Te,,reported,S0077,Table 7,B,snippet only; source estimate
+O0249,WP1,REF,refinery production,USGS MYB2021 (superseded),World,,2020,actual,611,,,t,contained,refined Te,,reported,S0013,Table 7,B,snippet only; revised; excl US
+O0250,WP1,REF,refinery production,USGS MYB2021 (superseded),World,,2021,actual,609,,,t,contained,refined Te,,reported,S0013,Table 7,B,snippet only; excl US
+O0251,WP1,REF,refinery production,USGS MYB2022,Japan,Japan,2018,actual,57,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0252,WP1,REF,refinery production,USGS MYB2022,Russian Federation,Russia & CIS,2018,actual,70,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0253,WP1,CON,concentrate production,USGS MYB2022,Sweden,Europe,2018,actual,45,,,t,contained,Te concentrate,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0254,WP1,REF,refinery production,USGS MYB2022,Canada,North America,2018,actual,15,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs); source estimate
+O0255,WP1,REF,refinery production,USGS MYB2022,Uzbekistan,Russia & CIS,2018,actual,48,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0256,WP1,REF,refinery production,USGS MYB2022,Japan,Japan,2020,actual,72,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs); source estimate
+O0257,WP1,REF,refinery production,USGS MYB2022,Russian Federation,Russia & CIS,2020,actual,70,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0258,WP1,CON,concentrate production,USGS MYB2022,Sweden,Europe,2020,actual,42,,,t,contained,Te concentrate,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0259,WP1,REF,refinery production,USGS MYB2022,Canada,North America,2020,actual,23,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0260,WP1,REF,refinery production,USGS MYB2022,Uzbekistan,Russia & CIS,2020,actual,25,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs); source estimate
+O0261,WP1,REF,refinery production,USGS MYB2022,Uzbekistan,Russia & CIS,2021,actual,12.75,,,t,contained,refined Te,,reported,S0012,Table 7,A,from WP0 memo (not in WP0 obs)
+O0262,WP1,REF,refinery production,USGS MYB vol III China 2023,China,China,2019,actual,450,,,t,contained,refined Te,,reported,S0079,Table 1,B,snippet only; latest USGS revision; preferred; revised; source estimate
+O0263,WP1,REF,refinery production,USGS MYB vol III China 2023,China,China,2020,actual,575,,,t,contained,refined Te,,reported,S0079,Table 1,B,snippet only; latest USGS revision; preferred; revised
+O0264,WP1,REF,refinery production,USGS MYB vol III China 2023,China,China,2021,actual,650,,,t,contained,refined Te,,reported,S0079,Table 1,B,snippet only; latest USGS revision; preferred; revised
+O0265,WP1,REF,refinery production,USGS MYB vol III China 2023,China,China,2022,actual,675,,,t,contained,refined Te,,reported,S0079,Table 1,B,snippet only; latest USGS revision; preferred; revised
+O0266,WP1,REF,refinery production,USGS MYB vol III China 2023,China,China,2023,actual,725,,,t,contained,refined Te,,reported,S0079,Table 1,B,snippet only; latest USGS revision; preferred
+O0267,WP1,REF,refinery production share,USGS MYB vol III China 2023,China,China,2023,actual,77,,,%,contained,refined Te,,reported,S0079;S0015,text,B,snippet only
+O0268,WP1,REF,refinery production,USGS MCS2024 (superseded),China,China,2022,actual,380,,,t,contained,refined Te,,reported,S0004,World Refinery Production table,B,snippet only; superseded by S0079 675 t
+O0269,WP1,REF,refinery production share,USGS MCS2024 (superseded),China,China,2023,actual,67,,,%,contained,refined Te,,reported,S0004,text,B,snippet only; based on 430 t
+O0270,WP1,REF,refinery production,USGS MCS2025,China,China,2024,actual,750,,,t,contained,refined Te,,reported,S0003,World Refinery Production table,B,snippet only; source estimate; confirms 2023 725 t
+O0271,WP1,REF,refinery production share,USGS MCS2025,China,China,2024,actual,75,,,%,contained,refined Te,,reported,S0003,text,B,snippet only; 'approximately 75%'
+O0272,WP1,REF,refinery production,BGS WMP 2019-2023,China,China,2020,actual,330,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0273,WP1,REF,refinery production,BGS WMP 2019-2023,China,China,2021,actual,330,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0274,WP1,REF,refinery production,BGS WMP 2019-2023,China,China,2022,actual,380,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0275,WP1,REF,refinery production,BGS WMP 2019-2023,Japan,Japan,2019,actual,50,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0276,WP1,REF,refinery production,BGS WMP 2019-2023,Japan,Japan,2020,actual,70,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0277,WP1,REF,refinery production,BGS WMP 2019-2023,Japan,Japan,2021,actual,75,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0278,WP1,REF,refinery production,BGS WMP 2019-2023,Japan,Japan,2022,actual,75,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0279,WP1,REF,refinery production,BGS WMP 2019-2023,Uzbekistan,Russia & CIS,2019,actual,50,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0280,WP1,REF,refinery production,BGS WMP 2019-2023,Uzbekistan,Russia & CIS,2020,actual,50,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0281,WP1,REF,refinery production,BGS WMP 2019-2023,Uzbekistan,Russia & CIS,2021,actual,48,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0282,WP1,REF,refinery production,BGS WMP 2019-2023,Uzbekistan,Russia & CIS,2022,actual,3,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only
+O0283,WP1,REF,refinery production,BGS WMP 2019-2023,Uzbekistan,Russia & CIS,2023,actual,3,,,t,contained,refined Te,,reported,S0020,Tellurium p70,B,snippet only; * estimate
+O0284,WP1,REF,refinery production,BGS WMP 2020-2024,Russian Federation,Russia & CIS,2020,actual,55,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0285,WP1,REF,refinery production,BGS WMP 2020-2024,Russian Federation,Russia & CIS,2021,actual,56,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only; * estimate
+O0286,WP1,REF,refinery production,BGS WMP 2020-2024,Russian Federation,Russia & CIS,2022,actual,70,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only; * estimate
+O0287,WP1,REF,refinery production,BGS WMP 2020-2024,Russian Federation,Russia & CIS,2023,actual,73,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only; * estimate
+O0288,WP1,REF,refinery production,BGS WMP 2020-2024,Russian Federation,Russia & CIS,2024,actual,70,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only; * estimate
+O0289,WP1,REF,refinery production,BGS WMP 2020-2024,Bulgaria,Europe,2020,actual,4,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0290,WP1,REF,refinery production,BGS WMP 2020-2024,Bulgaria,Europe,2021,actual,3,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0291,WP1,REF,refinery production,BGS WMP 2020-2024,Bulgaria,Europe,2022,actual,3,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0292,WP1,REF,refinery production,BGS WMP 2020-2024,Bulgaria,Europe,2023,actual,1,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0293,WP1,REF,refinery production,BGS WMP 2020-2024,Bulgaria,Europe,2024,actual,2,,,t,contained,refined Te,,reported,S0019,Tellurium table,B,snippet only
+O0294,WP1,CON,concentrate production,BGS WMP 2020-2024,Sweden,Europe,2020,actual,42,,,t,contained,Te concentrate,,reported,S0019,Tellurium table,B,snippet only
+O0295,WP1,CON,concentrate production,BGS WMP 2020-2024,Sweden,Europe,2021,actual,41,,,t,contained,Te concentrate,,reported,S0019,Tellurium table,B,snippet only
+O0296,WP1,CON,concentrate production,BGS WMP 2020-2024,Sweden,Europe,2022,actual,33,,,t,contained,Te concentrate,,reported,S0019,Tellurium table,B,snippet only
+O0297,WP1,CON,concentrate production,BGS WMP 2020-2024,Sweden,Europe,2023,actual,36,,,t,contained,Te concentrate,,reported,S0019,Tellurium table,B,snippet only
+O0298,WP1,CON,concentrate production,BGS WMP 2020-2024,Sweden,Europe,2024,actual,46,,,t,contained,Te concentrate,,reported,S0019,Tellurium table,B,snippet only
+O0299,WP1,REF,refinery production,BGS WMP 2013-2017,China,China,2013,actual,150,,,t,contained,refined Te,,reported,S0021,p74,B,from WP0 memo; snippet only; not re-verified in WP1; * estimate
+O0300,WP1,REF,refinery production,BGS WMP 2013-2017,China,China,2014,actual,180,,,t,contained,refined Te,,reported,S0021,p74,B,from WP0 memo; snippet only; not re-verified in WP1; * estimate
+O0301,WP1,REF,refinery production,BGS WMP 2013-2017,China,China,2015,actual,210,,,t,contained,refined Te,,reported,S0021,p74,B,from WP0 memo; snippet only; not re-verified in WP1
+O0302,WP1,REF,refinery production,BGS WMP 2013-2017,China,China,2016,actual,279,,,t,contained,refined Te,,reported,S0021,p74,B,from WP0 memo; snippet only; not re-verified in WP1
+O0303,WP1,REF,refinery production,WMD 2026,World,,2020,actual,459,,,t,contained,refined Te,,reported,S0022,Tellurium table,B,from WP0 memo (not in WP0 obs)
+O0304,WP1,REF,refinery production,WMD 2026,World,,2022,actual,681,,,t,contained,refined Te,,reported,S0022,Tellurium table,B,from WP0 memo (not in WP0 obs)
+O0305,WP1,REF,refinery production,WP1 derived (China-adjusted),World,,2019,actual,683,,,t,contained,refined Te,,derived,S0012;S0079,,D,MYB2022 world - MYB2022 China + USGS China chapter 2023 = 563-330+450; excl US
+O0306,WP1,REF,refinery production,WP1 derived (China-adjusted),World,,2020,actual,814,,,t,contained,refined Te,,derived,S0012;S0079,,D,MYB2022 world - MYB2022 China + USGS China chapter 2023 = 589-350+575; excl US
+O0307,WP1,REF,refinery production,WP1 derived (China-adjusted),World,,2021,actual,868,,,t,contained,refined Te,,derived,S0012;S0079,,D,MYB2022 world - MYB2022 China + USGS China chapter 2023 = 578-360+650; excl US
+O0308,WP1,REF,refinery production,WP1 derived (China-adjusted),World,,2022,actual,879,,,t,contained,refined Te,,derived,S0012;S0079,,D,MYB2022 world - MYB2022 China + USGS China chapter 2023 = 584-380+675; excl US
+O0309,WP1,REF,refinery production,WP1 derived (China-adjusted),World,,2023,actual,940,,,t,contained,refined Te,,derived,S0079;S0015,,D,725/0.77 = 941.6 rounded; excl US; implied by China 77% share
+O0310,WP1,REF,refinery capacity,USGS,Bulgaria,Europe,2025,actual,5,,,t/y,contained,refined Te,,reported,S0001,Refinery capacity col,A,source estimate; from WP0 memo (not in WP0 obs)
+O0311,WP1,REF,refinery capacity,USGS,Canada,North America,2025,actual,30,,,t/y,contained,refined Te,,reported,S0001,Refinery capacity col,A,source estimate; from WP0 memo (not in WP0 obs)
+O0312,WP1,REF,refinery capacity,USGS,South Africa,Africa,2025,actual,10,,,t/y,contained,refined Te,,reported,S0001,Refinery capacity col,A,source estimate; from WP0 memo (not in WP0 obs)
+O0313,WP1,CON,refinery capacity,USGS,Sweden,Europe,2025,actual,50,,,t/y,contained,Te concentrate,,reported,S0001,Refinery capacity col,A,source estimate; from WP0 memo (not in WP0 obs)
+O0314,WP1,REF,refinery capacity,Vital Materials (Guangdong Xiandao) Qingyuan,China,China,2023,actual,280,,,t/y,contained,refined Te,,reported,S0079,facilities table,B,secondary; capacity not output; snippet only
+O0315,WP1,REF,refinery capacity,Hunan Jinrun Tellurium Industry Chenzhou,China,China,2023,actual,200,,,t/y,contained,refined Te,,reported,S0079,facilities table,B,secondary; capacity not output; snippet only
+O0316,WP1,REF,refinery capacity,Jiangxi Copper Guixi,China,China,2023,actual,70,,,t/y,contained,refined Te,,reported,S0079,facilities table,B,primary; capacity not output; snippet only
+O0317,WP1,REF,refinery capacity,Jinwang Bismuth Chenzhou,China,China,2012,actual,200,,,t/y,contained,refined Te,,reported,S0069,text,A,plant opened 2012; capacity not output
+O0318,WP1,REF,refinery capacity (announced),unnamed Chinese refinery,China,China,2023,actual,50,,,t/y,contained,refined Te,,reported,S0004,Events text,B,expected to begin operating Oct 2023; announced capacity; snippet only
+O0319,WP1,REF,refinery capacity,UMMC Uralelektromed,Russian Federation,Russia & CIS,2012,actual,30,,,t/y,contained,refined Te,,reported,S0069,text,A,planned expansion to 40 t/y by mid-2013 (RUB 105m)
+O0320,WP1,REF,refinery capacity (planned),UMMC Uralelektromed,Russian Federation,Russia & CIS,2013,actual,40,,,t/y,contained,refined Te,,reported,S0069,text,A,planned; not confirmed as built
+O0321,WP1,CON,mine capacity (planned),Boliden Kankberg,Sweden,Europe,2012,actual,41,,,t/y,contained,Te concentrate,,reported,S0069,text,A,planned rate at start-up Mar 2012
+O0322,WP1,CON,concentrate production,Boliden Kankberg,Sweden,Europe,2017,actual,34.979,,,t,contained,Te concentrate,,reported,S0070,text,A,"34,979 kg"
+O0323,WP1,CON,concentrate production,Boliden Kankberg,Sweden,Europe,2020,actual,41.742,,,t,contained,Te concentrate,,reported,S0077,text,B,"41,742 kg; snippet only"
+O0324,WP1,INT,capacity Cu2Te circuit,Rio Tinto Kennecott,United States of America,North America,2022,actual,10,,,t/y,contained,Cu2Te,,reported,S0013,text,B,MYB2021 '10 metric tons per year at full capacity'; conflicts Rio Tinto 20 t/y (O0121); prefer 20; snippet only
+O0325,WP1,REF,consumption,CNIA via USGS MYB2017,China,China,2010,actual,210,,,t,contained,,,reported,S0070,text,C,'around 210 t from 2010 through 2012'; scope undefined
+O0326,WP1,REF,consumption,CNIA via USGS MYB2017,China,China,2011,actual,210,,,t,contained,,,reported,S0070,text,C,'around 210 t from 2010 through 2012'; scope undefined
+O0327,WP1,REF,consumption,CNIA via USGS MYB2017,China,China,2012,actual,210,,,t,contained,,,reported,S0070,text,C,'around 210 t from 2010 through 2012'; scope undefined
+O0328,WP1,REF,consumption,CNIA via USGS MYB2017,China,China,2016,actual,190,,,t,contained,,,reported,S0070,text,C,scope undefined
+O0329,WP1,REF,end-use share thermoelectric,Metal-Pages via USGS MYB2012,China,China,2012,actual,50,,,%,contained,,,reported,S0069,text,C,about 50%
+O0330,WP1,HPT,end-use share CdTe solar,Metal-Pages via USGS MYB2012,China,China,2012,actual,40,,,%,contained,CdTe,,reported,S0069,text,C,about 40%
+O0331,WP1,REF,end-use share solar,USGS MYB2012,World,,2012,actual,40,,,%,contained,,,reported,S0069,text,B,source estimate; split unchanged in MCS to 2023 (stale)
+O0332,WP1,REF,end-use share thermoelectric,USGS MYB2012,World,,2012,actual,30,,,%,contained,,,reported,S0069,text,B,source estimate; split unchanged in MCS to 2023 (stale)
+O0333,WP1,REF,end-use share metallurgy,USGS MYB2012,World,,2012,actual,15,,,%,contained,,,reported,S0069,text,B,source estimate; split unchanged in MCS to 2023 (stale)
+O0334,WP1,REF,end-use share rubber,USGS MYB2012,World,,2012,actual,5,,,%,contained,,,reported,S0069,text,B,source estimate; split unchanged in MCS to 2023 (stale)
+O0335,WP1,REF,end-use share other,USGS MYB2012,World,,2012,actual,10,,,%,contained,,,reported,S0069,text,B,source estimate; split unchanged in MCS to 2023 (stale)
+O0336,WP1,REF,end-use share solar,STDA via USGS MYB2017,World,,2010,actual,40,,,%,contained,,,reported,S0070,text,B,2010 latest year with data per USGS
+O0337,WP1,REF,end-use share thermoelectric,STDA via USGS MYB2017,World,,2010,actual,30,,,%,contained,,,reported,S0070,text,B,2010 latest year with data per USGS
+O0338,WP1,REF,end-use share metallurgy,STDA via USGS MYB2017,World,,2010,actual,15,,,%,contained,,,reported,S0070,text,B,2010 latest year with data per USGS
+O0339,WP1,REF,end-use share other,STDA via USGS MYB2017,World,,2010,actual,15,,,%,contained,,,reported,S0070,text,B,2010 latest year with data per USGS
+O0340,WP1,REF,end-use share semiconductor,SMM conference,China,China,2024,actual,39,,,%,contained,,,reported,S0083,text,C,data year not stated (June 2025 conference); snippet only
+O0341,WP1,REF,end-use share metallurgy,SMM conference,China,China,2024,actual,26,,,%,contained,,,reported,S0083,text,C,data year not stated; snippet only
+O0342,WP1,REF,end-use share solar,SMM,World,,2023,actual,50,,,%,contained,,,reported,S0082,text,C,'close to 50%'; published Jun 2024
+O0343,WP1,,CdTe module production,First Solar,World,,2023,actual,12.1,,,GW,,CdTe modules,,reported,S0096,10-K Item 1,A,demand driver; no stage code fits; sold 11.4 GW
+O0344,WP1,,CdTe module production,First Solar,World,,2022,actual,9.1,,,GW,,CdTe modules,,derived,S0096,,B,12.1/1.33; demand driver; no stage code fits
+O0345,WP1,HPT,Te intensity CdTe,USGS MYB2017,World,,2009,actual,91,,,t/GW,contained,CdTe modules,,reported,S0070,text,D,2009 value used by USGS for 490 t/y 2020 projection; dated
+O0346,WP1,HPT,Te in CdTe exports,derived x0.532,China,China,2022,actual,364,,,t,contained,CdTe,,derived,S0036,,C,685*0.532
+O0347,WP1,HPT,Te in CdTe exports,derived x0.532,China,China,2023,actual,639,,,t,contained,CdTe,,derived,S0085;S0037,,C,1201*0.532
+O0348,WP1,REF,consumption incl. Te in exported CdTe,WP1 estimate,China,China,2023,actual,885,,,t,contained,,,estimate,S0035;S0085,,D,CNIA 246 + 639 Te in CdTe exports; tests G016 scope hypothesis
+O0349,WP1,REF,imports for consumption,USGS,United States of America,North America,2010,actual,41.6,,,t,contained,metal,,reported,S0069,Table 1,A,HTS 2804.50.00.20
+O0350,WP1,REF,exports,USGS,United States of America,North America,2010,actual,59.0,,,t,contained,metal,,reported,S0069,Table 1,A,
+O0351,WP1,REF,imports for consumption,USGS,United States of America,North America,2011,actual,70.8,,,t,contained,metal,,reported,S0069,Tables 4-5,A,HTS 2804.50.00.20
+O0352,WP1,REF,exports,USGS,United States of America,North America,2011,actual,38.6,,,t,contained,metal,,reported,S0069,Tables 4-5,A,
+O0353,WP1,REF,imports value,USGS,United States of America,North America,2011,actual,13.1,,,US$ million,,metal,,reported,S0069,Tables 4-5,A,
+O0354,WP1,REF,exports value,USGS,United States of America,North America,2011,actual,7.21,,,US$ million,,metal,,reported,S0069,Tables 4-5,A,
+O0355,WP1,REF,imports for consumption,USGS,United States of America,North America,2012,actual,36.1,,,t,contained,metal,,reported,S0069,Tables 4-5,A,HTS 2804.50.00.20
+O0356,WP1,REF,exports,USGS,United States of America,North America,2012,actual,47.4,,,t,contained,metal,,reported,S0069,Tables 4-5,A,
+O0357,WP1,REF,imports value,USGS,United States of America,North America,2012,actual,8.74,,,US$ million,,metal,,reported,S0069,Tables 4-5,A,
+O0358,WP1,REF,exports value,USGS,United States of America,North America,2012,actual,5.9,,,US$ million,,metal,,reported,S0069,Tables 4-5,A,
+O0359,WP1,REF,imports for consumption,USGS,United States of America,North America,2013,actual,65.3,,,t,contained,metal,,reported,S0070,Table 1,A,HTS 2804.50.00.20
+O0360,WP1,REF,exports,USGS,United States of America,North America,2013,actual,42.3,,,t,contained,metal,,reported,S0070,Table 1,A,
+O0361,WP1,REF,imports for consumption,USGS,United States of America,North America,2014,actual,109,,,t,contained,metal,,reported,S0070,Table 1,A,HTS 2804.50.00.20
+O0362,WP1,REF,exports,USGS,United States of America,North America,2014,actual,27.9,,,t,contained,metal,,reported,S0070,Table 1,A,
+O0363,WP1,REF,imports for consumption,USGS,United States of America,North America,2015,actual,76.0,,,t,contained,metal,,reported,S0070,Table 1,A,HTS 2804.50.00.20
+O0364,WP1,REF,exports,USGS,United States of America,North America,2015,actual,40.8,,,t,contained,metal,,reported,S0070,Table 1,A,
+O0365,WP1,REF,imports for consumption,USGS,United States of America,North America,2016,actual,72.7,,,t,contained,metal,,reported,S0070,Tables 4-5,A,HTS 2804.50.00.20
+O0366,WP1,REF,exports,USGS,United States of America,North America,2016,actual,2.62,,,t,contained,metal,,reported,S0070,Tables 4-5,A,revised
+O0367,WP1,REF,imports value,USGS,United States of America,North America,2016,actual,4.88,,,US$ million,,metal,,reported,S0070,Tables 4-5,A,
+O0368,WP1,REF,exports value,USGS,United States of America,North America,2016,actual,0.52,,,US$ million,,metal,,reported,S0070,Tables 4-5,A,
+O0369,WP1,REF,imports for consumption,USGS,United States of America,North America,2017,actual,163,,,t,contained,metal,,reported,S0070,Tables 4-5,A,HTS 2804.50.00.20
+O0370,WP1,REF,exports,USGS,United States of America,North America,2017,actual,2.31,,,t,contained,metal,,reported,S0070,Tables 4-5,A,
+O0371,WP1,REF,imports value,USGS,United States of America,North America,2017,actual,12.7,,,US$ million,,metal,,reported,S0070,Tables 4-5,A,
+O0372,WP1,REF,exports value,USGS,United States of America,North America,2017,actual,0.383,,,US$ million,,metal,,reported,S0070,Tables 4-5,A,
+O0373,WP1,REF,imports for consumption,USGS MCS2023,United States of America,North America,2018,actual,192,,,t,contained,metal,,reported,S0005,Salient,B,snippet only; MCS2019 gave 230e
+O0374,WP1,REF,imports for consumption,USGS MCS2019 (superseded),United States of America,North America,2018,actual,230,,,t,contained,metal,,reported,S0071,Salient,A,source estimate; superseded
+O0375,WP1,REF,exports,USGS MCS2023,United States of America,North America,2018,actual,4,,,t,contained,metal,,reported,S0005,Salient,B,snippet only
+O0376,WP1,REF,imports for consumption,USGS MCS2024,United States of America,North America,2019,actual,59,,,t,contained,metal,,reported,S0004,Salient,B,snippet only
+O0377,WP1,REF,exports,USGS MCS2024,United States of America,North America,2019,actual,1,,,t,contained,metal,,reported,S0004,Salient,B,snippet only
+O0378,WP1,REF,imports for consumption,USGS MCS2024,United States of America,North America,2020,actual,12,,,t,contained,metal,,reported,S0004,Salient,B,snippet only; MCS2021 gave 7e
+O0379,WP1,REF,exports,USGS MCS2021,United States of America,North America,2020,actual,,,0.5,t,contained,metal,,reported,S0007,Salient,B,'<0.5'; snippet only
+O0380,WP1,REF,imports for consumption,USGS,United States of America,North America,2021,actual,42,,,t,contained,metal,,reported,S0001,Salient,A,from WP0 memo
+O0381,WP1,REF,exports,USGS,United States of America,North America,2021,actual,2,,,t,contained,metal and Cu2Te,,reported,S0001,Salient fn,A,may include Cu2Te; from WP0 memo
+O0382,WP1,REF,exports,USGS,United States of America,North America,2022,actual,1,,,t,contained,metal and Cu2Te,,reported,S0001,Salient fn,A,may include Cu2Te; from WP0 memo
+O0383,WP1,REF,exports,USGS,United States of America,North America,2024,actual,3,,,t,contained,metal and Cu2Te,,reported,S0001,Salient fn,A,may include Cu2Te; from WP0 memo
+O0384,WP1,REF,exports,USGS,United States of America,North America,2025,actual,3,,,t,contained,metal and Cu2Te,,reported,S0001,Salient fn,A,may include Cu2Te; from WP0 memo; source estimate
+O0385,WP1,REF,US imports from Canada,USGS,United States of America,North America,2011,actual,46.4,,,t,contained,metal,,reported,S0069,Table 5,A,partner = Canada
+O0386,WP1,REF,US imports from China,USGS,United States of America,North America,2011,actual,10.7,,,t,contained,metal,,reported,S0069,Table 5,A,partner = China
+O0387,WP1,REF,US imports from Philippines,USGS,United States of America,North America,2011,actual,8.4,,,t,contained,metal,,reported,S0069,Table 5,A,partner = Philippines
+O0388,WP1,REF,US imports from Canada,USGS,United States of America,North America,2012,actual,22.0,,,t,contained,metal,,reported,S0069,Table 5,A,partner = Canada
+O0389,WP1,REF,US imports from Philippines,USGS,United States of America,North America,2012,actual,6.5,,,t,contained,metal,,reported,S0069,Table 5,A,partner = Philippines
+O0390,WP1,REF,US imports from China,USGS,United States of America,North America,2012,actual,5.8,,,t,contained,metal,,reported,S0069,Table 5,A,partner = China
+O0391,WP1,REF,US imports from Canada,USGS,United States of America,North America,2017,actual,109,,,t,contained,metal,,reported,S0070,Table 5,A,partner = Canada
+O0392,WP1,REF,US imports from China,USGS,United States of America,North America,2017,actual,37.8,,,t,contained,metal,,reported,S0070,Table 5,A,partner = China
+O0393,WP1,REF,US imports from Germany,USGS,United States of America,North America,2017,actual,9.8,,,t,contained,metal,,reported,S0070,Table 5,A,partner = Germany
+O0394,WP1,REF,US imports value from Canada,USGS,United States of America,North America,2017,actual,8.35,,,US$ million,,metal,,reported,S0070,Table 5,A,
+O0395,WP1,REF,US imports value from China,USGS,United States of America,North America,2017,actual,2.93,,,US$ million,,metal,,reported,S0070,Table 5,A,
+O0396,WP1,REF,US exports to Hong Kong,USGS,United States of America,North America,2012,actual,33.7,,,t,contained,metal,,reported,S0069,Table 4,A,of 47.4 t total
+O0397,WP1,REF,US import share Canada,USGS,United States of America,North America,2013,actual,46,,,%,contained,metal,,reported,S0011,Import Sources 2010-13,A,period 2010-13
+O0398,WP1,REF,US import share Canada,USGS,United States of America,North America,2014,actual,59,,,%,contained,metal,,reported,S0010,Import Sources 2011-14,A,period 2011-14
+O0399,WP1,REF,US import share Canada,USGS,United States of America,North America,2017,actual,66,,,%,contained,metal,,reported,S0071,Import Sources 2014-17,A,period 2014-17
+O0400,WP1,REF,US import share China,USGS,United States of America,North America,2017,actual,27,,,%,contained,metal,,reported,S0071,Import Sources 2014-17,A,period 2014-17
+O0401,WP1,REF,US import share Canada,USGS,United States of America,North America,2019,actual,57,,,%,contained,metal,,reported,S0007,Import Sources 2016-19,B,period 2016-19; snippet only
+O0402,WP1,REF,US import share Germany,USGS,United States of America,North America,2019,actual,17,,,%,contained,metal,,reported,S0007,Import Sources 2016-19,B,period 2016-19; snippet only
+O0403,WP1,REF,US import share Canada,USGS,United States of America,North America,2021,actual,52,,,%,contained,metal,,reported,S0005,Import Sources 2018-21,B,period 2018-21; snippet only
+O0404,WP1,REF,US import share Germany,USGS,United States of America,North America,2021,actual,24,,,%,contained,metal,,reported,S0005,Import Sources 2018-21,B,period 2018-21; snippet only
+O0405,WP1,REF,US import share China,USGS,United States of America,North America,2021,actual,12,,,%,contained,metal,,reported,S0005,Import Sources 2018-21,B,period 2018-21; snippet only
+O0406,WP1,HPT,exports CdTe Jan-Nov,GAC via press,China,China,2023,actual,1065,,,t,gross,CdTe,,reported,S0084,,C,+72% y/y vs 619 t
+O0407,WP1,HPT,exports CdTe Jan-Nov to Hong Kong,GAC via press,China,China,2023,actual,324,,,t,gross,CdTe,,reported,S0084,,C,partner = Hong Kong
+O0408,WP1,HPT,exports CdTe Jan-Nov to Malaysia,GAC via press,China,China,2023,actual,288,,,t,gross,CdTe,,reported,S0084,,C,partner = Malaysia
+O0409,WP1,HPT,exports CdTe Jan-Nov to Viet Nam,GAC via press,China,China,2023,actual,284,,,t,gross,CdTe,,reported,S0084,,C,partner = Viet Nam
+O0410,WP1,HPT,exports CdTe Jan-Nov to India,GAC via press,China,China,2023,actual,168,,,t,gross,CdTe,,reported,S0084,,C,partner = India
+O0411,WP1,HPT,exports CdTe,GAC via press,China,China,2023,actual,1201,,,t,gross,CdTe,,reported,S0085,,C,+75.3% y/y; Jiemian gives 1200.85 (O0110)
+O0412,WP1,HPT,exports CdTe December,GAC via press,China,China,2023,actual,136,,,t,gross,CdTe,,reported,S0085,,C,month = Dec 2023
+O0413,WP1,HPT,exports CdTe Q1,GAC via press,China,China,2024,actual,292,,,t,gross,CdTe,,reported,S0082,,C,
+O0414,WP1,HPT,exports CdTe Jan-Apr,GAC via press,China,China,2024,actual,380,,,t,gross,CdTe,,reported,S0082,,C,+15.6% y/y
+O0415,WP1,HPT,exports CdTe Jan-Apr to Viet Nam,GAC via press,China,China,2024,actual,152,,,t,gross,CdTe,,reported,S0082,,C,partner = Viet Nam
+O0416,WP1,HPT,exports CdTe Jan-Apr to Malaysia,GAC via press,China,China,2024,actual,144,,,t,gross,CdTe,,reported,S0082,,C,partner = Malaysia
+O0417,WP1,HPT,exports CdTe Jan-Apr to India,GAC via press,China,China,2024,actual,80,,,t,gross,CdTe,,reported,S0082,,C,partner = India
+O0418,WP1,HPT,exports CdTe Jan-Apr to Germany,GAC via press,China,China,2024,actual,4,,,t,gross,CdTe,,reported,S0082,,C,partner = Germany
+O0419,WP1,HPT,exports CdTe (alternative),GAC via press,China,China,2024,actual,1223.36,,,t,gross,CdTe,,reported,S0037,,C,+1.87%; prefer 1214.668 (O0108); gap likely HS coverage
+O0420,WP1,HPT,exports CdTe to Malaysia,GAC via press,China,China,2024,actual,456,,,t,gross,CdTe,,reported,S0037,,C,partner = Malaysia; ~99% to First Solar plant countries
+O0421,WP1,HPT,exports CdTe to Viet Nam,GAC via press,China,China,2024,actual,450.27,,,t,gross,CdTe,,reported,S0037,,C,partner = Viet Nam; ~99% to First Solar plant countries
+O0422,WP1,HPT,exports CdTe to India,GAC via press,China,China,2024,actual,304,,,t,gross,CdTe,,reported,S0037,,C,partner = India; ~99% to First Solar plant countries
+O0423,WP1,HPT,exports CdTe to Germany,GAC via press,China,China,2024,actual,13.09,,,t,gross,CdTe,,reported,S0037,,C,partner = Germany; ~99% to First Solar plant countries
+O0424,WP1,HPT,exports CdTe value,GAC via press,China,China,2024,actual,98.195181,,,US$ million,,CdTe,,reported,S0038;S0036,,C,"US$98,195,181"
+O0425,WP1,HPT,exports CdTe Feb,GAC via press,China,China,2026,actual,48,,,t,gross,CdTe,,reported,S0086;S0039,,C,month = Feb 2026; under licence
+O0426,WP1,HPT,exports CdTe Mar,GAC via press,China,China,2026,actual,64,,,t,gross,CdTe,,reported,S0086;S0039,,C,month = Mar 2026; under licence
+O0427,WP1,HPT,exports CdTe Apr,GAC via press,China,China,2026,actual,80,,,t,gross,CdTe,,reported,S0086;S0039,,C,month = Apr 2026; under licence
+O0428,WP1,HPT,exports CdTe monthly average Jan-May,derived 88/5,China,China,2025,actual,17.6,,,t,gross,CdTe,,derived,S0035,,C,vs ~100 t/month 2024
+O0429,WP1,REF,exports Te y/y change Q3,ccmn aggregator,China,China,2025,actual,-37,,,%,,unspecified,,reported,S0097,,D,product unspecified
+O0430,WP1,REF,exports to US y/y change,SCMP,China,China,2025,actual,-44,,,%,,Te,,reported,S0091,,C,early 2025; volume and value; month not stated; snippet
+O0431,WP1,REF,inventory,Fanya Metal Exchange,China,China,2014,actual,135,,,t,contained,metal,,reported,S0011,Events text,A,"Oct 2014; warehouse capacity 1,000 t"
+O0432,WP1,REF,inventory,Fanya Metal Exchange,China,China,2015,actual,170,,,t,contained,metal,,reported,S0010,Events text,A,Oct 2015; accounts frozen Jun 2015; accuracy questioned
+O0433,WP1,REF,inventory sold at auction,Yunnan auction of Fanya stock,China,China,2019,actual,170,,,t,contained,metal,,reported,S0007,Events text,B,sold Dec 2019; RMB 51.95m total; snippet only
+O0434,WP1,REF,inventory government stockpile,US National Defense Stockpile,United States of America,North America,2014,actual,0,,,t,contained,metal,,reported,S0011,Government Stockpile,A,'None'; same in MCS 2016 2019 2026

@@ -1,0 +1,12 @@
+asset_id,asset,destination,refinery_id,country,te_recovery_documented,source_ids,notes
+M0001,Kankberg (Boliden Area),Boliden Area leach plant,R0030,Sweden,yes (on site),S3185;S3010,Other Boliden Area concentrates to Ronnskar R0029
+,Kamoa-Kakula,Kamoa-Kakula direct-to-blister smelter; Lualaba Copper Smelter,,DRC,no evidence,S3193;S3194;S3210,Neither plant in refinery register; downstream refinery unnamed
+,Batu Hijau/Elang,Amman smelter + precious metals refinery,R0046,Indonesia,not confirmed,S3161;S3162;S3195;S3196;S3163,"Official products Au, Ag, Se"
+,Murgul,Eti Bakir Samsun smelter,,Turkiye,unknown,S3165,Not in register
+,Cayeli,not stated; historically exported,,Turkiye,unknown,S3164;S3211,
+M0117,Bisha,unnamed copper smelters worldwide,,,unknown,S3178,
+M0013,Vatukoula,gold concentrate buyer in China (unnamed),,China,unknown,S3167,
+,Palabora,Palabora smelter/refinery,R0053,South Africa,not documented,S3169;S3197,
+,Sarcheshmeh/Khatoon Abad,NICICO refineries,,Iran,research only,S3168;S3198;S3199,Not in register
+,La Oroya feed (historical),Doe Run Peru complex,,Peru,historical yes; current unknown,S3158;S3200,Not in register
+M0122,Chuquicamata,Codelco refineries,R0049,Chile,not documented,S3157,

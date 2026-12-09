@@ -1,0 +1,42 @@
+country,assets_checked,sources_searched,te_evidence,result,asset_ids,gap_id
+DR Congo,Kamoa-Kakula; Copperbelt generally,web search; Ivanhoe/Zijin press; S&P free article,none public,No Te grade found; concentrate to Lualaba smelter and own smelter; most DRC Cu is SX-EW,,G311
+Zambia,Kansanshi; Mopani; Lumwana,USGS MYB Zambia; web search,none public,No Te grade found,,G312
+Chile,Codelco divisions; Escondida (general),web search; USGS PP 1802-R,none public (mine level),Only generic porphyry Te (~1 ppm); slime handled in WP4,,G313
+Peru,La Oroya (refinery); large Cu mines (general),USBM MYB 1961-1963; web search,historical refinery recovery,"La Oroya recovered Te in 1960s (refinery, not mine); no mine Te grade",,G314
+Mexico,Moctezuma (La Bambolla); Buenavista/La Caridad (general),UNAM boletin; USBM MYB 1964; mindat,yes-qualitative (historical Au-Te),Registered Moctezuma as historical,M0116,G315
+Kazakhstan,Balkhash (Kazakhmys); Kazzinc,Kazakhmys news; USBM 1993; web search,reported absent at refinery (Se only),"Balkhash produces Se, Te not mentioned; 14.1% of USSR Te reserves (1993)",,G316
+Russia,Aginskoe; Ozernovskoe; Urals/Norilsk (v1),Hokkaido thesis; USGS MYB Russia; mindat,yes-qualitative,Registered Aginskoe; GKZ balance not found,M0108,G317
+United States,Golden Sunlight; Bingham/Cripple Creek (v1),GSA abstract; MT DEQ; Minerals 2024 tailings study,yes-qualitative,Registered Golden Sunlight; porphyry tailings lose up to 88% of Te,M0115,G325
+Canada,Kidd Creek; Macassa/Kirkland Lake; Deer Horn (v1),OGS MDI; Statcan 1974; Agnico site,none public (Kidd Creek MDI lists no Te),No new Te-bearing asset registered,,G326
+Australia,Golden Mile (v1); WA telluride gold generally,IMPC 2024,reported not recovered (Golden Mile),No new asset,,G327
+China,Sandaowanzi; Dongping; Zhuojiazhuang; Xiaoqinling concentrator,Chinese journals; MDPI; USGS,yes-grade (Xiaoqinling 14.8 g/t) and qualitative,Four assets registered; large Cu mines not assessed,M0109;M0110;M0111;M0112,G318
+Mongolia,Oyu Tolgoi,SEC technical report index; web search,none public,Impurity section not read,,G319
+Iran,Sarcheshmeh,journal papers on slime,yes-qualitative (Te in anode slime),Research only; no production evidence,,G320
+Poland,KGHM Legnica-Glogow district,Mikulski 2014; PGI,yes-grade (~2 ppm),Registered; KGHM does not recover Te,M0104,
+Brazil,Carajas (general),web search,none public,Not assessed,,G324
+Panama,Cobre Panama,not searched in depth,none public,Mine suspended,,G321
+Argentina,projects (general),not searched in depth,none public,Not assessed,,G322
+Philippines,Lepanto/FSE; Acupan; Guinaoang,USGS; Econ Geol; UTas; mindat,yes-qualitative (Te in enargite; tellurides),Two assets registered,M0105;M0106,G343
+Papua New Guinea,Porgera,Sherritt POX case study; ICMC audit,none public (Te fate),Te fate undocumented,,G323
+Serbia,Cukaru Peki; Bor,Geologia Croatica 2022; Belgrade thesis,reported absent (not among elevated elements),No asset registered,,G328
+Bulgaria,Chelopech; Elatsite (v1),v1 only,see v1,No new asset,,G329
+Uzbekistan,Kal'makyr; Kochbulak (v1),MDPI Minerals 2024 (Kochbulak),yes-grade (v1),Covered in v1,,
+Armenia,Kajaran; Alaverdi,JICA; USGS,none public,Kajaran concentrate went to Alaverdi (2001),,G330
+Kyrgyzstan,Kumtor,USBM 1992; Kumtor site,"yes-grade (9.7 g/t, old)",Registered,M0107,G339
+Indonesia,Grasberg,Badan Geologi bulletin 2019,yes-grade (2.7 ppm ore; 16 ppm conc),Registered,M0103,G342
+Sweden/Finland/Norway,Kankberg (v1); Nordic factsheet,SGU/GTK 2023 factsheet,Kankberg only named,No other Nordic deposit named,,G340
+Ireland/United Kingdom,Curraghinalt; Cavanacaw; Cononish,DfE NI CRM report; DfI EIR; Ore Geol Rev 2018,yes-qualitative and source estimate,Curraghinalt and Cononish registered; Cavanacaw tellurides unconfirmed,M0101;M0102,G344
+Fiji,Emperor/Vatukoula (v1); Tuvatu (v1),IMPC 2024; Fiji press,historical Te circuit 1976-1980,Update to v1 M0013 via G304,,
+Greece,Perama Hill; Sapes; Skouries (v1),Mineralogy and Petrology 2011,yes-qualitative,Perama Hill registered,M0113,
+Romania,Rosia Montana; Sacaramb (v1); Baia de Aries,Canadian Mineralogist 2006; Digi24,yes-qualitative,Rosia Montana registered,M0114,
+Japan,Kawazu; Teine,Resource Geology 2011; Hokkaido papers,yes-qualitative (historical occurrences),No production data; not registered,,G341
+Turkey,none,not searched,none public,Not assessed,,G331
+Spain/Portugal,none,not searched,none public,Not assessed,,G332
+Laos/Myanmar,none,not searched,none public,Not assessed,,G333
+Ecuador,none,not searched,none public,Not assessed,,G334
+South Africa/Namibia/Botswana,none,not searched,none public,Not assessed,,G335
+Saudi Arabia/Oman/Cyprus,none,not searched,none public,Not assessed,,G336
+Pakistan/Vietnam,none,not searched,none public,Not assessed,,G337
+Eritrea/Mauritania,none,not searched,none public,Not assessed,,G338
+Georgia/Tajikistan,none,not searched,none public,Not assessed,,G339
+India,HCL (v1),v1,reported none since 2004-05,Covered in v1,,

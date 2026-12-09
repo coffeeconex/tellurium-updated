@@ -1,0 +1,9 @@
+Jurisdiction,Code,Coverage,Portal,Notes
+HS 6-digit,2804.50,boron and tellurium,UN Comtrade / WITS (S0045),"Mixed with boron. In 2019, Hong Kong imported 1,409,730 kg worth $95.0m"
+United States,"HTS 2804.50.00.20 (tellurium, kg); .10 boron (S0044, S0001)",metal,USITC DataWeb / Census,Duty free. MYB gives imports by country with values. Schedule B export code not verified
+EU,"CN 2804 50 10 boron; 2804 50 90 tellurium (S0042, S0043)",metal,Eurostat Comext,"Also dual-use item 6C002.a (JRC handbook, S0043)[19]"
+China,2804500001 tellurium metal; CdTe 2842902000 and 3818009021 (S0031),"metal, CdTe",GAC online query portal (free),Under licence since 4 Feb 2025. CEIC monthly series for 2804.50 combined (boron + Te) is paywalled (S0047)
+Japan,"2804.50-000 ""boron; tellurium"" (S0048)",combined,MOF Trade Statistics,"No separate Te line. USGS assumes the ""majority"" of the line is Te: 62 t exported in 2024, 72% to Canada (S0014)[20][21]"
+Korea,HSK 2804502000 텔루르 (tellurium) (S0053),metal,K-stat / KCS,Taken from FTA schedules (HSK 2007–2012). Not confirmed for HSK 2022
+Canada,not verified,,Statistics Canada CIMT,gap
+Sri Lanka (example),"2804.50.10 ""tellurium waste and scrap"" (S0052)",scrap,,Shows that national scrap lines exist. No equivalent found for the main producing countries[22]

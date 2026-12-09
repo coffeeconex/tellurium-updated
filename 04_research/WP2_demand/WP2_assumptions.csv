@@ -1,0 +1,21 @@
+assumption,unit,low,base,high,applies,value_type,basis_source_ids,notes
+CdTe production 2030,GW,16.6,23.5,32.0,cdte_pv,assumption,S2001;S2005;S2013;S2014,"low: Malaysia closes, US ~12.5 GW after 45X step-down; base: US ~16 GW + India 3 + SE Asia 2.5 + China 1.5 + others 0.5; high: new US fab + India/China growth"
+CdTe production 2035,GW,13.8,24.0,46.0,cdte_pv,assumption,S2021;S2022;S2014,45X solar credit ends after 2032; high case well below Sartor 100 GW roadmap
+Gross Te intensity 2025,t/GW,50,60,70,cdte_pv,assumption,S2014;S0035,"gross first-use, before in-house scrap recycling credit"
+Intensity decline per year,%/yr,6.0,3.5,1.5,cdte_pv,assumption,S2014;S2016,"low-demand world thrifts faster (high Te price, CuRe/thinner absorber); high-demand world prioritises volume"
+Gross intensity 2030,t/GW,44,50,56,cdte_pv,assumption,S2014,
+Gross intensity 2035,t/GW,32,42,52,cdte_pv,assumption,S2014,
+Thermoelectric Te 2025,t,,182,,thermoelectric,estimate,S0001;S0035,"15% of ~1,350 t (rounded from derivation)"
+Thermoelectric growth,%/yr,1,4,8,thermoelectric,assumption,S2028;S2029;S2027,value CAGRs 8-14% overstate Te tonnage growth (micro-TECs use less Te per unit; price/mix)
+Metallurgical Te 2025,t,,121,,metallurgical,estimate,S0001,
+Metallurgical growth,%/yr,0,1.5,3,metallurgical,assumption,,tracks steel/copper alloy output
+Rubber/chemical Te 2025,t,,20,,rubber_chemical,assumption,S0001;S0050,part of USGS other 5%
+Rubber/chemical growth,%/yr,-2,0,1,rubber_chemical,assumption,S0050,substitutable by S/Se
+Semiconductor/IR Te 2025,t,,25,,semiconductor_ir,assumption,S2023;S2024,"CZT, HgCdTe, ZnTe; no tonnage published"
+Semiconductor/IR growth,%/yr,3,6,12,semiconductor_ir,assumption,S2023,photon-counting CT adoption
+PCM/OTS Te 2025,t,,5,,phase_change_memory,assumption,,Optane exit; embedded PCM and OTS selectors small
+PCM growth,%/yr,0,3,10,phase_change_memory,assumption,,
+Other Te 2025,t,,11,,other,assumption,S0001,"glass/ceramic pigments, catalysts, blasting caps, misc"
+Other growth,%/yr,0,1,3,other,assumption,,
+Emerging uses by 2035,t,0,5,30,other_emerging,assumption,,speculative; linear from 2026
+Region rule,,,location of CdTe deposition / device manufacture,,all,assumption,,CdTe compound for FS Asian plants is made in China but counted where deposited

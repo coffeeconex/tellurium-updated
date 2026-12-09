@@ -1,0 +1,13 @@
+gap_id,wp,description,impact,workaround,status
+G001,WP3;WP4a,China refined Te output and capacity by plant; Chinese mine-derived Te,high,"Jiangxi Copper 148.17 t (2025), 125.01 t (2024); Tongling, Yunnan Cu, Humon, Zhuzhou, Yuguang confirm Te, no tonnage; Baiyin 40 t cumulative; Majiagou licensed 2,000 t ore/y, Dashuigou licence lapsed; mine-derived output unknown",partly_closed
+G003,WP3;WP4a,Output in countries USGS does not estimate,medium,"India: HCL no Te since 2004-05; Uzbekistan AGMK produces technical Te; Australia: Olympic Dam slime 3.5% Te, no output; no mine-primary Te found in Belgium, Germany, Korea, Philippines, Chile, Peru, Mexico, Poland, Kazakhstan, Indonesia",partly_closed
+G012,WP3,Code-compliant Te resources,high,Only Kankberg (PERC) and Deer Horn (NI 43-101) found; Chinese deposits under Chinese categories/2009 consultant; no JORC/S-K 1300 Te resource; SEDAR+/ASX full-text not directly queryable,partly_closed
+G301,WP3,Actual Majiagou/Dashuigou production since 2014,high,"Use USGS 10-30 t/y (2015, D) as ceiling; seek Ya'an statistical yearbook",open
+G302,WP3,Te grade of Kankberg 2025 reserves/resources,medium,Retrieve Boliden 2025 Kankberg summary PDF; meanwhile 2018 grades (153-209 g/t),open
+G303,WP3,Te payable/penalty terms in concentrate contracts,medium,"Indirect evidence only (ALTA 2016, Ojebuoboh); seek technical reports with NSR terms",open
+G304,WP3,"Te fate and tailings Te at Golden Mile, Cripple Creek, Emperor, Porgera",medium,Operator technical reports or academic tailings studies,open
+G305,WP3,Kankberg Te output 2020-2022,low,Boliden annual reports 2020-2022 or USGS MCS Sweden row,open
+G306,WP3,Redlinger et al. 2013 Te cost-supply curve thresholds,medium,Obtain NREL/CSM report; current thresholds are illustrative,open
+G307,WP3,"Seafloor crust contained Te (Tropic Seamount 2,670 t claim) unverified",low,Use peer-reviewed grades only,open
+G308,WP3,Deer Horn resource >5 yr old; no Te recovery test-work figure retrieved,medium,Read PEA metallurgy section; request company update,open
+G309,WP3,Russian deposit with C2 150 t Te reserves unidentified,low,Russian state balance (GKZ) data,open
