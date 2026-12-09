@@ -1,0 +1,56 @@
+source_id,title,publisher,author,publication_date,url,source_type,default_grade,paywalled,access_date,local_file,notes
+S6001,MOFCOM/GAC Announcement 2025 No. 10 (Chinese text),China Securities Journal,MOFCOM,2025-02-04,https://jnzstatic.cs.com.cn/zzb/htmlInfo/dbed5083dc8a4f88817e2971788299e6.html,regulation,A,no,2026-12-09,,page_ref: Section 2
+S6003,MOFCOM/GAC Announcement 2025 No. 91,MOFCOM,MOFCOM,2025-12-31,http://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_c03d1e511b2b486e829d68e8f1422aff.html,regulation,A,no,2026-12-09,,
+S6004,2026 Dual-use licence catalogue PDF,MOFCOM,MOFCOM/GAC,2026-01-06,https://picpolicy.mofcom.gov.cn/file/20260106/11271767663738116.pdf,regulation,A,no,2026-12-09,,page_ref: notes 1-2
+S6005,China Export Control Update,GvW Graf von Westphalen,GvW,2025-11,https://www.gvw.com/en/news/blog/detail/china-export-control-update,other,B,no,2026-12-09,,
+S6006,Major Developments in Sanctions 9-13 Nov 2026,Sanctions Expert,,2026-11-13,https://www.sanctionsexpert.com/post/last-week-s-major-developments-in-sanctions-november-9-to-november-13-2026,trade_press,C,no,2026-12-09,,
+S6007,China Extends Export Control Suspension to January,APA Engineering,,2026-11,https://apaengineering.com/compliance-news/china-extends-export-control-suspension-to-january,trade_press,C,no,2026-12-09,,
+S6008,China Extends Gallium Germanium Export Pause,CASRAI,,2026-11-24,https://casrai.org/news/china-mofcom-extends-gallium-germanium-antimony-us-export-suspension-jan-2027,trade_press,C,no,2026-12-09,,
+S6009,China Extends Gallium Export Pause by Two Months,vlsi.kr,,2026-11,https://www.vlsi.kr/en/china-gallium-germanium-pause-61-days-en/,trade_press,C,no,2026-12-09,,
+S6010,China extends suspension on 16 US entities,Global Times,,2026-11-09,https://www.globaltimes.cn/page/202611/1373955.shtml,trade_press,C,no,2026-12-09,,State media
+S6011,China extends suspension on strategic metals to US,Global Times,,2026-11-24,https://www.globaltimes.cn/page/202611/1374956.shtml,trade_press,C,no,2026-12-09,,State media
+S6012,China Rare Earth Export Controls 2026,Carra Globe,,2026-12-02,https://carraglobe.com/china-rare-earth-export-controls-2026/,trade_press,C,no,2026-12-09,,
+S6013,China Battery Export Controls truce timeline,LJY Energy,,2026-11-12,https://ljyenergy.com/china-battery-export-control-suspension-november-2026-guide/,trade_press,C,no,2026-12-09,,
+S6014,China export control practice frontier,Zhong Lun,Zhong Lun,2025,https://www.zhonglun.com/research/articles/54778.html,other,B,no,2026-12-09,,
+S6020,Tellurium Price Today,critical-minerals-news.com,,2026-09,https://critical-minerals-news.com/tellurium-price/,other,D,no,2026-12-09,,ID unknown
+S6029,Final 2025 List of Critical Minerals,Federal Register,USGS,2025-11-07,https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals,regulation,A,no,2026-12-09,,
+S6031,CRS R47982,CRS,CRS,2025-11,https://www.congress.gov/crs-product/R47982,agency_report,B,no,2026-12-09,,
+S6032,26 USC 45X,US House OLRC,,2026,https://uscode.house.gov/us/usc/119-136/t26/s45X/,regulation,A,no,2026-12-09,,page_ref: (c)(6)(V)
+S6033,26 CFR 1.45X-4,Tax Notes,Treasury/IRS,2024,https://www.taxnotes.com/research/federal/cfr26/1.45X-4,regulation,A,no,2026-12-09,,page_ref: (b)(21)
+S6034,H.R. 1 OBBBA (enacted),Tax Notes,Congress,2025-07-04,https∶//www·taxnotes.com/research/federal/legislative-documents/legislative-text/h.r-1-one-big-beautiful-bill-act-enacted/7srbt,regulation,A,no,2026-12-09,,page_ref: s.70514
+S6036,45X tax credit guide 2026,Crux,,2026,https://www.crux.com/blog/45x-tax-credit,other,C,no,2026-12-09,,
+S6037,No Section 232 tariff on processed critical minerals,Thompson Hine,,2026-01,https∶//www·thompsonhine.com/insights/no-section-232-tariff-now-on-processed-critical-minerals-and-their-derivative-products/,other,B,no,2026-12-09,,
+S6038,Critical minerals trade negotiations,White & Case,,2026-01,https://www.whitecase.com/insight-alert/president-trump-orders-critical-minerals-trade-negotiations-section-232-action,other,B,no,2026-12-09,,
+S6039,US tariffs and MIPs on polysilicon,Norton Rose Fulbright,,2026-08,https∶//www·nortonrosefulbright.com/en-us/knowledge/publications/7d640477/us-imposes-tariffs-and-minimum-import-prices-on-polysilicon-and-derivative-solar-products,other,B,no,2026-12-09,,
+S6040,Polysilicon Under Pressure,Troutman Pepper Locke,,2026-08,https∶//www·troutman.com/insights/polysilicon-under-pressure-new-section-232-tariffs-reshape-solar-and-semiconductor-supply-chains/,other,B,no,2026-12-09,,
+S6041,New tariffs and MIPs on polysilicon and solar,Hunton,,2026-08,https∶//www·hunton.com/insights/legal/us-imposes-new-tariffs-and-minimum-import-prices-on-polysilicon-and-solar-products,other,B,no,2026-12-09,,
+S6042,Sunrun Form 10-Q Q3 2026,SEC EDGAR,Sunrun,2026-11,https://www.sec.gov/Archives/edgar/data/0001469367/000162828026070158/run-20260930.htm,company_filing,B,no,2026-12-09,,
+S6046,AES Form 10-Q Q3 2026,SEC EDGAR,AES,2026-11,https://www.sec.gov/Archives/edgar/data/0000874761/000087476126000156/aes-20260930.htm,company_filing,B,no,2026-12-09,,page_ref: p.68
+S6047,CRS LSB11398 IEEPA ruling,CRS,CRS,2026-02,https://www.congress.gov/crs-product/LSB11398,agency_report,B,no,2026-12-09,,
+S6048,IEEPA tariffs ended,ExFreight,,2026-10,https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/,trade_press,C,no,2026-12-09,,
+S6049,DLA adds $2B to NDS,Defense Logistics Agency,DLA,2026-11-06,https∶//www·dla.mil/About-DLA/News/News-Article-View/Article/4641594/dla-adds-2b-of-critical-material-support-to-the-national-defense-stockpile/,agency_report,A,no,2026-12-09,,
+S6050,US Defense Dept seeks information on metal stockpiles,Bloomberg,,2026-03-05,https://www.bloomberg.com/news/articles/2026-03-05/us-defense-dept-seeks-information-to-expand-metal-stockpiles,trade_press,C,yes,2026-12-09,,
+S6051,Proposed FY2026 Annual Materials Plan,Federal Register / BIS,BIS,2024-08-29,https∶//www·federalregister.gov/documents/2024/08/29/2024-19422/request-for-public-comments-on-the-potential-market-impact-of-the-proposed-fiscal-year-2026-annual,regulation,A,no,2026-12-09,,page_ref: Attachment 1
+S6052,Project Vault: A Minerals Security Backstop,CSIS,,2026-02,https://www.csis.org/analysis/project-vault-pillar-economic-security,other,B,no,2026-12-09,,
+S6053,Project Vault and FORGE,Brownstein Hyatt Farber Schreck,,2026-02,https://www.bhfs.com/insight/project-vault-and-forge-signal-next-phase-of-u-s-critical-minerals-policy/,other,B,no,2026-12-09,,
+S6054,Project Vault Moves to Execution,CSIS,,2026-09,https://www.csis.org/analysis/project-vault-moves-concept-execution,other,B,no,2026-12-09,,
+S6055,Regulation (EU) 2024/1252,EUR-Lex,EU,2024-05-03,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1252,regulation,A,no,2026-12-09,,page_ref: Annex I-II
+S6056,Summary of Regulation (EU) 2024/1252,EUR-Lex,EU,2024,https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX%3A32024R1252,regulation,A,no,2026-12-09,,
+S6057,UK critical minerals 2024,Fastmarkets (free),,2024-12,https://www.fastmarkets.com/insights/uk-names-germanium-gallium-among-top-10-critical-minerals-for-2024/,trade_press,C,no,2026-12-09,,
+S6058,UK Critical Minerals Strategy technical annex,GOV.UK,DBT,2025-11,https://www.gov.uk/government/publications/uk-critical-minerals-strategy/critical-minerals-technical-annex,regulation,A,no,2026-12-09,,page_ref: Annex 1; Table 3
+S6059,Critical Minerals List of the UK,IEA,IEA,2025,https://www.iea.org/policies/29465-critical-minerals-list-of-the-united-kingdom,agency_report,B,no,2026-12-09,,
+S6060,Good Guide to Critical Minerals,Minerals Council of Australia,MCA,2026-03,https://minerals.org.au/wp-content/uploads/2026/03/Good-Guide-to-Critical-Minerals_MCA_WEB.pdf,other,C,no,2026-12-09,,
+S6061,Critical raw materials: Canadian framework,Mineral Economics (Springer),,2025,https://link.springer.com/article/10.1007/s13563-025-00573-z,peer_reviewed,B,no,2026-12-09,,
+S6062,India removes import duties on critical minerals,Argus Media (free),,2025-02,https://www.argusmedia.com/en/news-and-insights/latest-market-news/2653737-india-removes-import-duties-on-critical-minerals,trade_press,C,no,2026-12-09,,
+S6063,India customs duty exemptions on CRM scrap,IEA,IEA,2025,https∶//www·iea.org/policies/31622-customs-duty-exemptions-on-import-of-critical-minerals-scrap-and-capital-goods-for-manufacturing-ev-batteries,agency_report,B,no,2026-12-09,,
+S6064,India's critical minerals strategy,Mondaq,,2025,https∶//www·mondaq.com/india/mining/1658750/indias-critical-minerals-strategy-wider-exemption-from-customs-duty-needed-to-fulfil-the-governments-mission,other,B,no,2026-12-09,,
+S6065,Critical mineral value chain,RIS India,RIS,2025,https://ris.org.in/en/node/4093,other,B,no,2026-12-09,,
+S6066,Indonesia copper export ban,Permitindo,,2025,https://www.permitindo.com/news/indonesia-copper-export-ban-opportunities,other,C,no,2026-12-09,,
+S6067,Copper concentrate export ban set for 2025,Indonesia Miner,,2024-11-05,https∶//indonesiaminer.com/news/detail/2024-11-05232111-copper-concentrate-export-ban-set-for-2025-ministry-of-industry-announces-expectations,trade_press,C,no,2026-12-09,,
+S6068,MOT Regulations 8 and 9 of 2025,ARMA Law,,2025,https∶//www·arma-law.com/news-event/newsflash/updates-in-indonesias-export-policies-and-prohibition-mot-regulation-no-8-of-2025-and-mot-regulation-no-9-2025,other,B,no,2026-12-09,,
+S6069,Indonesia copper export relaxation,Global Trade Alert,,2025-03-05,https∶//globaltradealert.org/state-act/90957-indonesia-government-removed-the-export-ban-on-copper-iron-lead-and-zinc-with-certain-requirements,agency_report,B,no,2026-12-09,,
+S6070,RIN 2050-AH32,Reginfo.gov,EPA,2025-10,https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&amp=&RIN=2050-AH32,regulation,A,no,2026-12-09,,
+S6071,EPA universal waste rulemaking,Beveridge & Diamond,,2025,https∶//www·bdlaw.com/publications/epa-moving-forward-soon-with-rulemaking-to-modify-and-expand-the-rcra-universal-waste-rule-for-lithium-batteries-and-solar-panels/,other,B,no,2026-12-09,,
+S6072,Solar panel disposal rules,EcoGen America,,2026-10-14,https://ecogenamerica.com/guides/solar-panel-disposal-and-recycling/,other,D,no,2026-12-09,,
+S6073,Solar panel recycling,Cenet Capital,,2026,https://www.cenetcapital.com/blog/solar-panel-recycling,other,D,no,2026-12-09,,
+S6075,MOFCOM watch list of 20 Japanese entities,Global Times,,2026,https://www.globaltimes.cn/page/202611/1374956.shtml,trade_press,C,no,2026-12-09,,page_ref: related article; Unverified date; same URL as S6011

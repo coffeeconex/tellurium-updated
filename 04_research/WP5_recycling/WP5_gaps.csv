@@ -1,0 +1,17 @@
+gap_id,wp,description,impact,workaround,status
+G011,WP5,Recycling volumes (CdTe new scrap and EOL); no tonnages published,medium,"First Solar recycling facilities and liability; EU EOL-RIR ~1%; WP5: derived from WP2 gross minus deposited Te and First Solar throughput; captive loop ~170 t/yr, EOL ~8 t (2025)",partly_closed
+G034,WP1;WP8;WP5,Vital 1308 vs USGS 981,medium,"Vital output 1,179 t (China 803 vs USGS 750; non-USGS countries ~145 t); remaining 129 t = recycled scrap + stocks; WP5: recycling (captive First Solar loop) explains ~130-240 t (base ~180 t) of the ~300 t 2025 gap; remainder unreported primary, stocks, basis",partly_closed
+G201,WP2;WP5,FS gross vs net Te / scrap share,high,"Implied deposition yield 71-82% (derived); FS ships unrefined material out; WP5: scrap ~18-22% of gross; credited as recycling_new_scrap supply (captive), demand left gross",partly_closed
+G510,WP5,No Te tonnes in FS USM; refiner not named,high,Mass balance; ask First Solar/5N Plus,open
+G511,WP5,Installation MW by region not disclosed,medium,10-K $ shares plus India statements,open
+G512,WP5,"FS production pre-2015, 2016-2017, 2020 actual not retrieved",medium,~10 GW block; 2016+17 derived,open
+G513,WP5,5N Plus recycled volumes not disclosed,medium,None,open
+G514,WP2;WP5,Whether Vital figures include recycled feed,medium,Treated as excluded,open
+G515,WP5,Chinese CdTe scrap recycling,low,Bounded <=5 t,open
+G516,WP5,Non-FS CdTe recyclers not researched,low,Merchant share 0-10%,open
+G517,WP5;WP2,TE scrap recovered tonnes; WP2 TE basis,medium,~48 t arising; count = no,open
+G518,WP5,Regulation in CN/JP/KR/AU not researched,low,Small CdTe fleets,open
+G519,WP5,FS capacity conversion inconsistent (3 m vs 12 m modules),medium,~90 t Te/yr derived,open
+G520,WP5,No public CdTe recycling cost,medium,Te value ~US$70-90/t modules,open
+G521,WP5,"EPA NPRM still unpublished (agenda target Aug 2026); NJ S3399 signed 12 Jan 2026, rules in legal review",low,Treated as pending,partly_closed
+G522,WP5,"FS India capacity conflict (9,514 vs 21,900 t/yr)",low,"Prefer newer 21,900",open

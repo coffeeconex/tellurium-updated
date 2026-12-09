@@ -1,0 +1,28 @@
+gap_id,wp,description,impact,workaround,status
+G005,WP4a;WP6,Cross-border slime/Cu2Te flows: new links RL4A01-RL4A11 (Codelco-PRM; PT Smelting; Atlantic Copper; Kamoa anodes; Amarillo; El Paso); still no tonnages,high,WP6: Indonesia bans export of copper concentrate and anode slime (MOT Reg 22/2023 as amended; S6066-S6069); DRC anode exports not covered by slime rules (G618); Basel/OECD/HS classification still unverified (G606 = G443) | earlier: Customs HS 2804.50 / 2842.90 / 7112 by partner,partly_closed
+G006,WP1;WP6,China Te metal (HS 2804500001) export/import tonnages and values 2023-2026: still not found in any free source after WP1 search,high,WP6: no free tonnage found in WP6 search (2026-12-09); SMM says exports dominated by CdTe and boron-tellurium compounds (S0095) | earlier: Manual GAC online query (stats.customs.gov.cn); partner mirror data (Japan Korea Malaysia Viet Nam India imports from China); CdTe exports as proxy,open
+G015,WP6,Japan 2804.50-000 mixes boron and Te; Korea line unverified for HSK 2022,medium,WP6: not searched in WP6 | earlier: Use USGS assumption; verify Korea K-stat,partly_closed
+G017,WP5;WP6,HS lines for Te waste/scrap and compounds (other than China CdTe) unverified,low,WP6: UK annex lists Te as HS 28045090 (S6058); China CdTe 2842902000/3818009021 confirmed (S6001); scrap and other compound lines (TeO2 Bi2Te3 ZnTe) and US/JP/KR/CA lines still unverified | earlier: Check national tariffs,partly_closed
+G207,WP2;WP6,Policy effect post-2030,high,"WP6: 45X critical-mineral credit for Te (CdTe conversion or >=99% purity) 100% to 2030 then 75/50/25% in 2031-2033, 0 after 2033 (OBBBA; S6032;S6034); FEOC/PFE final guidance pending (G611) | earlier: 45X phase-down 2030-32 and 48E/45Y deadlines confirmed (10-K); effect modelled in scenarios",partly_closed
+G010,WP8;WP6,Inventories and stockpiles (producer W in US; China state reserve unknown; US Government stockpile none),medium,WP6: no public evidence of Te purchases by NDS (DLA RFI Mar 2026; S6050) or Project Vault (Te eligible as 2025 USGS critical mineral; S6052;S6054); see G610 | earlier: Price/flow inference,open
+G443,WP4c;WP6,Basel/national classification of slimes and Cu2Te not verified,medium,WP6: not verified in WP6 either; tracked as G606 | earlier: flagged qualitatively,open
+G455,WP4c;WP6,Whether Indonesia allows export of Cu2Te/TeO2,high,WP6: MOT Reg 22/2023 bans anode slime export; MOT Regs 8 and 9 of 2025 set exemptions (S6068) - Cu2Te/TeO2 not checked | earlier: Case 1 assumes local refining,open
+G521,WP5;WP6,"EPA NPRM still unpublished (agenda target Aug 2026); NJ S3399 signed 12 Jan 2026, rules in legal review",low,WP6: EPA universal-waste rule for PV (RIN 2050-AH32) still unpublished as of Oct-Nov 2026 (S6070;S6072) | earlier: Treated as pending,partly_closed
+G601,WP6,Te lines in 2026 catalogue; technology catalogue,medium,Read S6004,open
+G602,WP6,Full texts of 2025 Nos. 55-58 and 61-62,medium,Exclusion inferred (S6005),open
+G603,WP6,Licence approval rates and exporter whitelist,high,USGS 45-day estimate,open
+G604,WP6,Japan; Korea; China 2016 plan; Russia; Central Asia; Africa; LatAm; AD/CVD; NZIA; ALMM,high,"Marked unclear. Japan/Korea refiners in WP4a R0006-R0010; Korea see G496/G406. No WP6_policy.csv rows until instruments are sourced (placeholder rows for Japan, Korea and Russia removed 2026-12-09)",open
+G605,WP6,EU Strategic Projects; RESourceEU; joint purchasing,medium,Low prior,open
+G606,WP6,Basel/OECD/EU WSR codes for slimes,high,Linked to G005. Same scope as G443 (WP4c),open
+G607,WP6,OELs; REACH/CLP; RoHS; WEEE; India; China PV recycling,medium,Brief values flagged,open
+G608,WP6,Section 232 polysilicon coverage of CdTe modules,high,Check Proclamation annexes,open
+G609,WP6,Section 232 critical minerals outcome after 180 days,medium,Duty-free assumed,open
+G610,WP6,Te in NDS or Project Vault,medium,Base case 0 t. USGS says the NDS holds no Te (S0001; S0071); see G010 and G031,open
+G611,WP6,Final FEOC/PFE guidance,high,Expected late 2026/early 2027,open
+G612,WP6,Conflicting China 4N price series,low,Prefer S0030. See G007 (WP1 price history),partly_closed
+G613,WP6,2024 CdTe export conflict; Te-content check; 2025 total,medium,Closed in WP6 v2: 2024 tonnage settled by WP1 (1214.668 t preferred); 2025 full year tracked in G022; Te-content interpretation follows WP1 scope explanation (G016),closed
+G614,WP6,Customs enforcement statistics unverified,low,Not used,open
+G615,WP6,Canada/Australia incentive eligibility,medium,Listed status only,open
+G616,WP6,Date/instrument of Mitsubishi Materials watch-listing,medium,Qualitative only,open
+G617,WP6,Permitting timelines by region,medium,Judgement ranking,open
+G618,WP6,Export rules for Te-bearing anodes and blister from DRC (Kamoa-Kakula anodes 80% to CITIC/Zijin; 20% Trafigura) not researched,medium,WP4a G493 tracks destinations; slime bans do not cover anodes. Links G493 (WP4a) and G347 (WP3),open

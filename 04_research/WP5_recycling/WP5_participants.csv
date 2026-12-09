@@ -1,0 +1,10 @@
+company_id,name,hq_country,roles,assets,te_activity,est_te_volume_t,listed_exchange,status,source_ids,notes
+C5001,First Solar Inc.,United States,consumer;recycler,7 recycling plants (OH/AL/LA/IN/MY/VN/DE) 136000 t/yr modules designed,CdTe manufacturing scrap and EOL recovery to unrefined semiconductor material (USM),,NASDAQ,operating,S5001;S5003;S5002,~170 t Te/yr recovered is our estimate (not reported) so est_te_volume_t left blank; WP2 lists First Solar as C2501 (consumer;recycler) - same company
+C5002,5N Plus Inc.,Canada,te_refiner;recycler,Montreal; Eisenhuettenstadt; ex-Kulim CdTe residue plant (closed Sep 2020),refines CdTe/Te incl. recycling services,,TSX,operating,S5005;S0087;S0088,refiner of First Solar USM not confirmed (G510); recycled volumes not disclosed (G513)
+C5003,SOLARCYCLE Inc.,United States,recycler,Mesa AZ CdTe pilot; Odessa TX c-Si 20000 t/yr,thin-film CdTe pilot,,,pilot,S5002,private
+C5004,LuxChemtech GmbH (PHOTORAMA),Germany,recycler;technology_provider,Tangermuende 1000 t/yr TRL7 pilot (ended Apr 2025),thin-film leach/electrowinning,,,pilot,S5002,private; claims CdTe compatibility
+C5005,Vital Materials Co.,China,te_refiner,Tilly BE (ex-5N Plus); China refineries,bought 170 t Fanya Te stock 2019,,,operating,S5017;S5005,private; recycled feed in Vital data unknown (G514)
+C5006,Mitsubishi Materials Corporation,Japan,smelter;cu_refiner,Naoshima smelter (e-scrap),Te from e-scrap reports to anode slimes,,TSE,operating,S4040,counted in WP4 primary; no WP5 credit
+C5007,Umicore,Belgium,smelter,Hoboken integrated smelter (e-scrap),Te from e-scrap inside primary refinery output,,Euronext Brussels,operating,S0050,counted in WP4 primary; no WP5 credit
+C5008,Boliden,Sweden,smelter;cu_refiner,Ronnskar smelter (e-scrap),Te from e-scrap inside primary refinery output,,Nasdaq Stockholm,operating,S0050,counted in WP4 primary; no WP5 credit
+C5009,Aurubis,Germany,smelter;cu_refiner,integrated copper smelters (e-scrap),Te from e-scrap inside primary refinery output,,XETRA,operating,S0050,counted in WP4 primary; no WP5 credit
