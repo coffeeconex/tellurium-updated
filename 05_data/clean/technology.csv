@@ -1,0 +1,30 @@
+technology,developer,maturity,te_relevance,source_ids
+Oxidative pressure acid leach,industry standard (Kennecott; El Paso; CCR),commercial,step: Cu >95% and Te 70-80% dissolved,S4404;S4412;S4002
+Atmospheric acid leach,industry standard,commercial,step: Cu ~92%; Te ~9.5% dissolved,S4616
+Sulfation roasting + leach,Asian refiners,commercial,route: 10-30% Te lost in pretreatment; slime to Te slag ~30%,S4205
+Kaldo TBRC,Metso,commercial,route: Kaldo Te recovery ~60%; needs prior Cu/Te removal,S4410;S4203;S4002
+BBOC,Glencore Technology (as cited),commercial,improved Te capture in slag,S4002
+Cu2Te cementation,Mitsubishi Materials and others,commercial,step: Te to Cu2Te; slag 19.6-50% Te,S4039;S4616;S4425
+Alkaline oxidative leach of Cu2Te,Chinese academic/industrial,commercial,step: >95% Te dissolved,S4404
+H2O2 alkaline leach + TeO2 precipitation,Chinese academic,pilot,route Cu2Te-to-TeO2 ~90% (lab),S4405
+Roast + NaOH leach of high-Te slime,academic,lab,~90% Te on 24.7% Te slime,S4401
+Hydromet slime route (acid; brine; NaOH; EW),CSIR-IMMT,pilot,Te extraction 85-90%; EW purity 99.94%,S4616
+Caustic electrowinning,industry standard,commercial,purity >99.9%; current efficiency >87%,S4402;S4401
+SO2 catalytic reduction of TeO2,Chinese refiners,commercial,direct yield 97.5% to Te9999; 95.2% patent,S4424;S4423
+Vacuum distillation,HPT producers; CSU,commercial,99.97% to 99.999%; triple distillation 5N,S4407;S4408;S4438
+Zone refining under H2,HPT producers,commercial,4N to 6N-7N; low metal yield,S4407;S4409
+Ultrasound-persulfate leach; molten-salt electrolysis,academic,lab,not comparable to plant data,S4406
+Full industrial route benchmarks,Yunnan Copper Southwest; Daye,commercial,route: Kaldo ~60%; semi-wet >70%; full-wet ~75%; combined ~40%; Daye 24-49%,S4203;S4237
+CdTe module and line-scrap recycling (shred; leach; precipitate to USM; third-party refine),First Solar,commercial,">95% overall material recovery (2025); semiconductor 1.3% of 59,522 t collected; design capacity 136,000 t/y modules",S5001
+Closed-loop Cd/Te scrap recycling (targets; chamber scrap; end-of-life),Vital Thin Film Materials,commercial,company claim; not quantified,S7008
+Refining of low-grade/complex concentrates plus purification to 5N-7N,5N Plus,commercial,not quantified,S0088
+Two-stage proprietary purification to 6N/6N5/7N Te (GDMS-certified),Fenix Advanced Materials,commercial,7N (<100 ppb total impurities); datasheet 2019 (grade D),S7016
+Integrated Zn-Pb-Cu smelting with minor-metal recovery from complex feed,Korea Zinc,commercial (Onsan); planned (Crucible),"strategic-metal recovery raised from ~60% to ~80% range (Sb, In, Bi cited; Te not quantified); Crucible 110 t/y Te planned capacity",S7001
+Expanded Te recovery from Cu electrorefining residues,industry-wide (DOE SETO priority),established,could raise global Te production perhaps 2-3x (DOE view; potential not output),S2015
+Te supply potential from anode slimes (analysis),USGS (Nassar; Kim; Frenzel; Moats; Hayes),lab,1930 t (1500-2700; 95% CI) Te in global anode slimes 2018 vs ~4x reported production (model estimate),S7046
+CdTe cell efficiency roadmap (lowers Te per W),DOE CTAC (NREL); First Solar,lab,targets >24% cell by end-2025 and >26% by end-2030; records 23.1% cell and 19.9% module (Jan 2025); no t/GW trajectory published,S2015
+CuRe back-contact,First Solar,commercial,lower degradation; no Te-intensity figure,S2015;S5001
+CdZnTe / CdMgTe wide-gap absorbers for tandems,research community (DOE FOAs),lab,bandgap tuning; processing challenges,S2015
+Li-Te and Te-S battery cathodes,UBC Okanagan with Fenix Advanced Materials,lab,Te as cathode material; Fenix CA$1m over 5 years,S7030;S7029;S7041
+Te-based thermoelectric generator for vehicles,PyroDelta Energy (First Tellurium),pilot,development stage; volumes not disclosed,S7015;S7028
+Substitutes: CIGS and a-Si (PV); Bi selenide and organic polymers (thermoelectric); Bi Ca Pb P Se S (free-machining steel); Se and S (rubber),various,established,substitution usually with losses in efficiency or product characteristics,S0001

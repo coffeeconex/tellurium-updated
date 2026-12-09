@@ -1,0 +1,42 @@
+jurisdiction,instrument,date,te_listed,measure,status,source_ids,notes
+China,Export Control Law of the PRC,2020-12-01,partial,Framework law for dual-use licensing,in_force,S6001,Basis of Ann. 10/2025
+China,Regulations on Export Control of Dual-Use Items,2024-12-01,partial,Licensing; end-user/end-use certificates,in_force,S6001;S6014,
+China,MOFCOM/GAC Announcement No. 10 of 2025,2025-02-04,yes,Licence for Te metal 2804500001; CdTe 2842902000/3818009021; CdZnTe; CdHgTe; technology,in_force,S6001;S0092;S0031;S0032;S0033;S0037,No sunset; not suspended
+China,MOFCOM/GAC Announcement 2025 No. 91 (2026 licence catalogue),2026-01-01,unclear,Annual licence catalogue; repeals 2024 No. 67,in_force,S6003;S6004,Te lines not verified (G601)
+China,MOFCOM Announcement No. 46 of 2024 Clause 1,2024-12-03,yes,Ban on dual-use exports to US military end users,in_force,S6005,Inferred
+China,MOFCOM Announcement No. 46 of 2024 Clause 2,2024-12-03,no,US-specific denial Ga/Ge/Sb/superhard,suspended,S6005;S6008;S6009;S6011;S0066,To 2027-01-27
+China,MOFCOM Announcement No. 59 of 2026,2026-11-24,no,Extends Clause 2 suspension to 2027-01-27,in_force,S6008;S6009;S6011,Signed 2026-11-23
+China,MOFCOM/GAC Nos. 55-58 and MOFCOM Nos. 61-62 of 2025,2025-10-09,no,Rare earth/battery/superhard; 0.1% de minimis,suspended,S6005;S6012,G602
+China,MOFCOM/GAC Announcement No. 70 of 2025,2025-11-07,no,Suspends Oct 2025 package to 2026-11-10,expired,S6005,Superseded
+China,MOFCOM/GAC Announcement No. 58 of 2026,2026-11-09,no,Extends suspension to 2027-01-10,in_force,S6006;S6007;S6012,
+China,GAC Announcement 2025 No. 123,2025-06-01,partial,Customs questioning of dual-use exports,in_force,S6014,Day not verified
+US,USGS Final 2025 List of Critical Minerals,2025-11-07,yes,Critical designation,in_force,S6029;S6031,Retained after draft removal
+US,USGS 2022 List of Critical Minerals,2022-02-24,yes,Critical designation,repealed,S6031,Superseded
+US,DOE Critical Materials List 2023,2023-07-31,partial,Incorporates USGS 2022,in_force,S6031,Date not re-verified
+US,IRC 45X(c)(6)(V) and 26 CFR 1.45X-4,2022-08-16,yes,10% production-cost credit,in_force,S6032;S6033,
+US,OBBBA (P.L. 119-21) s.70514,2025-07-04,yes,45X phase-down 2031-2033; PFE rules,in_force,S6034;S2022;S6036,G611
+US,Proclamation 11001 (Section 232 critical minerals),2026-01-14,yes,No tariff; negotiations,in_force,S6037;S6038,G609
+US,Proclamation 11052 (Section 232 polysilicon),2026-12-04,no,15% tariff; MIPs,in_force,S6039;S6040;S6041;S6042;S2508,Signed 2026-08-06; G608
+US,Section 201 solar safeguard,2026-02-07,no,Safeguard tariff,expired,S6041,
+US,Section 301 forced-labour tariffs,2026-07-24,no,10-12.5% tariffs,in_force,S6046,
+US,IEEPA tariffs (Learning Resources v. Trump),2026-02-20,no,Held unlawful,repealed,S6047,
+US,Section 122 surcharge,2026-02-24,no,10% surcharge,expired,S6048,Expired 2026-07-24
+US,HTS 2804.50.00.20,2026-01-01,yes,Te duty free,in_force,S0001,
+US,NDS FY2026 Annual Materials Plan (proposed),2024-08-29,partial,CdZnTe listed,proposed,S6051,
+US,DLA tellurium RFI,2026-03-04,yes,Market information request,in_force,S6050,Paywalled
+US,Project Vault (EXIM),2026-02-02,yes,Civil stockpile; USGS 60 minerals,in_force,S6052;S6053;S6054,No Te purchase evidence
+US,EPA universal waste rule for solar panels (RIN 2050-AH32),2026-02-01,no,PV panels to 40 CFR 273,proposed,S6070;S6071;S6072,Not published
+EU,Regulation (EU) 2024/1252 CRMA,2024-05-23,no,CRM/SRM lists; permitting,in_force,S6055;S6056;S0049,Review by 2027-05-24
+EU,Dual-use Regulation 6C002.a,2021-09-09,yes,Export licence for Te,in_force,S0043,Date not re-verified
+UK,CMIC 2024 Criticality Assessment,2024-11-28,yes,Critical list,in_force,S6057;S6059,
+UK,Critical Minerals Strategy technical annex,2025-11-01,yes,Critical list; HS 28045090,in_force,S6058,Day not verified
+Canada,Critical Minerals List 2024,2024-06-10,yes,Critical list,in_force,S6057;S6061,G615
+Australia,Critical Minerals List,2024-01-01,yes,Critical list,in_force,S6060,Date approximate
+India,Ministry of Mines 30 critical minerals,2023-06-28,yes,Critical list,in_force,S6064;S6065,
+India,Customs notification (Budget 2024),2024-07-24,yes,BCD nil on Te,in_force,S6064;S6065,
+India,Budget 2025 waste/scrap exemption,2025-02-01,no,BCD nil on scrap of 12 CRMs (excl. Te),in_force,S6062;S6063,
+India,National Critical Mineral Mission,2025-06-24,unclear,Funding programme,in_force,S6064;S6062,Approved 2025-01-29
+Indonesia,MOT Reg 22/2023 as amended,2025-01-01,no,Ban on copper concentrate and anode slime exports,in_force,S6066;S6067;S6068,
+Indonesia,ESDM Reg 6/2025,2025-03-05,no,Temporary export relaxation; 7.5% duty,expired,S6069,Ended 2025-09-05
+US,DOE Critical Minerals and Materials Accelerator NOFO (Topic 1A copper anode slimes),2026-04-01,partial,"Grants up to US$2m each; anode slimes named, Te not named",in_force,S4225,Day not verified (April 2026); from WP4b; grade C
+US,DOE US$162m critical materials recovery awards,2026-08-18,no,By-product recovery awards (Sc; Cu; Sb; REE); no Te project,in_force,S4224,From WP4b

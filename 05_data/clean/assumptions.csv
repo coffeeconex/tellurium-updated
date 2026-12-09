@@ -1,0 +1,36 @@
+assumption_id,wp,category,parameter,scenario,year,value,unit,value_type,basis,source_ids,confidence,date_set,notes
+A2-01-low,WP2,cdte_pv,CdTe GW World 2030,low,,16.6,GW DC,assumption,base 2028/29 20.3/20.7; 2031-34 21.4-22.0,S2501;S2502;S2014,,,base 2028/29 20.3/20.7; 2031-34 21.4-22.0
+A2-01-base,WP2,cdte_pv,CdTe GW World 2030,base,,21.2,GW DC,assumption,base 2028/29 20.3/20.7; 2031-34 21.4-22.0,S2501;S2502;S2014,,,base 2028/29 20.3/20.7; 2031-34 21.4-22.0
+A2-01-high,WP2,cdte_pv,CdTe GW World 2030,high,,31.6,GW DC,assumption,base 2028/29 20.3/20.7; 2031-34 21.4-22.0,S2501;S2502;S2014,,,base 2028/29 20.3/20.7; 2031-34 21.4-22.0
+A2-02-low,WP2,cdte_pv,CdTe GW World 2035,low,,13.8,GW DC,assumption,,S0046;S2014,,,
+A2-02-base,WP2,cdte_pv,CdTe GW World 2035,base,,22.2,GW DC,assumption,,S0046;S2014,,,
+A2-02-high,WP2,cdte_pv,CdTe GW World 2035,high,,41.9,GW DC,assumption,,S0046;S2014,,,
+A2-03-low,WP2,cdte_pv,US (North America) GW 2035,low,,10,GW DC,assumption,high = two more US front-end fabs,S0001;S2001,,,high = two more US front-end fabs
+A2-03-base,WP2,cdte_pv,US (North America) GW 2035,base,,14.5,GW DC,assumption,high = two more US front-end fabs,S0001;S2001,,,high = two more US front-end fabs
+A2-03-high,WP2,cdte_pv,US (North America) GW 2035,high,,27,GW DC,assumption,high = two more US front-end fabs,S0001;S2001,,,high = two more US front-end fabs
+A2-04-low,WP2,cdte_pv,India GW 2035,low,,1.5,GW DC,assumption,ALMM efficiency floor risk,S2502;S0046,,,ALMM efficiency floor risk
+A2-04-base,WP2,cdte_pv,India GW 2035,base,,2.6,GW DC,assumption,ALMM efficiency floor risk,S2502;S0046,,,ALMM efficiency floor risk
+A2-04-high,WP2,cdte_pv,India GW 2035,high,,4.5,GW DC,assumption,ALMM efficiency floor risk,S2502;S0046,,,ALMM efficiency floor risk
+A2-05-low,WP2,cdte_pv,Other Asia GW 2035,low,,1.5,GW DC,assumption,Malaysia 1.8 GW binary decision,S2502,,,Malaysia 1.8 GW binary decision
+A2-05-base,WP2,cdte_pv,Other Asia GW 2035,base,,2.6,GW DC,assumption,Malaysia 1.8 GW binary decision,S2502,,,Malaysia 1.8 GW binary decision
+A2-05-high,WP2,cdte_pv,Other Asia GW 2035,high,,4.4,GW DC,assumption,Malaysia 1.8 GW binary decision,S2502,,,Malaysia 1.8 GW binary decision
+A2-06-low,WP2,cdte_pv,China GW 2035,low,,0.8,GW DC,assumption,BIPV,S2519;S0035,,,BIPV
+A2-06-base,WP2,cdte_pv,China GW 2035,base,,2.5,GW DC,assumption,BIPV,S2519;S0035,,,BIPV
+A2-06-high,WP2,cdte_pv,China GW 2035,high,,6,GW DC,assumption,BIPV,S2519;S0035,,,BIPV
+A2-07-low,WP2,cdte_pv,Te intensity gross 2030,low,,40,t Te/GW,assumption,,S2014;S0035;S2515,,,
+A2-07-base,WP2,cdte_pv,Te intensity gross 2030,base,,47,t Te/GW,assumption,,S2014;S0035;S2515,,,
+A2-07-high,WP2,cdte_pv,Te intensity gross 2030,high,,54,t Te/GW,assumption,,S2014;S0035;S2515,,,
+A2-08-low,WP2,cdte_pv,Te intensity gross 2035,low,,28,t Te/GW,assumption,,S2014,,,
+A2-08-base,WP2,cdte_pv,Te intensity gross 2035,base,,38,t Te/GW,assumption,,S2014,,,
+A2-08-high,WP2,cdte_pv,Te intensity gross 2035,high,,48,t Te/GW,assumption,,S2014,,,
+A2-09-low,WP2,thermoelectric,Thermoelectric growth,low,,1,%/yr,assumption,,S2526;S2527,,,
+A2-09-base,WP2,thermoelectric,Thermoelectric growth,base,,5,%/yr,assumption,,S2526;S2527,,,
+A2-09-high,WP2,thermoelectric,Thermoelectric growth,high,,9,%/yr,assumption,,S2526;S2527,,,
+A2-10-low,WP2,metallurgical,Metallurgical growth,low,,-1,%/yr,assumption,,S0001,,,
+A2-10-base,WP2,metallurgical,Metallurgical growth,base,,0.5,%/yr,assumption,,S0001,,,
+A2-10-high,WP2,metallurgical,Metallurgical growth,high,,2,%/yr,assumption,,S0001,,,
+A2-11-low,WP2,semiconductor_ir,Semiconductor/IR growth,low,,3,%/yr,assumption,,S2525,,,
+A2-11-base,WP2,semiconductor_ir,Semiconductor/IR growth,base,,7,%/yr,assumption,,S2525,,,
+A2-11-high,WP2,semiconductor_ir,Semiconductor/IR growth,high,,12,%/yr,assumption,,S2525,,,
+A2-12-low,WP2,cdte_pv,Scrap credit (net vs gross),low,,10,% of PV Te,assumption,not applied to demand,S2518;S2517,,,not applied to demand
+A2-12-high,WP2,cdte_pv,Scrap credit (net vs gross),high,,25,% of PV Te,assumption,not applied to demand,S2518;S2517,,,not applied to demand

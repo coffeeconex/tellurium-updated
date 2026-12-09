@@ -1,0 +1,74 @@
+case,parameter,low,base,high,unit,value_type,basis,source_ids
+Case 1 – R0045,feed_slime_t_y,4000,4100,4200,t/y gross slime,estimate,WP4b full-rate estimate; PMR capacity 6000 t/y; 1900 t processed through PMR 2025 (Freeport Indonesia operations page),S4620;S4621;S4217
+Case 1 – R0045,slime_te_pct,1,2,4,% Te in slime,assumption,porphyry range; no PTFI assay (G421),S3001;S0017
+Case 1 – R0045,contained_te_feed_t_y,40,80,170,t Te contained,estimate,feed x Te% (WP4b grade D),S0017
+Case 1 – R0045,step_recovery_pretreatment_pct,70,75,80,% Te dissolved in leach,reported,pressure acid leach 70-80% Te,S4404
+Case 1 – R0045,step_recovery_te_separation_pct,85,90,95,% Cu2Te-to-TeO2,reported,alkaline leach >95%; overall ~90% (lab),S4404;S4405
+Case 1 – R0045,step_recovery_refining_pct,90,95,97.5,% TeO2-to-4N,reported,SO2 reduction 97.5%; 95.2% patent,S4424;S4423
+Case 1 – R0045,route_yield_pct,40,60,74,% slime Te to saleable Te,estimate,product of steps 54-74% cut for ramp-up and slag losses,S4203;S4205;S4204
+Case 1 – R0045,saleable_te_output_t_y,16,50,130,t Te in 4N metal,estimate,contained x route yield,
+Case 1 – R0045,product_purity,,,,text,assumption,4N cast Te to YS/T 222 Te9999-type limits,S4421;S4422
+Case 1 – R0045,capex_usd_m,5,12,25,US$ million 2026,estimate,Kennecott scaled (0.6 rule) plus refining 1-3x; Jinlong x2-4; battery limits,S0068;S4417
+Case 1 – R0045,opex_usd_per_kg_te,20,35,60,US$/kg Te,estimate,20 FTE + 4% capex maintenance + reagents/power ~US$1.7m/y over 50 t (G441),
+Case 1 – R0045,price_input_usd_per_kg,50,115,150,US$/kg 4N Rotterdam proxy,assumption,case input not forecast,S0030;S0056;S0001
+Case 1 – R0045,revenue_usd_m_y,2.3,5.2,6.8,US$ million/y,estimate,50 t x price x 90% realisation,
+Case 1 – R0045,se_pm_credit_effect,,,,text,assumption,no Se/Au gain; Ag in Cu2Te returns to Kaldo; Te removal eases doré refining,S4002;S4425
+Case 1 – R0045,feed_terms,,,,text,assumption,own slime; no feed payment,
+Case 1 – R0045,break_even_price_usd_per_kg,55,80,125,US$/kg 4N-equivalent,estimate,(opex + capex x 0.163)/0.9,
+Case 1 – R0045,timeline_months,30,36,48,months,estimate,test work 6-12; engineering 6-9; AMDAL; build 12-18,S0068;S0067
+Case 1 – R0045,permitting,,,,text,assumption,AMDAL amendment (G445); anode sludge export banned effective 1 Jan 2025 (Permitindo),S4439;S4440
+Case 1 – R0045,acceptance_gates,,,,text,assumption,slime Te assay >=1%; test work; permit; offtake; Cu2Te/TeO2 export ruling,
+Case 1 – R0045,key_risks,,,,text,assumption,PMR ramp-up after Aug 2026 restart; Te deportment; export policy,S4217
+Case 2 – R0001,feed_slime_t_y,,,,t/y gross slime,reported,not public (G446),
+Case 2 – R0001,slime_te_pct,,,,% Te in slime,reported,not public (G446),
+Case 2 – R0001,contained_te_feed_t_y,,,,t Te contained,reported,not public,
+Case 2 – R0001,route_yield_pct,,,,% slime Te to Cu2Te,reported,not public,
+Case 2 – R0001,saleable_te_output_t_y,10,15,20,t Te in Cu2Te,estimate,"capacity not production: low 10 t/y (USGS MYB 2021; Rio Tinto FY2021 20-F per research, quote unverified G456) and high 20 t/y (Rio Tinto 6-K Mar 2021; MCS 2023) are reported; base 15 is our midpoint; WP1 prefers 20 t/y capacity (G032); actual output withheld",S0068;S0067;S0005;S0013;S4428;S4448
+Case 2 – R0001,product_purity,,,,text,reported,Cu2Te intermediate (Te 50.1% stoichiometric),S0067
+Case 2 – R0001,capex_usd_m,2.9,2.9,2.9,US$ million 2021 (sunk),reported,Rio Tinto 6-K,S0068
+Case 2 – R0001,capex_upgrade_to_4n_usd_m,3,6,10,US$ million 2026,estimate,on-site leach + TeO2 + reduction; Chinese benchmarks x US factor,S4416;S4417
+Case 2 – R0001,opex_usd_per_kg_te,10,20,30,US$/kg Te in Cu2Te,estimate,no public data (G441),
+Case 2 – R0001,price_input_usd_per_kg,50,115,150,US$/kg 4N proxy,assumption,prices.csv proxies,S0030;S0056
+Case 2 – R0001,feed_terms,60,75,85,% payable for Cu2Te,assumption,5N Plus contract undisclosed (G033; G442),S0067
+Case 2 – R0001,revenue_usd_m_y,0.3,1.3,2.6,US$ million/y,estimate,output x price x payable,
+Case 2 – R0001,break_even_price_usd_per_kg,40,70,130,US$/kg 4N-equivalent,estimate,(opex + 2.9m x 0.163/output)/payable; cash ~27,
+Case 2 – R0001,timeline_months,14,14,14,months,reported,announced 8 Mar 2021; production May 2022 (Rio Tinto 6-K 11 May 2022),S0068;S0067
+Case 2 – R0001,permitting,,,,text,reported,built within existing refinery,S0068
+Case 2 – R0001,acceptance_gates,,,,text,assumption,Cu2Te assay consistency; buyer qualification via 5N Plus,S0087;S2517
+Case 2 – R0001,key_risks,,,,text,reported,single buyer; furnace breach June 2026; undisclosed payables,S4215
+Case 3 – R0016,feed_slime_t_y,7000,7000,8000,t/y gross slime,reported,7000+ t slime,S4239
+Case 3 – R0016,slime_te_pct,1,1.5,2,% Te in slime,assumption,Chinese slimes mostly ~1% (G447),S0017
+Case 3 – R0016,contained_te_feed_t_y,70,105,140,t Te contained,estimate,feed x Te%,
+Case 3 – R0016,route_yield_current_pct,24,33,49,%,estimate,34.27 t / contained,S4237
+Case 3 – R0016,route_yield_target_pct,50,57,65,%,assumption,full-wet benchmark ~75%,S4203
+Case 3 – R0016,saleable_te_output_t_y,34.27,34.27,34.27,t Te in 4N,reported,2025 reported output (current circuit),S4237
+Case 3 – R0016,saleable_te_output_after_expansion_t_y,45,45,68,t Te in 4N,assumption,"45 t is a company goal (aspiration, not production; S4240) used as case input; 68 = 105 t contained x 65% target yield (estimate)",S4240
+Case 3 – R0016,incremental_output_t_y,11,11,35,t Te/y,estimate,goal minus 2025; high at 65% yield,
+Case 3 – R0016,product_purity,,,,text,reported,4N line,S4237
+Case 3 – R0016,capex_usd_m,0.5,1.5,4,US$ million 2026 incremental,estimate,US$15-78k per t/y x 11-35 t/y,S4416;S4417;S4434
+Case 3 – R0016,opex_usd_per_kg_te,10,15,25,US$/kg Te,estimate,no public opex,
+Case 3 – R0016,price_input_usd_per_kg,50,105,150,US$/kg 4N China ex-works,assumption,SMM 8 Oct 2026 US$105.06,S0030
+Case 3 – R0016,revenue_usd_m_y,0.6,1.2,3.7,US$ million/y incremental,estimate,increment x price,
+Case 3 – R0016,break_even_price_usd_per_kg,20,37,60,US$/kg 4N,estimate,incremental opex + capex charge,
+Case 3 – R0016,timeline_months,12,18,24,months,estimate,city EIA ~6-9 months + build,S4417;S4416
+Case 3 – R0016,permitting,,,,text,reported,China EIA report form for in-plant retrofit,S4417
+Case 3 – R0016,acceptance_gates,,,,text,assumption,slime Te assay; liquid-Te pilot; EIA approval,S4437
+Case 3 – R0016,key_risks,,,,text,reported,China export controls (Feb 2025); domestic price; slime chemistry,S2513
+Case 4 – R0208,feed_slime_t_y,3500,3500,4000,t/y intermediates,reported,"design capacity, not throughput: 4000 t/y DIA 2013; 3500 t/y JV 2014",S4429;S4430
+Case 4 – R0208,slime_te_pct,0.5,0.8,1.5,% Te,assumption,back-calculated from 20 t design,S4429
+Case 4 – R0208,contained_te_feed_t_y,18,28,60,t Te contained,estimate,feed x Te%,
+Case 4 – R0208,step_recovery_pretreatment_pct,70,75,80,%,reported,pressure leach Te dissolution,S4404
+Case 4 – R0208,step_recovery_te_separation_pct,85,90,95,%,reported,Cu2Te alkaline leach to TeO2,S4404;S4405
+Case 4 – R0208,route_yield_pct,50,65,75,%,assumption,to crude TeO2,S4203
+Case 4 – R0208,saleable_te_output_t_y,10,18,40,t Te in TeO2,estimate,design 20 t/y; Te product not evidenced (G494),S4429;S4430;S4431
+Case 4 – R0208,product_purity,,,,text,assumption,crude TeO2 (79.9% Te),
+Case 4 – R0208,capex_usd_m,3,7,15,US$ million 2026 Te circuit only,estimate,whole PRM US$80m (2013)/US$96m (2014)/~US$100m (El Mercurio 9 Dec 2017); Te share undisclosed,S4429;S4430;S4432
+Case 4 – R0208,opex_usd_per_kg_te,25,40,60,US$/kg Te,estimate,small-scale circuit,
+Case 4 – R0208,price_input_usd_per_kg,50,115,150,US$/kg 4N proxy,assumption,prices.csv,S0030
+Case 4 – R0208,feed_terms,,,,text,assumption,toll: Au/Ag returned; Te ownership to negotiate (processor keeps or pays 30%),S4648
+Case 4 – R0208,revenue_usd_m_y,0.8,1.8,2.3,US$ million/y,estimate,18 t x price x 85% payable,
+Case 4 – R0208,break_even_price_usd_per_kg,70,120,200,US$/kg 4N-equivalent,estimate,(opex + capex x 0.163/output)/0.85; ~170 if 30% to owner,
+Case 4 – R0208,timeline_months,24,30,36,months,estimate,DIA amendment + build,S4429
+Case 4 – R0208,permitting,,,,text,reported,Chile SEA DIA (RCA 2013; update Dec 2023),S4429
+Case 4 – R0208,acceptance_gates,,,,text,assumption,lot Te assays; DIA amendment; Te toll clause; TeO2 buyer,
+Case 4 – R0208,key_risks,,,,text,reported,low Te grade; 2017 dispute and seizure; Au/Ag priority,S4432;S4431
