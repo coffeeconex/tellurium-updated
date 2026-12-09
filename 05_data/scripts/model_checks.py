@@ -159,11 +159,11 @@ def add_live_scenarios(book, write_sheet, levers, model_rows, links, balance):
     for pos, result in enumerate(cases, 5):
         for col, side in ((3, "demand"), (4, "supply")):
             refs = ranges[result["year"], result["scenario"], side]
-            if result[f"{side}_coverage"] != "complete" or not refs:
+            if result[f"{side}_coverage"] not in ("complete", "partial") or not refs:
                 continue
             first, last = refs[0], refs[-1].split("!")[1]
             span = f"{first}:{last}"
-            sheet.cell(pos, col, f'=IF(COUNT({span})={len(refs)},SUM({span}),"")')
+            sheet.cell(pos, col, f'=IF(COUNT({span})=0,"",SUM({span}))')  # partial coverage: identified rows only (SC-07)
         sheet.cell(pos, 5, f'=IF(COUNT(C{pos}:D{pos})=2,D{pos}-C{pos},"")')
         sheet.cell(pos, 7, f'=IF(COUNT(E{pos}:F{pos})=2,E{pos}-F{pos},"")')
     for row in book["Scenario_Inputs"].iter_rows(min_row=5, max_row=max(5, len(levers)+4), min_col=4, max_col=4):

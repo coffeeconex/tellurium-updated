@@ -75,7 +75,12 @@ CODES = {
     "impact": "high medium low",
     "price_type": "quote annual_average customs_unit_value filing_reference forecast_low forecast_base forecast_high",
 }
-BALANCE = "year scenario demand_t supply_t balance_t demand_coverage supply_coverage demand_subtotal_t supply_subtotal_t".split()
+BALANCE = ("year scenario demand_t supply_t balance_t balance_status demand_coverage supply_coverage "
+           "demand_subtotal_t supply_subtotal_t captive_supply_t merchant_demand_t merchant_supply_t").split()
+# Coverage (SC-07): totals are published for complete AND partial coverage; balance_status says which.
+# Partial totals are lower bounds of the identified market and must be labelled as such in every exhibit.
+# Merchant view (SC-06): captive supply (access = captive) is removed from both sides, so merchant_balance
+# equals balance_t by construction; the views differ in market size and supply shares, not in tightness.
 ELIGIBILITY = "year scenario match_key demand_t supply_t difference_t status".split()
 
 
@@ -253,7 +258,7 @@ def build_balance(entries, coverage):
                 and row["access"] in {"merchant", "captive"}
             )):
                 raise ValueError(f"{origin}: matching needs eligible product, purity and market access")
-            groups[year, scenario, side].append((row["match_key"], row[metric]))
+            groups[year, scenario, side].append((row["match_key"], row[metric], row.get("access", "")))
     coverage_by_cell = {}
     for row in coverage:
         cell = row["year"], row["scenario"], row["side"]
@@ -271,20 +276,28 @@ def build_balance(entries, coverage):
         for side in ("demand", "supply"):
             cell = year, scenario, side
             records = groups[cell]
-            available = [value for _, value in records if value != ""]
+            available = [value for _, value, _ in records if value != ""]
             status = coverage_by_cell.get(cell, "partial" if available else "unknown")
             if status == "complete" and (not records or len(available) != len(records)):
                 status = "partial" if available else "unknown"
             elif status == "partial" and not available:
                 status = "unknown"
             subtotal = sum(available) if available else None
-            result[f"{side}_t"] = subtotal if status == "complete" else None
+            result[f"{side}_t"] = subtotal if status in ("complete", "partial") else None
             result[f"{side}_subtotal_t"] = subtotal
             result[f"{side}_coverage"] = status
-            for match, value in records:
+            for match, value, _ in records:
                 matched[match or "__unclassified__"][side].append(value)
         supply, demand = result["supply_t"], result["demand_t"]
         result["balance_t"] = supply - demand if supply is not None and demand is not None else None
+        statuses = {result["demand_coverage"], result["supply_coverage"]}
+        result["balance_status"] = ("complete" if statuses == {"complete"} else
+                                    "unknown" if "unknown" in statuses else "partial")
+        captive = [v for _, v, access in groups[year, scenario, "supply"] if access == "captive" and v != ""]
+        captive_t = sum(captive) if captive else 0
+        result["captive_supply_t"] = captive_t if supply is not None else None
+        result["merchant_demand_t"] = demand - captive_t if demand is not None else None
+        result["merchant_supply_t"] = supply - captive_t if supply is not None else None
         balance.append(result)
         for match, sides in sorted(matched.items()):
             values = {}
@@ -336,7 +349,7 @@ def add_charts(book, balance):
     if "Exhibits" in book:
         del book["Exhibits"]
     sheet = book.create_sheet("Exhibits")
-    sheet.append(["Annual headline balances · complete coverage only"])
+    sheet.append(["Annual balances · complete and partial coverage (see Balance.balance_status; partial = identified market only)"])
     for index, scenario in enumerate(("actual", "low", "base", "high")):
         first = sheet.max_row + 2
         sheet.cell(first, 1, "Year")
@@ -385,13 +398,14 @@ def main():
     except ValueError as exc:
         parser.exit(1, f"Validation error: {exc}\n")
     print(f"Validated {sum(map(len, data.values()))} staged rows")
-    print(f"Publishable balances: {sum(r['balance_t'] is not None for r in balance)}/{len(balance)}")
+    print("Balances: " + ", ".join(f"{k} {sum(r['balance_status'] == k and r['balance_t'] is not None for r in balance)}"
+                                  for k in ("complete", "partial")) + f" of {len(balance)} year-scenario cells")
     if args.validate_only:
         return
     for layout, tab in TABS.items():
         write_sheet(book, tab, fields[layout], data[layout])
     write_sheet(book, "Balance", BALANCE, balance,
-                "Blank totals indicate incomplete evidence. Subtotals include only populated WP8 inputs.", reset=True)
+                "balance_status: complete = full coverage; partial = identified market only (lower bound, label in every exhibit); unknown = blank. Merchant columns remove captive supply from both sides (SC-06).", reset=True)
     write_sheet(book, "Eligibility", ELIGIBILITY, eligible,
                 "Documented allocation by product, specification and access. Blank differences indicate incomplete allocation.", reset=True)
     cohort_fields = fields["retirements"] + ["installed_gw", "contained_te_t", "potentially_recovered_t", "status"]
