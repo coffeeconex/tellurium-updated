@@ -21,7 +21,7 @@ Tasks:
 3. Name the most promising regions and potential partners (company IDs from participants).
 4. Conclusions required by section 16, ending with a clear view: does the outlook support further work on mining, refinery augmentation, standalone processing and recycling – which, where, and on what conditions?
 5. Key information gaps still open (from gaps.csv) and the technical, commercial and market due diligence needed next, in priority order.
-6. Apply SC-06: base market-size, surplus/deficit and opportunity messages on the merchant (open-market) balance, use the physical balance only to reconcile with history, and label which view every number uses. For CdTe recycling (opportunity 7), distinguish the captive First Solar loop from merchant end-of-life supply and state that the loop's size is unverified (G510).
+6. Apply SC-06: base market-size, surplus/deficit and opportunity messages on the merchant (open-market) balance, use the physical balance only to reconcile with history, and label which view every number uses. Under SC-07, state for every total, surplus, deficit or share whether its cell is complete or partial (identified market only) and what is missing. For CdTe recycling (opportunity 7), distinguish the captive First Solar loop from merchant end-of-life supply and state that the loop's size is unverified (G510).
 7. Executive summary (max 2 pages) and a slide-by-slide storyline for the PPTX that follows the exhibit register: for each exhibit, its ID, title, key message, the workbook table or memo it draws on, and any evidence gap to show.
 
 Deliver:
