@@ -1,0 +1,12 @@
+rank,driver,input_low_to_high,total_2035_low_t,total_2035_high_t,delta_low_t,delta_high_t,total_2035_base_t,value_type,notes
+1,Total CdTe GW (at base intensity),13.8 → 41.9 GW,1036,2104,-320,748,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+2,First Solar US output,10 → 27 GW,1185,1831,-171,475,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+3,"Te intensity, gross",28 → 48 t/GW,1134,1578,-222,222,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+4,Thermoelectric growth,1% → 9%/yr,1259,1493,-97,137,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+5,China CdTe GW,0.8 → 6.0,1291,1489,-65,133,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+6,India GW,1.5 → 4.5,1314,1428,-42,72,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+7,Malaysia/Vietnam GW,1.5 → 4.4,1314,1424,-42,68,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+8,Emerging uses,0 → 30 t,1351,1381,-5,25,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+9,Semiconductor/IR growth,3% → 12%,1345,1378,-11,22,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+10,Metallurgical growth,−1% → 2%,1337,1377,-19,21,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table
+11,Reporting basis: gross → net of scrap,−10% to −25% of PV,1272,1145,-84,-211,1356,estimate,one input varied at a time; transcribed from WP2_memo_v2 tornado table

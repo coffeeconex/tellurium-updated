@@ -1,0 +1,26 @@
+source_id,title,publisher,author,publication_date,url,source_type,default_grade,paywalled,access_date,local_file,notes
+S2501,FS Q3 2026 results release (8-K Ex.99.1),First Solar,,2026-10-29,https://www.sec.gov/Archives/edgar/data/0001274494/000127449426000211/ex991pressreleaseq3-2026.htm,company_filing,A,no,2026-12-08,,fully fetched
+S2502,FS Q3 2026 earnings call transcript,Motley Fool,,2026-10-30,https://www.fool.com/earnings/call-transcripts/2026/10/30/first-solar-fslr-q3-2026-earnings-call-transcript/,company_presentation,B,no,2026-12-08,,snippet + subagent
+S2503,FS Q4'23 earnings presentation,First Solar,,2024-02-27,https://s202.q4cdn.com/499595574/files/doc_financials/2023/q4/Q4-23-Earnings-Presentation-vF.pdf,company_presentation,B,no,2026-12-08,,subagent (chart text)
+S2504,Form 10-K FY2024,First Solar,,2025-02-25,https://www.sec.gov/Archives/edgar/data/1274494/000127449425000010/fslr-20241231.htm,company_filing,A,no,2026-12-08,,subagent quote
+S2505,FS Q4 2024 call transcript,Yahoo/Motley Fool,,2025-02-25,https://finance.yahoo.com/news/first-solar-fslr-q4-2024-013019790.html,company_presentation,B,no,2026-12-08,,subagent quote
+S2506,FS 10-Q Q1 2026,First Solar,,2026-04-30,https://www.sec.gov/Archives/edgar/data/0001274494/000127449426000109/fslr-20260331.htm,company_filing,A,no,2026-12-08,,subagent quote
+S2507,FS 10-Q Q2 2026,First Solar,,2026-07,https://www.sec.gov/Archives/edgar/data/0001274494/000127449426000170/fslr-20260630.htm,company_filing,A,no,2026-12-08,,subagent quote
+S2508,FS 10-Q Q3 2026,First Solar,,2026-10,https://www.sec.gov/Archives/edgar/data/1274494/000127449426000212/fslr-20260930.htm,company_filing,A,no,2026-12-08,,subagent quote
+S2510,战略小金属博弈升级 (CdTe exports by destination),Jiemian via Sina,,2025-02-06,https://finance.sina.com.cn/jjxw/2025-02-06/doc-ineiptny1596624.shtml,trade_press,C,no,2026-12-08,,snippet; cites customs
+S2511,Market reacts cautiously to China export control,Fastmarkets,,2025-02,https://www.fastmarkets.com/insights/market-reacts-cautiously-to-chinas-immediate-export-control-on-certain-critical-metals/,trade_press,C,partial,2026-12-08,,snippet
+S2513,MOFCOM/GAC Announcement 2025 No.10,MOFCOM,,2025-02-04,https://aqygzj.mofcom.gov.cn/qdml/art/2025/art_a7ac614d3a784deb8f88700cdadd471c.html,regulation,A,no,2026-12-08,,snippet; CdTe HS 2842902000; CZT; MCT
+S2515,Tellurium Metal Market 2025-2032,360iResearch,,2025,https://www.360iresearch.com/library/intelligence/tellurium-metal,other,D,yes,2026-12-08,,snippet; quotes Vital split
+S2516,Metalnomist Bi/Te PV demand,Metalnomist,,2025,https://www.metalnomist.com/search?q=solar+cell,trade_press,D,no,2026-12-08,,snippet; 16 GW 2024
+S2517,5N Plus expands FS supply agreement,5N Plus,,2025-08-05,https://www.5nplus.com/media/uploads/news/2025-07/b2025-08-05_first_solar_contract_extension_press_release.pdf,company_presentation,B,no,2026-12-08,,snippet
+S2518,FS Sustainability Report 2023,First Solar,,2023,https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2023.pdf,company_presentation,B,no,2026-12-08,,snippet
+S2519,Longyan 2024 review / SNEC 2025 release,Advanced Solar Power,,2025,https://advsolarpower.com/news/news-info/1/303,company_presentation,C,no,2026-12-08,,snippet
+S2520,Thin-film capacity plans chart,Hangyan,,2022-12,https://www.hangyan.co/charts/2991333630799775347,trade_press,D,no,2026-12-08,,snippet; stale
+S2522,CPIA Roadmap 2024-2025,CPIA,,2025-02-27,https://pdf.dfcfw.com/pdf/H3_AP202503131644327919_1.pdf,agency_report,C,no,2026-12-08,,snippet
+S2523,Role of Critical Minerals in Clean Energy Transitions,IEA,,2021-05,https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions,agency_report,B,no,2026-12-08,,snippet; High CdTe 1400 t Te 2040 SDS
+S2524,Global Critical Minerals Outlook 2026,IEA,,2026,https://www.iea.org/reports/global-critical-minerals-outlook-2026,agency_report,B,no,2026-12-08,,snippet; no Te tonnage found
+S2525,Siemens opens photon-counting detector fab,InElectronics,,2026-09-14,https://www.inelectronics.co.uk/siemens-opens-photon-counting-detector-fab-in-germany/,trade_press,C,no,2026-12-08,,snippet
+S2526,Bi2Te3 supply-chain blogs,Eastmoney caifuhao,,2026-06,https://caifuhao.eastmoney.com/news/20260628030443395839250,other,D,no,2026-12-08,,snippet; unverified
+S2527,TEC primer (Bi2Te3),Advanced TE (先导热电),,2026,https://www.advanced-te.com/2513.html,company_presentation,C,no,2026-12-08,,snippet
+S2529,Could we run out of critical minerals,Solar Power World,,2025-10,https://www.solarpowerworldonline.com/2025/10/could-we-run-out-of-critical-minerals-for-solar-panel-production/,trade_press,C,no,2026-12-08,,snippet
+S2531,中国碲化镉行业市场前景预测,Sohu,,2025,https://m.sohu.com/a/875930246_120872569/,other,D,no,2026-12-08,,rejected (inconsistent)
