@@ -88,7 +88,17 @@ Earlier WP CSVs may omit these new columns. WP8 stages its reviewed, canonical r
 
 `year, scenario, side, coverage_status, source_ids, gap_id, notes`
 
-`side` is `demand` or `supply`. Use `complete` only for a reconciled market total with supporting evidence and a reconciliation note. Use `partial` or `unknown` otherwise. The workbook distinguishes subtotals from market totals and suppresses differences where required inputs are missing.
+`side` is `demand` or `supply`. Use `complete` only for a reconciled market total with supporting evidence and a reconciliation note. Use `partial` or `unknown` otherwise. Under SC-07 the Balance tab publishes totals and differences for both `complete` and `partial` cells, with `balance_status` (complete / partial / unknown) on every row; partial totals cover the identified market only. Unknown cells stay blank.
+
+Balance outputs also carry the merchant view (SC-06): `captive_supply_t` (counted supply with `access = captive`), `merchant_demand_t` and `merchant_supply_t` (each side minus captive supply). The merchant surplus/deficit equals `balance_t` by construction.
+
+### WP8 decisions (step 2a → 2b)
+
+`04_research/WP8_integration/supporting_decisions.csv`: `rule_id, action, side, match_field, match_value, years, scenarios, value, set_field, set_value, value_type, source_ids, confidence, notes`. Actions: set, exclude, fill, add, scale, copy_scenario, coverage. `05_data/scripts/wp8_build.py` applies them in order to the candidate rows and writes WP8_demand, WP8_supply and WP8_coverage. Its docstring defines each action.
+
+### Gap-fill findings (staging)
+
+External targeted searches save to `04_research/_staging/WP8_gapfill/` as `gapfill_findings.csv`: `finding_id, prompt_id, topic, entity, country, year, metric, value, value_low, value_high, unit, te_basis, product_form, purity, value_type, source_title, publisher, publication_date, url, page_or_table, quote_or_locator, confidence, notes`. One row per number; one source per row. Claude converts accepted rows into observations/supply/demand with source IDs from S8501 upward.
 
 ### assumptions (WP8 and earlier WPs)
 
