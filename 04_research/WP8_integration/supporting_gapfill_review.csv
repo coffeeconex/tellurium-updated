@@ -2023,3 +2023,7 @@ perplexity_valule_chain/links,LNK-070,reject,trade row without volume or URL,
 perplexity_valule_chain/links,LNK-071,accept,country trade flow -> observation,O86180
 perplexity_valule_chain/links,LNK-072,accept,country trade flow -> observation,O86181
 perplexity_valule_chain/links,LNK-073,accept,country trade flow -> observation,O86182
+03_sources/raw/KK_TR_13.2.14.pdf,Table13.31-Te,accept,Kamoa-Kakula concentrate assay,O86183
+03_sources/raw/KK_TR_13.2.14.pdf,Table13.31-Se,accept,Kamoa-Kakula concentrate assay,O86184
+Claude check 2026-12-10,S8798,accept,Korea cross-check,O86185
+Claude check 2026-12-10,S8799,accept,Korea cross-check,O86186
