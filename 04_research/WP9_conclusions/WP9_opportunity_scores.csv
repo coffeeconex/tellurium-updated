@@ -1,0 +1,41 @@
+opportunity,criterion,weight,score,rationale,source_ids
+Primary mines,technical_feasibility,0.20,2,Only Kankberg recovers Te; Deer Horn exploration suspended,S3015;S7018
+Primary mines,commercial_attractiveness,0.30,1,Te 2-5% of ore revenue; needs US$300-700/kg,S8009
+Primary mines,time_to_market,0.15,1,>10 years,S7018
+Primary mines,scalability,0.15,2,Primary supply 40-80 t/y to 2035,S3015
+Primary mines,strategic_importance,0.20,2,Concentrate sold mainly to China,S3015
+Existing slimes,technical_feasibility,0.20,4,Proven circuits; Daye 34.27 t 2025,S4237
+Existing slimes,commercial_attractiveness,0.30,3,Break-even ~US$37-39/kg but export-licensed,S4237;S6001
+Existing slimes,time_to_market,0.15,4,12-24 months,S4240
+Existing slimes,scalability,0.15,3,Untapped accessible pool ~300 t/y (50-800) D,S0017
+Existing slimes,strategic_importance,0.20,3,Adds to Chinese surplus,S4416
+New circuits,technical_feasibility,0.20,4,Kennecott Cu2Te circuit since 2022,S0067;S4214
+New circuits,commercial_attractiveness,0.30,3,Intermediate case break-even ~US$67; 4N case ~US$80,S0068
+New circuits,time_to_market,0.15,3,14-48 months,S0067
+New circuits,scalability,0.15,3,0-140 t by 2030 ex-China (capacity),S4620
+New circuits,strategic_importance,0.20,4,Ex-China qualified chain; Kennecott life to 2041,S9010
+Standalone,technical_feasibility,0.20,3,Known hydromet/electrolysis routes,S4434
+Standalone,commercial_attractiveness,0.30,2,Refiner margin -8 to -1 US$/kg at US$75-105,S4417;S4435
+Standalone,time_to_market,0.15,2,3-4 years incl. qualification,S4434
+Standalone,scalability,0.15,3,MES 80-100 t/y but feed scarce,S4434
+Standalone,strategic_importance,0.20,3,Competes with Chinese overcapacity,S9016;S9017
+Hub,technical_feasibility,0.20,3,5N Plus precedent; mixed feeds,S4214
+Hub,commercial_attractiveness,0.30,3,Scale offsets payable squeeze; payables undisclosed,S2517
+Hub,time_to_market,0.15,2,Basel/Indonesia rulings pending,S4439
+Hub,scalability,0.15,4,Pools 50-200 t/y intermediates (D),S4620
+Hub,strategic_importance,0.20,4,45X; allied supply,S0001
+Tailings,technical_feasibility,0.20,2,Lab/bioleach research only,S9020;S9021;S9022
+Tailings,commercial_attractiveness,0.30,,No quantified grade/tonnage/cost,S9020
+Tailings,time_to_market,0.15,1,Post-2035,S9020
+Tailings,scalability,0.15,,No quantified resource,S9021
+Tailings,strategic_importance,0.20,2,Long-term option only,S9022
+CdTe recycling,technical_feasibility,0.20,4,First Solar >=90% semiconductor recovery,S5001
+CdTe recycling,commercial_attractiveness,0.30,2,Merchant EOL <=3 t/y; ~US$52-73 Te per t module (D),S5001;S9024
+CdTe recycling,time_to_market,0.15,3,Plants exist; feed arrives slowly,S9025
+CdTe recycling,scalability,0.15,2,~60 t recovered by 2035 mostly captive,S5001
+CdTe recycling,strategic_importance,0.20,3,Loop refiner unnamed (G510),S5001
+High-purity,technical_feasibility,0.20,3,6N-7N zone refining up to 200 h/pass,S8812
+High-purity,commercial_attractiveness,0.30,4,5N +13%; 7N 3.76x 4N; 5N Plus specialty +34%,S0030;S9004
+High-purity,time_to_market,0.15,3,Qualification 6-18 months (G444),S2517
+High-purity,scalability,0.15,2,6N-7N demand 25-60 t/y,S8812
+High-purity,strategic_importance,0.20,5,Scarce ex-China step; CZT photon-counting CT,S9028;S9031

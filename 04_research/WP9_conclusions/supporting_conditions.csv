@@ -1,0 +1,11 @@
+opportunity,condition,evidence_needed,next_step,priority,gap_ids
+New circuits,PTFI slime Te >=1%,Assay and deportment data,Request PTFI slime assay; test work,1,G421;G004
+New circuits,Cu2Te/TeO2 exportable from Indonesia,Ministerial ruling,Legal opinion in Jakarta,1,G455
+New circuits,AMDAL amendment feasible,Permit pathway,Consultant scoping,2,G445
+Hub,Payables >=25% retained by hub,Term sheets,Approach Kennecott/Freeport/Adani,1,G442;G033
+Hub,Intermediates not Basel-hazardous or permitted,Classification rulings,Regulator queries (Canada/US/Indonesia),1,G606;G443
+High-purity,Qualification with CdTe/CZT makers,Customer specs and timelines,Engage First Solar/5N Plus/Redlen/Kromek,1,G444
+High-purity,5N-7N conversion cost known,Engineering estimate,Commission cost study,2,G441
+CdTe recycling,First Solar re-tenders loop refining,Contract status,Commercial approach to First Solar,2,G510
+All,Base surplus robust without Korea Zinc,KZ 2025 Te output,Read KZ FY2025 report appendix/DART,1,G853
+All,Price path holds >=US$65,Free price series,Monthly SMM/USGS tracking,2,G807;G905

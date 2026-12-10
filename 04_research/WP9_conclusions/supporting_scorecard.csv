@@ -1,0 +1,10 @@
+factor,key_figure,evidence,rating,view,coverage_note,source_ids
+Demand growth,Merchant demand 1139 t (2025) to 1168 t (2035),CdTe peaks ~2027; FS 2026 guidance cut to 16.0-17.0 GW,against,merchant,IM-partial; PCM ~4 t and stockpiles excluded,S2501;S9001
+Supply growth,Merchant supply 1241 t (2025) to 1619 t (2035),China +210 t; Yuguang 200 t/y and Vital 1000 t/y capacity approvals,against,merchant,IM-partial; Aurubis/Umicore/US Cu2Te missing,S9016;S9017
+High-purity gap,6N-7N 25-60 t/y; 5N+ need ~87-89% of demand,Scarce step is qualified conversion ex-China,favours,merchant,IM-partial,S0030;S8812
+Buyer concentration,First Solar ~70% of demand,2-year contract blocks via compound makers,against,merchant,IM-partial,S2517;S0001
+Price level and visibility,Rotterdam 4N US$110; China RMB 810/kg (Nov 2026),Free series conflict ($110-132),mixed,merchant,Indicative prices only,S8019;S8020
+Policy and market access,China licensing in force; 45X to 2033; Te not EU CRM,Ex-China premium compressed in 2026,favours,merchant,IM-partial,S6001;S9032;S9035
+Competition and capacity,China ~65-68% of merchant supply,Approved capacity overhang,against,merchant,IM-partial,S9016;S9017
+Feed availability,Untapped accessible ~300 t/y (50-800),Manyar 2027 at ~52% rates; export rulings pending,mixed,merchant,IM-partial,S9008;S4439
+Substitution risk,CdTe intensity 58 to 38 t/GW; CuRe conversion,Perovskite pilot H1 2027,mixed,merchant,IM-partial,S9001;S2014
