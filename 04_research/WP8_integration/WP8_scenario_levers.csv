@@ -1,4 +1,4 @@
 lever_id,parameter,baseline,trial,unit,value_type,source_ids,page_ref,gap_id,notes
-L-KOREA,"Korea Zinc refined Te output, base case",150,215,t/yr,assumption,S8559;S8560;S8002,,G853,Kept first; trial 215 = 2024 company-reported production; base level unchanged
+L-KOREA,"Korea Zinc refined Te output, base case",215,175,t/yr,assumption,S8002;S8004;S8001;S8003,,G853,"Base 215 t (2024 company-reported). Edit trial: 0 = USGS-only view, 133/176 = 2022/2023 actuals, 175 = low case"
 L-CHINA-RECOVERY,"China existing copper-refinery Te output (L1), base",1.0,1.1,multiplier,assumption,S0001;S0017,,G854,"+/-10% = +/-92 t (2030), +/-101 t (2035)"
 L-CDTE-DEMAND,"CdTe gross Te demand and linked captive scrap, base",1.0,1.2,multiplier,assumption,S7020;S5001,,G708,Links use the built demand_ids: D-cdte_pv_<region> in 2026/2030/2035 and D-cdte_pv_World in interpolated years; captive scrap F5-001 linked so it moves with CdTe demand

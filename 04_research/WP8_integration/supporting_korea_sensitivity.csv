@@ -1,193 +1,193 @@
 year,scenario,korea_t,korea_label,demand_t,supply_t,balance_t,model_korea_t,balance_status
-2024,actual,0,left out (USGS-only view),1304.0,1157.0,-147.0,150.0,partial
-2024,actual,100,company range low,1304.0,1257.0,-47.0,150.0,partial
-2024,actual,150,company range midpoint (model base),1304.0,1307.0,3.0,150.0,partial
-2024,actual,176,press figure (2023),1304.0,1333.0,29.0,150.0,partial
-2024,actual,200,company range high = USGS capacity,1304.0,1357.0,53.0,150.0,partial
-2024,actual,215,2026 site-visit figure,1304.0,1372.0,68.0,150.0,partial
-2025,actual,0,left out (USGS-only view),1317.0,1204.4,-112.6,150.0,partial
-2025,actual,100,company range low,1317.0,1304.4,-12.6,150.0,partial
-2025,actual,150,company range midpoint (model base),1317.0,1354.4,37.4,150.0,partial
-2025,actual,176,press figure (2023),1317.0,1380.4,63.4,150.0,partial
-2025,actual,200,company range high = USGS capacity,1317.0,1404.4,87.4,150.0,partial
-2025,actual,215,2026 site-visit figure,1317.0,1419.4,102.4,150.0,partial
-2026,base,0,left out (USGS-only view),1368.4,1208.4,-160.0,150.0,partial
-2026,base,100,company range low,1368.4,1308.4,-60.0,150.0,partial
-2026,base,150,company range midpoint (model base),1368.4,1358.4,-10.0,150.0,partial
-2026,base,176,press figure (2023),1368.4,1384.4,16.0,150.0,partial
-2026,base,200,company range high = USGS capacity,1368.4,1408.4,40.0,150.0,partial
-2026,base,215,2026 site-visit figure,1368.4,1423.4,55.0,150.0,partial
-2026,high,0,left out (USGS-only view),1494.7,1275.9,-218.8,200.0,partial
-2026,high,100,company range low,1494.7,1375.9,-118.8,200.0,partial
-2026,high,150,company range midpoint (model base),1494.7,1425.9,-68.8,200.0,partial
-2026,high,176,press figure (2023),1494.7,1451.9,-42.8,200.0,partial
-2026,high,200,company range high = USGS capacity,1494.7,1475.9,-18.8,200.0,partial
-2026,high,215,2026 site-visit figure,1494.7,1490.9,-3.8,200.0,partial
-2026,low,0,left out (USGS-only view),1270.9,1141.4,-129.5,100.0,partial
-2026,low,100,company range low,1270.9,1241.4,-29.5,100.0,partial
-2026,low,150,company range midpoint (model base),1270.9,1291.4,20.5,100.0,partial
-2026,low,176,press figure (2023),1270.9,1317.4,46.5,100.0,partial
-2026,low,200,company range high = USGS capacity,1270.9,1341.4,70.5,100.0,partial
-2026,low,215,2026 site-visit figure,1270.9,1356.4,85.5,100.0,partial
-2027,base,0,left out (USGS-only view),1473.8,1251.0,-222.8,150.0,partial
-2027,base,100,company range low,1473.8,1351.0,-122.8,150.0,partial
-2027,base,150,company range midpoint (model base),1473.8,1401.0,-72.8,150.0,partial
-2027,base,176,press figure (2023),1473.8,1427.0,-46.8,150.0,partial
-2027,base,200,company range high = USGS capacity,1473.8,1451.0,-22.8,150.0,partial
-2027,base,215,2026 site-visit figure,1473.8,1466.0,-7.8,150.0,partial
-2027,high,0,left out (USGS-only view),1726.4,1352.5,-373.9,200.0,partial
-2027,high,100,company range low,1726.4,1452.5,-273.9,200.0,partial
-2027,high,150,company range midpoint (model base),1726.4,1502.5,-223.9,200.0,partial
-2027,high,176,press figure (2023),1726.4,1528.5,-197.9,200.0,partial
-2027,high,200,company range high = USGS capacity,1726.4,1552.5,-173.9,200.0,partial
-2027,high,215,2026 site-visit figure,1726.4,1567.5,-158.9,200.0,partial
-2027,low,0,left out (USGS-only view),1246.1,1122.4,-123.7,100.0,partial
-2027,low,100,company range low,1246.1,1222.4,-23.7,100.0,partial
-2027,low,150,company range midpoint (model base),1246.1,1272.4,26.3,100.0,partial
-2027,low,176,press figure (2023),1246.1,1298.4,52.3,100.0,partial
-2027,low,200,company range high = USGS capacity,1246.1,1322.4,76.3,100.0,partial
-2027,low,215,2026 site-visit figure,1246.1,1337.4,91.3,100.0,partial
-2028,base,0,left out (USGS-only view),1430.3,1309.2,-121.1,150.0,partial
-2028,base,100,company range low,1430.3,1409.2,-21.1,150.0,partial
-2028,base,150,company range midpoint (model base),1430.3,1459.2,28.9,150.0,partial
-2028,base,176,press figure (2023),1430.3,1485.2,54.9,150.0,partial
-2028,base,200,company range high = USGS capacity,1430.3,1509.2,78.9,150.0,partial
-2028,base,215,2026 site-visit figure,1430.3,1524.2,93.9,150.0,partial
-2028,high,0,left out (USGS-only view),1897.7,1464.2,-433.5,200.0,partial
-2028,high,100,company range low,1897.7,1564.2,-333.5,200.0,partial
-2028,high,150,company range midpoint (model base),1897.7,1614.2,-283.5,200.0,partial
-2028,high,176,press figure (2023),1897.7,1640.2,-257.5,200.0,partial
-2028,high,200,company range high = USGS capacity,1897.7,1664.2,-233.5,200.0,partial
-2028,high,215,2026 site-visit figure,1897.7,1679.2,-218.5,200.0,partial
-2028,low,0,left out (USGS-only view),1170.1,1113.4,-56.7,100.0,partial
-2028,low,100,company range low,1170.1,1213.4,43.3,100.0,partial
-2028,low,150,company range midpoint (model base),1170.1,1263.4,93.3,100.0,partial
-2028,low,176,press figure (2023),1170.1,1289.4,119.3,100.0,partial
-2028,low,200,company range high = USGS capacity,1170.1,1313.4,143.3,100.0,partial
-2028,low,215,2026 site-visit figure,1170.1,1328.4,158.3,100.0,partial
-2029,base,0,left out (USGS-only view),1423.6,1357.3,-66.3,150.0,partial
-2029,base,100,company range low,1423.6,1457.3,33.7,150.0,partial
-2029,base,150,company range midpoint (model base),1423.6,1507.3,83.7,150.0,partial
-2029,base,176,press figure (2023),1423.6,1533.3,109.7,150.0,partial
-2029,base,200,company range high = USGS capacity,1423.6,1557.3,133.7,150.0,partial
-2029,base,215,2026 site-visit figure,1423.6,1572.3,148.7,150.0,partial
-2029,high,0,left out (USGS-only view),2043.4,1588.1,-455.3,200.0,partial
-2029,high,100,company range low,2043.4,1688.1,-355.3,200.0,partial
-2029,high,150,company range midpoint (model base),2043.4,1738.1,-305.3,200.0,partial
-2029,high,176,press figure (2023),2043.4,1764.1,-279.3,200.0,partial
-2029,high,200,company range high = USGS capacity,2043.4,1788.1,-255.3,200.0,partial
-2029,high,215,2026 site-visit figure,2043.4,1803.1,-240.3,200.0,partial
-2029,low,0,left out (USGS-only view),1100.0,1094.4,-5.6,100.0,partial
-2029,low,100,company range low,1100.0,1194.4,94.4,100.0,partial
-2029,low,150,company range midpoint (model base),1100.0,1244.4,144.4,100.0,partial
-2029,low,176,press figure (2023),1100.0,1270.4,170.4,100.0,partial
-2029,low,200,company range high = USGS capacity,1100.0,1294.4,194.4,100.0,partial
-2029,low,215,2026 site-visit figure,1100.0,1309.4,209.4,100.0,partial
-2030,base,0,left out (USGS-only view),1420.0,1409.2,-10.8,150.0,partial
-2030,base,100,company range low,1420.0,1509.2,89.2,150.0,partial
-2030,base,150,company range midpoint (model base),1420.0,1559.2,139.2,150.0,partial
-2030,base,176,press figure (2023),1420.0,1585.2,165.2,150.0,partial
-2030,base,200,company range high = USGS capacity,1420.0,1609.2,189.2,150.0,partial
-2030,base,215,2026 site-visit figure,1420.0,1624.2,204.2,150.0,partial
-2030,high,0,left out (USGS-only view),2197.0,1754.2,-442.8,200.0,partial
-2030,high,100,company range low,2197.0,1854.2,-342.8,200.0,partial
-2030,high,150,company range midpoint (model base),2197.0,1904.2,-292.8,200.0,partial
-2030,high,176,press figure (2023),2197.0,1930.2,-266.8,200.0,partial
-2030,high,200,company range high = USGS capacity,2197.0,1954.2,-242.8,200.0,partial
-2030,high,215,2026 site-visit figure,2197.0,1969.2,-227.8,200.0,partial
-2030,low,0,left out (USGS-only view),1029.0,1091.4,62.4,100.0,partial
-2030,low,100,company range low,1029.0,1191.4,162.4,100.0,partial
-2030,low,150,company range midpoint (model base),1029.0,1241.4,212.4,100.0,partial
-2030,low,176,press figure (2023),1029.0,1267.4,238.4,100.0,partial
-2030,low,200,company range high = USGS capacity,1029.0,1291.4,262.4,100.0,partial
-2030,low,215,2026 site-visit figure,1029.0,1306.4,277.4,100.0,partial
-2031,base,0,left out (USGS-only view),1400.4,1454.4,54.0,150.0,partial
-2031,base,100,company range low,1400.4,1554.4,154.0,150.0,partial
-2031,base,150,company range midpoint (model base),1400.4,1604.4,204.0,150.0,partial
-2031,base,176,press figure (2023),1400.4,1630.4,230.0,150.0,partial
-2031,base,200,company range high = USGS capacity,1400.4,1654.4,254.0,150.0,partial
-2031,base,215,2026 site-visit figure,1400.4,1669.4,269.0,150.0,partial
-2031,high,0,left out (USGS-only view),2298.4,1835.3,-463.1,200.0,partial
-2031,high,100,company range low,2298.4,1935.3,-363.1,200.0,partial
-2031,high,150,company range midpoint (model base),2298.4,1985.3,-313.1,200.0,partial
-2031,high,176,press figure (2023),2298.4,2011.3,-287.1,200.0,partial
-2031,high,200,company range high = USGS capacity,2298.4,2035.3,-263.1,200.0,partial
-2031,high,215,2026 site-visit figure,2298.4,2050.3,-248.1,200.0,partial
-2031,low,0,left out (USGS-only view),961.0,1082.4,121.4,100.0,partial
-2031,low,100,company range low,961.0,1182.4,221.4,100.0,partial
-2031,low,150,company range midpoint (model base),961.0,1232.4,271.4,100.0,partial
-2031,low,176,press figure (2023),961.0,1258.4,297.4,100.0,partial
-2031,low,200,company range high = USGS capacity,961.0,1282.4,321.4,100.0,partial
-2031,low,215,2026 site-visit figure,961.0,1297.4,336.4,100.0,partial
-2032,base,0,left out (USGS-only view),1381.8,1479.7,97.9,150.0,partial
-2032,base,100,company range low,1381.8,1579.7,197.9,150.0,partial
-2032,base,150,company range midpoint (model base),1381.8,1629.7,247.9,150.0,partial
-2032,base,176,press figure (2023),1381.8,1655.7,273.9,150.0,partial
-2032,base,200,company range high = USGS capacity,1381.8,1679.7,297.9,150.0,partial
-2032,base,215,2026 site-visit figure,1381.8,1694.7,312.9,150.0,partial
-2032,high,0,left out (USGS-only view),2398.8,1922.5,-476.3,200.0,partial
-2032,high,100,company range low,2398.8,2022.5,-376.3,200.0,partial
-2032,high,150,company range midpoint (model base),2398.8,2072.5,-326.3,200.0,partial
-2032,high,176,press figure (2023),2398.8,2098.5,-300.3,200.0,partial
-2032,high,200,company range high = USGS capacity,2398.8,2122.5,-276.3,200.0,partial
-2032,high,215,2026 site-visit figure,2398.8,2137.5,-261.3,200.0,partial
-2032,low,0,left out (USGS-only view),893.1,1070.4,177.3,100.0,partial
-2032,low,100,company range low,893.1,1170.4,277.3,100.0,partial
-2032,low,150,company range midpoint (model base),893.1,1220.4,327.3,100.0,partial
-2032,low,176,press figure (2023),893.1,1246.4,353.3,100.0,partial
-2032,low,200,company range high = USGS capacity,893.1,1270.4,377.3,100.0,partial
-2032,low,215,2026 site-visit figure,893.1,1285.4,392.3,100.0,partial
-2033,base,0,left out (USGS-only view),1361.3,1523.1,161.8,150.0,partial
-2033,base,100,company range low,1361.3,1623.1,261.8,150.0,partial
-2033,base,150,company range midpoint (model base),1361.3,1673.1,311.8,150.0,partial
-2033,base,176,press figure (2023),1361.3,1699.1,337.8,150.0,partial
-2033,base,200,company range high = USGS capacity,1361.3,1723.1,361.8,150.0,partial
-2033,base,215,2026 site-visit figure,1361.3,1738.1,376.8,150.0,partial
-2033,high,0,left out (USGS-only view),2481.4,1996.9,-484.5,200.0,partial
-2033,high,100,company range low,2481.4,2096.9,-384.5,200.0,partial
-2033,high,150,company range midpoint (model base),2481.4,2146.9,-334.5,200.0,partial
-2033,high,176,press figure (2023),2481.4,2172.9,-308.5,200.0,partial
-2033,high,200,company range high = USGS capacity,2481.4,2196.9,-284.5,200.0,partial
-2033,high,215,2026 site-visit figure,2481.4,2211.9,-269.5,200.0,partial
-2033,low,0,left out (USGS-only view),842.0,1063.4,221.4,100.0,partial
-2033,low,100,company range low,842.0,1163.4,321.4,100.0,partial
-2033,low,150,company range midpoint (model base),842.0,1213.4,371.4,100.0,partial
-2033,low,176,press figure (2023),842.0,1239.4,397.4,100.0,partial
-2033,low,200,company range high = USGS capacity,842.0,1263.4,421.4,100.0,partial
-2033,low,215,2026 site-visit figure,842.0,1278.4,436.4,100.0,partial
-2034,base,0,left out (USGS-only view),1364.5,1551.5,187.0,150.0,partial
-2034,base,100,company range low,1364.5,1651.5,287.0,150.0,partial
-2034,base,150,company range midpoint (model base),1364.5,1701.5,337.0,150.0,partial
-2034,base,176,press figure (2023),1364.5,1727.5,363.0,150.0,partial
-2034,base,200,company range high = USGS capacity,1364.5,1751.5,387.0,150.0,partial
-2034,base,215,2026 site-visit figure,1364.5,1766.5,402.0,150.0,partial
-2034,high,0,left out (USGS-only view),2598.5,2071.4,-527.1,200.0,partial
-2034,high,100,company range low,2598.5,2171.4,-427.1,200.0,partial
-2034,high,150,company range midpoint (model base),2598.5,2221.4,-377.1,200.0,partial
-2034,high,176,press figure (2023),2598.5,2247.4,-351.1,200.0,partial
-2034,high,200,company range high = USGS capacity,2598.5,2271.4,-327.1,200.0,partial
-2034,high,215,2026 site-visit figure,2598.5,2286.4,-312.1,200.0,partial
-2034,low,0,left out (USGS-only view),798.0,1052.4,254.4,100.0,partial
-2034,low,100,company range low,798.0,1152.4,354.4,100.0,partial
-2034,low,150,company range midpoint (model base),798.0,1202.4,404.4,100.0,partial
-2034,low,176,press figure (2023),798.0,1228.4,430.4,100.0,partial
-2034,low,200,company range high = USGS capacity,798.0,1252.4,454.4,100.0,partial
-2034,low,215,2026 site-visit figure,798.0,1267.4,469.4,100.0,partial
-2035,base,0,left out (USGS-only view),1346.0,1582.1,236.1,150.0,partial
-2035,base,100,company range low,1346.0,1682.1,336.1,150.0,partial
-2035,base,150,company range midpoint (model base),1346.0,1732.1,386.1,150.0,partial
-2035,base,176,press figure (2023),1346.0,1758.1,412.1,150.0,partial
-2035,base,200,company range high = USGS capacity,1346.0,1782.1,436.1,150.0,partial
-2035,base,215,2026 site-visit figure,1346.0,1797.1,451.1,150.0,partial
-2035,high,0,left out (USGS-only view),2698.0,2031.4,-666.6,200.0,partial
-2035,high,100,company range low,2698.0,2131.4,-566.6,200.0,partial
-2035,high,150,company range midpoint (model base),2698.0,2181.4,-516.6,200.0,partial
-2035,high,176,press figure (2023),2698.0,2207.4,-490.6,200.0,partial
-2035,high,200,company range high = USGS capacity,2698.0,2231.4,-466.6,200.0,partial
-2035,high,215,2026 site-visit figure,2698.0,2246.4,-451.6,200.0,partial
-2035,low,0,left out (USGS-only view),757.0,1004.0,247.0,100.0,partial
-2035,low,100,company range low,757.0,1104.0,347.0,100.0,partial
-2035,low,150,company range midpoint (model base),757.0,1154.0,397.0,100.0,partial
-2035,low,176,press figure (2023),757.0,1180.0,423.0,100.0,partial
-2035,low,200,company range high = USGS capacity,757.0,1204.0,447.0,100.0,partial
-2035,low,215,2026 site-visit figure,757.0,1219.0,462.0,100.0,partial
+2024,actual,0,left out (USGS-only view),1304.0,1157.0,-147.0,215.0,partial
+2024,actual,133,2022 company-reported,1304.0,1290.0,-14.0,215.0,partial
+2024,actual,150,earlier base (company range midpoint),1304.0,1307.0,3.0,215.0,partial
+2024,actual,175,model low (2022-24 average),1304.0,1332.0,28.0,215.0,partial
+2024,actual,200,USGS capacity,1304.0,1357.0,53.0,215.0,partial
+2024,actual,215,model base/high (2024 company-reported),1304.0,1372.0,68.0,215.0,partial
+2025,actual,0,left out (USGS-only view),1317.0,1204.4,-112.6,215.0,partial
+2025,actual,133,2022 company-reported,1317.0,1337.4,20.4,215.0,partial
+2025,actual,150,earlier base (company range midpoint),1317.0,1354.4,37.4,215.0,partial
+2025,actual,175,model low (2022-24 average),1317.0,1379.4,62.4,215.0,partial
+2025,actual,200,USGS capacity,1317.0,1404.4,87.4,215.0,partial
+2025,actual,215,model base/high (2024 company-reported),1317.0,1419.4,102.4,215.0,partial
+2026,base,0,left out (USGS-only view),1368.4,1208.4,-160.0,215.0,partial
+2026,base,133,2022 company-reported,1368.4,1341.4,-27.0,215.0,partial
+2026,base,150,earlier base (company range midpoint),1368.4,1358.4,-10.0,215.0,partial
+2026,base,175,model low (2022-24 average),1368.4,1383.4,15.0,215.0,partial
+2026,base,200,USGS capacity,1368.4,1408.4,40.0,215.0,partial
+2026,base,215,model base/high (2024 company-reported),1368.4,1423.4,55.0,215.0,partial
+2026,high,0,left out (USGS-only view),1494.7,1275.9,-218.8,215.0,partial
+2026,high,133,2022 company-reported,1494.7,1408.9,-85.8,215.0,partial
+2026,high,150,earlier base (company range midpoint),1494.7,1425.9,-68.8,215.0,partial
+2026,high,175,model low (2022-24 average),1494.7,1450.9,-43.8,215.0,partial
+2026,high,200,USGS capacity,1494.7,1475.9,-18.8,215.0,partial
+2026,high,215,model base/high (2024 company-reported),1494.7,1490.9,-3.8,215.0,partial
+2026,low,0,left out (USGS-only view),1270.9,1141.4,-129.5,175.0,partial
+2026,low,133,2022 company-reported,1270.9,1274.4,3.5,175.0,partial
+2026,low,150,earlier base (company range midpoint),1270.9,1291.4,20.5,175.0,partial
+2026,low,175,model low (2022-24 average),1270.9,1316.4,45.5,175.0,partial
+2026,low,200,USGS capacity,1270.9,1341.4,70.5,175.0,partial
+2026,low,215,model base/high (2024 company-reported),1270.9,1356.4,85.5,175.0,partial
+2027,base,0,left out (USGS-only view),1473.8,1251.0,-222.8,215.0,partial
+2027,base,133,2022 company-reported,1473.8,1384.0,-89.8,215.0,partial
+2027,base,150,earlier base (company range midpoint),1473.8,1401.0,-72.8,215.0,partial
+2027,base,175,model low (2022-24 average),1473.8,1426.0,-47.8,215.0,partial
+2027,base,200,USGS capacity,1473.8,1451.0,-22.8,215.0,partial
+2027,base,215,model base/high (2024 company-reported),1473.8,1466.0,-7.8,215.0,partial
+2027,high,0,left out (USGS-only view),1726.4,1355.0,-371.4,215.0,partial
+2027,high,133,2022 company-reported,1726.4,1488.0,-238.4,215.0,partial
+2027,high,150,earlier base (company range midpoint),1726.4,1505.0,-221.4,215.0,partial
+2027,high,175,model low (2022-24 average),1726.4,1530.0,-196.4,215.0,partial
+2027,high,200,USGS capacity,1726.4,1555.0,-171.4,215.0,partial
+2027,high,215,model base/high (2024 company-reported),1726.4,1570.0,-156.4,215.0,partial
+2027,low,0,left out (USGS-only view),1246.1,1122.4,-123.7,175.0,partial
+2027,low,133,2022 company-reported,1246.1,1255.4,9.3,175.0,partial
+2027,low,150,earlier base (company range midpoint),1246.1,1272.4,26.3,175.0,partial
+2027,low,175,model low (2022-24 average),1246.1,1297.4,51.3,175.0,partial
+2027,low,200,USGS capacity,1246.1,1322.4,76.3,175.0,partial
+2027,low,215,model base/high (2024 company-reported),1246.1,1337.4,91.3,175.0,partial
+2028,base,0,left out (USGS-only view),1430.3,1309.2,-121.1,215.0,partial
+2028,base,133,2022 company-reported,1430.3,1442.2,11.9,215.0,partial
+2028,base,150,earlier base (company range midpoint),1430.3,1459.2,28.9,215.0,partial
+2028,base,175,model low (2022-24 average),1430.3,1484.2,53.9,215.0,partial
+2028,base,200,USGS capacity,1430.3,1509.2,78.9,215.0,partial
+2028,base,215,model base/high (2024 company-reported),1430.3,1524.2,93.9,215.0,partial
+2028,high,0,left out (USGS-only view),1897.7,1476.7,-421.0,215.0,partial
+2028,high,133,2022 company-reported,1897.7,1609.7,-288.0,215.0,partial
+2028,high,150,earlier base (company range midpoint),1897.7,1626.7,-271.0,215.0,partial
+2028,high,175,model low (2022-24 average),1897.7,1651.7,-246.0,215.0,partial
+2028,high,200,USGS capacity,1897.7,1676.7,-221.0,215.0,partial
+2028,high,215,model base/high (2024 company-reported),1897.7,1691.7,-206.0,215.0,partial
+2028,low,0,left out (USGS-only view),1170.1,1113.4,-56.7,175.0,partial
+2028,low,133,2022 company-reported,1170.1,1246.4,76.3,175.0,partial
+2028,low,150,earlier base (company range midpoint),1170.1,1263.4,93.3,175.0,partial
+2028,low,175,model low (2022-24 average),1170.1,1288.4,118.3,175.0,partial
+2028,low,200,USGS capacity,1170.1,1313.4,143.3,175.0,partial
+2028,low,215,model base/high (2024 company-reported),1170.1,1328.4,158.3,175.0,partial
+2029,base,0,left out (USGS-only view),1423.6,1357.3,-66.3,215.0,partial
+2029,base,133,2022 company-reported,1423.6,1490.3,66.7,215.0,partial
+2029,base,150,earlier base (company range midpoint),1423.6,1507.3,83.7,215.0,partial
+2029,base,175,model low (2022-24 average),1423.6,1532.3,108.7,215.0,partial
+2029,base,200,USGS capacity,1423.6,1557.3,133.7,215.0,partial
+2029,base,215,model base/high (2024 company-reported),1423.6,1572.3,148.7,215.0,partial
+2029,high,0,left out (USGS-only view),2043.4,1613.1,-430.3,215.0,partial
+2029,high,133,2022 company-reported,2043.4,1746.1,-297.3,215.0,partial
+2029,high,150,earlier base (company range midpoint),2043.4,1763.1,-280.3,215.0,partial
+2029,high,175,model low (2022-24 average),2043.4,1788.1,-255.3,215.0,partial
+2029,high,200,USGS capacity,2043.4,1813.1,-230.3,215.0,partial
+2029,high,215,model base/high (2024 company-reported),2043.4,1828.1,-215.3,215.0,partial
+2029,low,0,left out (USGS-only view),1100.0,1094.4,-5.6,175.0,partial
+2029,low,133,2022 company-reported,1100.0,1227.4,127.4,175.0,partial
+2029,low,150,earlier base (company range midpoint),1100.0,1244.4,144.4,175.0,partial
+2029,low,175,model low (2022-24 average),1100.0,1269.4,169.4,175.0,partial
+2029,low,200,USGS capacity,1100.0,1294.4,194.4,175.0,partial
+2029,low,215,model base/high (2024 company-reported),1100.0,1309.4,209.4,175.0,partial
+2030,base,0,left out (USGS-only view),1420.0,1409.2,-10.8,215.0,partial
+2030,base,133,2022 company-reported,1420.0,1542.2,122.2,215.0,partial
+2030,base,150,earlier base (company range midpoint),1420.0,1559.2,139.2,215.0,partial
+2030,base,175,model low (2022-24 average),1420.0,1584.2,164.2,215.0,partial
+2030,base,200,USGS capacity,1420.0,1609.2,189.2,215.0,partial
+2030,base,215,model base/high (2024 company-reported),1420.0,1624.2,204.2,215.0,partial
+2030,high,0,left out (USGS-only view),2197.0,1794.2,-402.8,215.0,partial
+2030,high,133,2022 company-reported,2197.0,1927.2,-269.8,215.0,partial
+2030,high,150,earlier base (company range midpoint),2197.0,1944.2,-252.8,215.0,partial
+2030,high,175,model low (2022-24 average),2197.0,1969.2,-227.8,215.0,partial
+2030,high,200,USGS capacity,2197.0,1994.2,-202.8,215.0,partial
+2030,high,215,model base/high (2024 company-reported),2197.0,2009.2,-187.8,215.0,partial
+2030,low,0,left out (USGS-only view),1029.0,1091.4,62.4,175.0,partial
+2030,low,133,2022 company-reported,1029.0,1224.4,195.4,175.0,partial
+2030,low,150,earlier base (company range midpoint),1029.0,1241.4,212.4,175.0,partial
+2030,low,175,model low (2022-24 average),1029.0,1266.4,237.4,175.0,partial
+2030,low,200,USGS capacity,1029.0,1291.4,262.4,175.0,partial
+2030,low,215,model base/high (2024 company-reported),1029.0,1306.4,277.4,175.0,partial
+2031,base,0,left out (USGS-only view),1400.4,1454.4,54.0,215.0,partial
+2031,base,133,2022 company-reported,1400.4,1587.4,187.0,215.0,partial
+2031,base,150,earlier base (company range midpoint),1400.4,1604.4,204.0,215.0,partial
+2031,base,175,model low (2022-24 average),1400.4,1629.4,229.0,215.0,partial
+2031,base,200,USGS capacity,1400.4,1654.4,254.0,215.0,partial
+2031,base,215,model base/high (2024 company-reported),1400.4,1669.4,269.0,215.0,partial
+2031,high,0,left out (USGS-only view),2298.4,1890.3,-408.1,215.0,partial
+2031,high,133,2022 company-reported,2298.4,2023.3,-275.1,215.0,partial
+2031,high,150,earlier base (company range midpoint),2298.4,2040.3,-258.1,215.0,partial
+2031,high,175,model low (2022-24 average),2298.4,2065.3,-233.1,215.0,partial
+2031,high,200,USGS capacity,2298.4,2090.3,-208.1,215.0,partial
+2031,high,215,model base/high (2024 company-reported),2298.4,2105.3,-193.1,215.0,partial
+2031,low,0,left out (USGS-only view),961.0,1069.0,108.0,175.0,partial
+2031,low,133,2022 company-reported,961.0,1202.0,241.0,175.0,partial
+2031,low,150,earlier base (company range midpoint),961.0,1219.0,258.0,175.0,partial
+2031,low,175,model low (2022-24 average),961.0,1244.0,283.0,175.0,partial
+2031,low,200,USGS capacity,961.0,1269.0,308.0,175.0,partial
+2031,low,215,model base/high (2024 company-reported),961.0,1284.0,323.0,175.0,partial
+2032,base,0,left out (USGS-only view),1381.8,1479.7,97.9,215.0,partial
+2032,base,133,2022 company-reported,1381.8,1612.7,230.9,215.0,partial
+2032,base,150,earlier base (company range midpoint),1381.8,1629.7,247.9,215.0,partial
+2032,base,175,model low (2022-24 average),1381.8,1654.7,272.9,215.0,partial
+2032,base,200,USGS capacity,1381.8,1679.7,297.9,215.0,partial
+2032,base,215,model base/high (2024 company-reported),1381.8,1694.7,312.9,215.0,partial
+2032,high,0,left out (USGS-only view),2398.8,1992.5,-406.3,215.0,partial
+2032,high,133,2022 company-reported,2398.8,2125.5,-273.3,215.0,partial
+2032,high,150,earlier base (company range midpoint),2398.8,2142.5,-256.3,215.0,partial
+2032,high,175,model low (2022-24 average),2398.8,2167.5,-231.3,215.0,partial
+2032,high,200,USGS capacity,2398.8,2192.5,-206.3,215.0,partial
+2032,high,215,model base/high (2024 company-reported),2398.8,2207.5,-191.3,215.0,partial
+2032,low,0,left out (USGS-only view),893.1,1057.0,163.9,175.0,partial
+2032,low,133,2022 company-reported,893.1,1190.0,296.9,175.0,partial
+2032,low,150,earlier base (company range midpoint),893.1,1207.0,313.9,175.0,partial
+2032,low,175,model low (2022-24 average),893.1,1232.0,338.9,175.0,partial
+2032,low,200,USGS capacity,893.1,1257.0,363.9,175.0,partial
+2032,low,215,model base/high (2024 company-reported),893.1,1272.0,378.9,175.0,partial
+2033,base,0,left out (USGS-only view),1361.3,1523.1,161.8,215.0,partial
+2033,base,133,2022 company-reported,1361.3,1656.1,294.8,215.0,partial
+2033,base,150,earlier base (company range midpoint),1361.3,1673.1,311.8,215.0,partial
+2033,base,175,model low (2022-24 average),1361.3,1698.1,336.8,215.0,partial
+2033,base,200,USGS capacity,1361.3,1723.1,361.8,215.0,partial
+2033,base,215,model base/high (2024 company-reported),1361.3,1738.1,376.8,215.0,partial
+2033,high,0,left out (USGS-only view),2481.4,2081.9,-399.5,215.0,partial
+2033,high,133,2022 company-reported,2481.4,2214.9,-266.5,215.0,partial
+2033,high,150,earlier base (company range midpoint),2481.4,2231.9,-249.5,215.0,partial
+2033,high,175,model low (2022-24 average),2481.4,2256.9,-224.5,215.0,partial
+2033,high,200,USGS capacity,2481.4,2281.9,-199.5,215.0,partial
+2033,high,215,model base/high (2024 company-reported),2481.4,2296.9,-184.5,215.0,partial
+2033,low,0,left out (USGS-only view),842.0,1050.0,208.0,175.0,partial
+2033,low,133,2022 company-reported,842.0,1183.0,341.0,175.0,partial
+2033,low,150,earlier base (company range midpoint),842.0,1200.0,358.0,175.0,partial
+2033,low,175,model low (2022-24 average),842.0,1225.0,383.0,175.0,partial
+2033,low,200,USGS capacity,842.0,1250.0,408.0,175.0,partial
+2033,low,215,model base/high (2024 company-reported),842.0,1265.0,423.0,175.0,partial
+2034,base,0,left out (USGS-only view),1364.5,1551.5,187.0,215.0,partial
+2034,base,133,2022 company-reported,1364.5,1684.5,320.0,215.0,partial
+2034,base,150,earlier base (company range midpoint),1364.5,1701.5,337.0,215.0,partial
+2034,base,175,model low (2022-24 average),1364.5,1726.5,362.0,215.0,partial
+2034,base,200,USGS capacity,1364.5,1751.5,387.0,215.0,partial
+2034,base,215,model base/high (2024 company-reported),1364.5,1766.5,402.0,215.0,partial
+2034,high,0,left out (USGS-only view),2598.5,2166.4,-432.1,215.0,partial
+2034,high,133,2022 company-reported,2598.5,2299.4,-299.1,215.0,partial
+2034,high,150,earlier base (company range midpoint),2598.5,2316.4,-282.1,215.0,partial
+2034,high,175,model low (2022-24 average),2598.5,2341.4,-257.1,215.0,partial
+2034,high,200,USGS capacity,2598.5,2366.4,-232.1,215.0,partial
+2034,high,215,model base/high (2024 company-reported),2598.5,2381.4,-217.1,215.0,partial
+2034,low,0,left out (USGS-only view),798.0,1039.0,241.0,175.0,partial
+2034,low,133,2022 company-reported,798.0,1172.0,374.0,175.0,partial
+2034,low,150,earlier base (company range midpoint),798.0,1189.0,391.0,175.0,partial
+2034,low,175,model low (2022-24 average),798.0,1214.0,416.0,175.0,partial
+2034,low,200,USGS capacity,798.0,1239.0,441.0,175.0,partial
+2034,low,215,model base/high (2024 company-reported),798.0,1254.0,456.0,175.0,partial
+2035,base,0,left out (USGS-only view),1346.0,1582.1,236.1,215.0,partial
+2035,base,133,2022 company-reported,1346.0,1715.1,369.1,215.0,partial
+2035,base,150,earlier base (company range midpoint),1346.0,1732.1,386.1,215.0,partial
+2035,base,175,model low (2022-24 average),1346.0,1757.1,411.1,215.0,partial
+2035,base,200,USGS capacity,1346.0,1782.1,436.1,215.0,partial
+2035,base,215,model base/high (2024 company-reported),1346.0,1797.1,451.1,215.0,partial
+2035,high,0,left out (USGS-only view),2698.0,2206.4,-491.6,215.0,partial
+2035,high,133,2022 company-reported,2698.0,2339.4,-358.6,215.0,partial
+2035,high,150,earlier base (company range midpoint),2698.0,2356.4,-341.6,215.0,partial
+2035,high,175,model low (2022-24 average),2698.0,2381.4,-316.6,215.0,partial
+2035,high,200,USGS capacity,2698.0,2406.4,-291.6,215.0,partial
+2035,high,215,model base/high (2024 company-reported),2698.0,2421.4,-276.6,215.0,partial
+2035,low,0,left out (USGS-only view),757.0,1039.0,282.0,175.0,partial
+2035,low,133,2022 company-reported,757.0,1172.0,415.0,175.0,partial
+2035,low,150,earlier base (company range midpoint),757.0,1189.0,432.0,175.0,partial
+2035,low,175,model low (2022-24 average),757.0,1214.0,457.0,175.0,partial
+2035,low,200,USGS capacity,757.0,1239.0,482.0,175.0,partial
+2035,low,215,model base/high (2024 company-reported),757.0,1254.0,497.0,175.0,partial

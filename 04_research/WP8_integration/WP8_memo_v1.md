@@ -484,3 +484,36 @@ Added when saving: the bracketed marks [n] in the memo text above point to these
 [44] https://www.um-material.com/news/china-implements-export-controls-on-tungsten-tellurium-and-other-related-items/
 [45] https://uk.investing.com/news/stock-market-news/first-solar-q3-2026-slides-margins-soar-despite-revenue-decline-93CH-4943563
 [46] https://www.mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy
+
+
+---
+
+## Addendum – step 2b build (2026-12-10)
+
+Added after the 2a run; the memo text above is unchanged. Figures here come from the build (`05_data/clean/balance.csv`), not by hand. All totals are identified (partial coverage).
+
+**1. Korea forecast raised (user decision, SC-09 item 4).** The company-reported output found in 2a (133 / 176 / 215 t for 2022–24, B) replaces the 100/150/200 t range. 2025 actual carries 215 t; forecast low 175 t (2022–24 average), base 215 t, high 215 t. Gap G804 is resolved.
+
+**2. High-case end-of-life recycling (user decision).** WP5's high 2035 end-of-life rows were speculative and dropped by D02. They are reclassed possible and risked at 50% (D46–D49), as for L4.
+
+**3. Corrections to the memo text.**
+- The low-scrap-recovery stress figures "−30 t (2030), −22.5 t (2035)" are changes against base, not balances. Build balances are now +174 t (2030) and +429 t (2035).
+- The 2035 high captive question (G808) was not a summing error; it was the speculative end-of-life rows (item 2).
+- `copy_scenario` copies demand as well as supply, so `stress_joint_tight` already uses high demand. The joint case now puts Korea at the low level (175 t; D38 = 0.814).
+- D30 (Manyar) and D31 (ties) are record-only rules; D32 matches no row (2018 has no residual line).
+
+**4. Balance after the build, t (identified, partial).**
+
+| | 2024 | 2025 | 2026 | 2027 | 2030 | 2035 |
+|---|---|---|---|---|---|---|
+| Actual | +68 | +102 | | | | |
+| Low | | | +46 | +51 | +237 | +457 |
+| Base | | | +55 | −8 | +204 | +451 |
+| High | | | −4 | −156 | −188 | −277 |
+| Korea excluded | | | −160 | −223 | −11 | +236 |
+| Low scrap recovery | | | +21 | −42 | +174 | +429 |
+| Low CdTe intensity | | | +327 | +296 | +483 | +692 |
+| Crucible full | | | +55 | −8 | +314 | +561 |
+| Joint tightness | | | −99 | −257 | −455 | −643 |
+
+**What changes in the conclusions.** Base is now in surplus in every year except 2027 (−8 t), so the "2026–27 deficit" becomes a near-balance in 2027. The answer to the key question is unchanged: by-product recovery and recycling keep up without new primary mines in base and low, and fail in high and in the joint case. Without Korea, base is in deficit until 2030. The price paths were set against the earlier balance (2a); WP9 or step 3 should check whether the base path (US$105 in 2027 falling to US$75) still fits a near-balanced 2027.

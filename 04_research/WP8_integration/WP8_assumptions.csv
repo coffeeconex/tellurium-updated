@@ -2,21 +2,26 @@ assumption_id,wp,category,parameter,scenario,year,value,unit,value_type,basis,so
 A8-001,WP8,supply_history,Korea Zinc Te output,actual,2022,133,t,reported,Company SR production volume,S8001,B,2026-12-10,D24
 A8-002,WP8,supply_history,Korea Zinc Te output,actual,2023,176,t,reported,Company profile 2023 basis,S8003;S8557,B,2026-12-10,D25
 A8-003,WP8,supply_history,Korea Zinc Te output,actual,2024,215,t,reported,Company profile and CEO letter,S8002;S8004,B,2026-12-10,D26
-A8-004,WP8,supply_history,Korea Zinc Te output,actual,2025,150,t,estimate,Midpoint 100-200 t/yr,S8559;S8560,C,2026-12-10,D10
-A8-005,WP8,supply_forecast,Korea Zinc Te output,low;base;high,2026-2035,100;150;200,t/yr,assumption,SC-09 levels,S8559;S8560;S8554,C,2026-12-10,D11-D13
-A8-006,WP8,supply_forecast,Kankberg low floor,low,2031-2035,35,t/yr,assumption,455 kt x ~130 g/t x 0.58,S8007;S8010,D,2026-12-10,D27
-A8-007,WP8,supply_forecast,Kankberg recovery,all,2024,0.58,ratio,derived,45.8 / (455 kt x 172 g/t = 78.3 t),S8007;S3011,C,2026-12-10,
-A8-008,WP8,supply_forecast,L4 high risk factor,high,2026-2035,0.5,multiplier,assumption,As Crucible,S0017,D,2026-12-10,D28-D29
-A8-009,WP8,boundary,Manyar counting point,low;base;high,2026-2035,,,assumption,At Manyar as proxy,S8012;S8013;S4219,D,2026-12-10,D30
+A8-004,WP8,supply_history,Korea Zinc Te output,actual,2025,215,t,estimate,2024 company-reported carried,S8002;S8004,D,2026-12-10,D10 amended 2026-12-10
+A8-005a,WP8,supply_forecast,Korea Zinc Te output,low,,175,t/yr,assumption,2022-24 average of company-reported output,S8001;S8002;S8003;S8004,C,2026-12-10,years 2026-2035; D11-D13; amended 2026-12-10 user decision
+A8-005b,WP8,supply_forecast,Korea Zinc Te output,base,,215,t/yr,assumption,latest company-reported output (2024),S8002;S8004,C,2026-12-10,years 2026-2035; D11-D13; amended 2026-12-10 user decision
+A8-005c,WP8,supply_forecast,Korea Zinc Te output,high,,215,t/yr,assumption,= base; no evidence of more,S8002;S8004;S8554,C,2026-12-10,years 2026-2035; D11-D13; amended 2026-12-10 user decision
+A8-006,WP8,supply_forecast,Kankberg low floor,low,,35,t/yr,assumption,455 kt x ~130 g/t x 0.58,S8007;S8010,D,2026-12-10,years 2031-2035; D27
+A8-007,WP8,supply_forecast,Kankberg recovery,,2024,0.58,ratio,derived,45.8 / (455 kt x 172 g/t = 78.3 t),S8007;S3011,C,2026-12-10,
+A8-008,WP8,supply_forecast,L4 high risk factor,high,,0.5,multiplier,assumption,As Crucible,S0017,D,2026-12-10,years 2026-2035; D28-D29
+A8-009a,WP8,boundary,Manyar counting point,low,,,,assumption,At Manyar as proxy,S8012;S8013;S4219,D,2026-12-10,years 2026-2035; D30
+A8-009b,WP8,boundary,Manyar counting point,base,,,,assumption,At Manyar as proxy,S8012;S8013;S4219,D,2026-12-10,years 2026-2035; D30
+A8-009c,WP8,boundary,Manyar counting point,high,,,,assumption,At Manyar as proxy,S8012;S8013;S4219,D,2026-12-10,years 2026-2035; D30
 A8-010,WP8,demand_history,2022 anchor in balance,actual,2022,,,assumption,Excluded; exhibits only,S8512,D,2026-12-10,D23
-A8-011,WP8,supply_history,Tie preference,actual,2013;2014;2015;2019,,,assumption,Latest MYB over MCS,S0070;S0012,A,2026-12-10,D31
+A8-011,WP8,supply_history,Tie preference,actual,,,,assumption,Latest MYB over MCS,S0070;S0012,A,2026-12-10,years 2013;2014;2015;2019; D31
 A8-012,WP8,supply_history,2018 residual,actual,2018,0,t,derived,Lines exceed world by 2.6 t,S0012;S3010,A,2026-12-10,D32
-A8-013,WP8,stress,Captive scrap scaling low intensity,stress_low_cdte_intensity,2026-2035,0.667,multiplier,assumption,Proportional to gross CdTe,S5001;S7020,D,2026-12-10,D33
-A8-014,WP8,stress,Korea joint case,stress_joint_tight,2026-2035,0.5,multiplier,assumption,200 x 0.5 = 100 t,S8559,C,2026-12-10,D38
-A8-015,WP8,stress,Scrap recovery joint case,stress_joint_tight,2026-2035,0.7222,multiplier,assumption,0.65/0.90,S5001,D,2026-12-10,D39
-A8-016,WP8,stress,New circuits joint case,stress_joint_tight,2026-2035,0,t,assumption,L3 L4 Crucible excluded,S0017;S7001,D,2026-12-10,D35-D37
-A8-017,WP8,price,Price basis,all,2026-2035,,USD/kg,assumption,99.95% FOB US warehouse; real 2025 US$,S0001,D,2026-12-10,
+A8-013,WP8,stress,Captive scrap scaling low intensity,stress_low_cdte_intensity,,0.667,multiplier,assumption,Proportional to gross CdTe,S5001;S7020,D,2026-12-10,years 2026-2035; D33
+A8-014,WP8,stress,Korea joint case,stress_joint_tight,,0.814,multiplier,assumption,215 x 0.814 = 175 t (low level),S8559,C,2026-12-10,years 2026-2035; D38; amended 2026-12-10
+A8-015,WP8,stress,Scrap recovery joint case,stress_joint_tight,,0.7222,multiplier,assumption,0.65/0.90,S5001,D,2026-12-10,years 2026-2035; D39
+A8-016,WP8,stress,New circuits joint case,stress_joint_tight,,0,t,assumption,L3 L4 Crucible excluded,S0017;S7001,D,2026-12-10,years 2026-2035; D35-D37
+A8-017,WP8,price,Price basis,,,,USD/kg,assumption,99.95% FOB US warehouse; real 2025 US$,S0001,D,2026-12-10,years 2026-2035
 A8-018,WP8,price,2026 base average,base,2026,105,USD/kg,estimate,2026 quotes,S0056;S8019;S0030,D,2026-12-10,G807
-A8-019,WP8,price,Base anchor,base,2031-2035,75,USD/kg,assumption,WP4c Case 1 ~74,S0017,D,2026-12-10,
-A8-020,WP8,price,Low floor,low,2032-2035,40,USD/kg,assumption,Case 3 37; Boliden 35,S8009;S0001,D,2026-12-10,
-A8-021,WP8,price,High ceiling,high,2034-2035,200,USD/kg,assumption,Above Case 4; below 2011 peak,S0001;S8024,D,2026-12-10,
+A8-019,WP8,price,Base anchor,base,,75,USD/kg,assumption,WP4c Case 1 ~74,S0017,D,2026-12-10,years 2031-2035
+A8-020,WP8,price,Low floor,low,,40,USD/kg,assumption,Case 3 37; Boliden 35,S8009;S0001,D,2026-12-10,years 2032-2035
+A8-021,WP8,price,High ceiling,high,,200,USD/kg,assumption,Above Case 4; below 2011 peak,S0001;S8024,D,2026-12-10,years 2034-2035
+A8-022,WP8,supply_forecast,High-case EOL recycling 2035 risk factor,high,2035,0.5,multiplier,assumption,"Reclassed speculative -> possible, as L4",S5001,D,2026-12-10,D46-D49
