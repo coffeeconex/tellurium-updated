@@ -144,7 +144,7 @@ G490,WP4a,Bulgaria 2025 Te (USGS 1 t) conflicts with BGS 3 t/y 2019-21 and plant
 G491,WP4a;WP4c,Atlantic Copper Cu2Te tonnage and buyer not public; 2025 slime tonnage conflict (88 t press vs 816-939 t EMAS),medium,WP7: buyer search negative | earlier: EMAS 2025 declaration; Spanish customs HS 2842.90/2804.50 exports,open
 G492,WP4a,"Kazzinc Te concentrate: current production uncertain, tonnage and buyer unknown",medium,WP7: buyer search negative | earlier: Kazzinc/Glencore annual reports; Kazakh customs; Russian-language sources,open
 G493,WP4a,"Kamoa-Kakula anode destinations: refineries receiving CITIC/Zijin and Trafigura anodes not public, so where this Te reaches slimes is unknown",low,"WP8 2026-12-10: impact lowered - Kakula concentrates carry <6 ppm Te (S8796), so anode destinations hold negligible Te | earlier: Chinese customs anode imports from DRC; Zijin and CITIC disclosures",open
-G494,WP4a;WP4c,PRM Mejillones (Chile) Te circuit: design reportedly 20 t/y Te (secondary) but Te not among products PRM sells; possible flow to LS MnM Onsan unevidenced,medium,WP4c: design 20 t/y confirmed; 2023 due diligence lists no Te product | earlier: Chile SEIA environmental filings for PRM; LS MnM disclosures; Chilean customs,partly_closed
+G494,WP4a;WP4c;WP9,PRM Mejillones (Chile) Te circuit: design reportedly 20 t/y Te (secondary) but Te not among products PRM sells; possible flow to LS MnM Onsan unevidenced,medium,WP9: no new evidence | earlier: WP4c: design 20 t/y confirmed; 2023 due diligence lists no Te product | earlier: Chile SEIA environmental filings for PRM; LS MnM disclosures; Chilean customs,partly_closed
 G495,WP4a,Asarco Amarillo (R0003) Te status: USGS 2018 semirefined Se/Te exported to Mexico vs idle since 2019; MCS 2026 Texas Cu2Te producer unnamed; Mexican recipient unknown,medium,USGS MYB 2022/2023 Se-Te chapter text; Asarco/Grupo Mexico reports,open
 G496,WP4a,"South Korea basis: USGS MCS 2026 gives no Korea refinery figure (Korea only in may-have-produced footnote 8); check what the counted Korea row in WP4a supply rests on (capacity 50 t, S4011;S4010)",medium,Korean customs 2804.50; LS MnM reports,open
 G497,WP4a,"Zambia smelters not assessed: Kansanshi (First Quantum), Chambishi Copper Smelter (CNMC), KCM Nchanga; Mopani slime handling and Te status unknown",medium,Company reports; Zambian Chamber of Mines; USGS MYB Zambia,open
@@ -156,25 +156,25 @@ G502,WP4a,"Chile Altonorte (Glencore), Chagres (Anglo American), ENAMI Paipote/H
 G503,WP4a;WP4c,Hindalco Cu2Te pilot: whether commissioned after FY2022-23 not found,low,WP4c: IAR 2022-23: lab complete; pilot pending; no capex | earlier: Hindalco IAR 2023-24 to 2025-26,partly_closed
 G422,WP4b;WP4c,Adani Kutch Te circuit: Te 96 t/y and Cu2Te 504 t/y gross traced to 2017 EIA design (S4619); company language aspirational; no production evidence,medium,WP4c: no new evidence | earlier: Kutch Copper annual report; Gujarat PCB consent,partly_closed
 G426,WP4b,"Candidates: NICICO (R0206/R0207, Te unknown), Mexicana de Cobre La Caridad (R0052, none), KAZ/Kazakhmys Zhezkazgan (R0205, unknown) and Kazzinc (R0204, Te concentrate) checked; Eti Bakir, Paranapanema, Maaden, Baiyin, Chifeng not reached",medium,"See G483, G465 and the China gap G489",partly_closed
-G421,WP4b;WP4c,Te assay of Grasberg/PTFI slimes,high,WP4c: 1-4% range used | earlier: Porphyry 1-4% range,open
+G421,WP4b;WP4c;WP9,Te assay of Grasberg/PTFI slimes,high,WP9: no assay found; 2027 contained Te scaled to ~52% of full rates via 250/480 kt cathode (S9008; derived D) | earlier: WP4c: 1-4% range used | earlier: Porphyry 1-4% range,open
 G423,WP4b,Hengbang Te ingot 39.6 vs 275.86 t/a,medium,Read full EIA,open
 G424,WP4b,Daye 2026 Te 36.2 vs 45 t,low,Use range,open
 G425,WP4b,Electrolytic copper forecast to 2035 by country,high,ICSG to 2027 + IEA 2035 gap as proxy,open
 G427,WP4b,China refined 2025 conflict (NBS 13.64 vs ICBCS 14.7 vs USGS ~14.0 Mt),low,USGS used; growth indices only,open
 G428,WP4b;WP4c,No ERC price-based curve,medium,WP4c: break-evens ~US$40/kg (China incremental) to ~US$80-120/kg (new non-China) | earlier: Layer 3 is a qualitative screen; no price assumed,partly_closed
 G441,WP4c,No public opex for any Te circuit,high,bottom-up estimates (D),open
-G442,WP4c,No public Te payables in slime or Cu2Te contracts,high,WP7: searched; none public | earlier: payable 60-85% assumption,open
+G442,WP4c;WP9,No public Te payables in slime or Cu2Te contracts,high,WP9: none found; payable 60-85% assumption kept | earlier: WP7: searched; none public | earlier: payable 60-85% assumption,open
 G443,WP4c;WP6,Basel/national classification of slimes and Cu2Te not verified,medium,WP6: not verified in WP6 either; tracked as G606 | earlier: flagged qualitatively,open
-G444,WP4c,Current First Solar qualification duration,medium,"WP7: only public figure is FY2007 10-K: qualification can take up to 12 months depending on raw material (S4426; grade D, >5 yrs). No current figure | earlier: 6-18 month estimate",partly_closed
+G444,WP4c;WP9,Current First Solar qualification duration,medium,"WP9: no current figure found; 6-18 month estimate kept | earlier: WP7: only public figure is FY2007 10-K: qualification can take up to 12 months depending on raw material (S4426; grade D, >5 yrs). No current figure | earlier: 6-18 month estimate",partly_closed
 G445,WP4c,PTFI PMR Te deportment and AMDAL requirements,high,configuration assumed,open
 G446,WP4c,Kennecott slime tonnage and Te assay,medium,cells blank,open
 G447,WP4c,Daye slime Te assay,medium,1-2% assumption,open
 G448,WP4c,PRM DIA update (Dec 2023) not readable,low,2013/2014 releases used,open
 G449,WP4c,Engineering firms' Te-circuit references not found,low,listed as unverified,open
 G454,WP4c,Energy/water per kg Te not extracted from LCA inventories,medium,qualitative only,open
-G455,WP4c;WP6,Whether Indonesia allows export of Cu2Te/TeO2,high,WP6: MOT Reg 22/2023 bans anode slime export; MOT Regs 8 and 9 of 2025 set exemptions (S6068) - Cu2Te/TeO2 not checked | earlier: Case 1 assumes local refining,open
+G455,WP4c;WP6;WP9,Whether Indonesia allows export of Cu2Te/TeO2,high,WP9: no ruling on Cu2Te/TeO2 export found to Dec 2026 | earlier: WP6: MOT Reg 22/2023 bans anode slime export; MOT Regs 8 and 9 of 2025 set exemptions (S6068) - Cu2Te/TeO2 not checked | earlier: Case 1 assumes local refining,open
 G456,WP4c,Rio Tinto FY2021 20-F statement of ~10 t/y Kennecott Te (cited by the research) not verified; document located (S4448) but the passage was not found in the part read,low,Kennecott kept as 10-20 t/y capacity range; verify by searching the 20-F/A text for tellurium,open
-G510,WP5;WP8b,No Te tonnes in FS USM; refiner not named,high,"WP8b 2026-12-10: First Solar discloses recycled semiconductor input of 7% (2022; 4-10.5% in 2021) (S8594; S2518); implied ~42-55 t Te for 2025 (derived D) vs model 170-178 t. Suggest split: disclosed/EOL ~40-60 t and undisclosed manufacturing-scrap recirculation blank; sensitivity 50 t vs 178 t | earlier: WP8 2a 2026-12-10: no new figure; D33 scales captive scrap in low-intensity stress | earlier: 5N Plus named as First Solar refiner in a 2017 First Solar-commissioned peer review (P3, B); no recycled Te tonnage published | earlier: WP7: 2026 CRR gives only semiconductor 1.3% of 59,522 t collected (gross) (S5001); refiner still unnamed (RL7004) | earlier: mass balance; ask First Solar/5N Plus",partly_closed
+G510,WP5;WP9,No Te tonnes in FS USM; refiner not named,high,"WP9: no new disclosure found to 2026-12-09; sensitivity 50 t vs 178 t; toll refining of the loop treated as conditional | earlier: WP8 2a 2026-12-10: no new figure; D33 scales captive scrap in low-intensity stress | earlier: 5N Plus named as First Solar refiner in a 2017 First Solar-commissioned peer review (P3, B); no recycled Te tonnage published | earlier: WP7: 2026 CRR gives only semiconductor 1.3% of 59,522 t collected (gross) (S5001); refiner still unnamed (RL7004) | earlier: mass balance; ask First Solar/5N Plus",partly_closed
 G511,WP5,Installation MW by region not disclosed,medium,10-K $ shares plus India statements,open
 G512,WP5,"FS production pre-2015, 2016-2017, 2020 actual not retrieved",medium,~10 GW block; 2016+17 derived,open
 G513,WP5;WP8b,5N Plus recycled volumes not disclosed,medium,"WP8b 2026-12-10: AIF FY2025 (S0088) and 2025 Annual Report (S7004) still give no Te volumes; recycling of ""recyclable materials"" described qualitatively | earlier: WP7: AIF FY2025 and 2026 releases searched; no volumes and no 2026 Te capacity additions (2026 capacity news was AZUR/GaAs, S7044)",open
@@ -192,7 +192,7 @@ G602,WP6,Full texts of 2025 Nos. 55-58 and 61-62,medium,Exclusion inferred (S600
 G603,WP6,Licence approval rates and exporter whitelist,high,USGS 45-day estimate,open
 G604,WP6,Japan; Korea; China 2016 plan; Russia; Central Asia; Africa; LatAm; AD/CVD; NZIA; ALMM,high,"Marked unclear. Japan/Korea refiners in WP4a R0006-R0010; Korea see G496/G406. No WP6_policy.csv rows until instruments are sourced (placeholder rows for Japan, Korea and Russia removed 2026-12-09)",open
 G605,WP6,EU Strategic Projects; RESourceEU; joint purchasing,medium,Low prior,open
-G606,WP6,Basel/OECD/EU WSR codes for slimes,high,Linked to G005. Same scope as G443 (WP4c),open
+G606,WP6;WP9,Basel/OECD/EU WSR codes for slimes,high,WP9: unresolved; hub condition depends on it | earlier: Linked to G005. Same scope as G443 (WP4c),open
 G607,WP6,OELs; REACH/CLP; RoHS; WEEE; India; China PV recycling,medium,Brief values flagged,open
 G608,WP6,Section 232 polysilicon coverage of CdTe modules,high,Check Proclamation annexes,open
 G609,WP6,Section 232 critical minerals outcome after 180 days,medium,Duty-free assumed,open
@@ -221,7 +221,7 @@ G713,WP7;WP6,2026 status of Chinese Te export licensing: primary sources show Fe
 G714,WP7,"Crucible Te product form, purity, feed basis and recovery assumptions behind 110 t/y plan not disclosed",medium,Carry as announced capacity; risked scenario only after 2029,open
 G851,WP8,External compilations mislabel capacity as production (e.g. USGS 2026 capacity column recorded as 2025 production) and trade as production; such rows were rejected or relabelled. The report must state production vs capacity explicitly wherever both appear,medium,Rejected/relabelled in supporting_gapfill_review.csv; exhibit rule SC-09,open
 G852,WP8,No public continuous world tellurium consumption series 2010-2023 (P1 confirmed after WP1),high,WP8 2a 2026-12-10: 2022 anchor exhibits only (D23) | earlier: 2022 anchor (851 t) in model; end-use history reconstruction for exhibits only,open
-G853,WP8;WP8b,Korea Zinc 2025 tellurium output not published; 2023-24 output from press (C),medium,"WP8b 2026-12-10: 4Q25 IR deck (S8843) has no Te figure; latest company figure 215 t (""most recent year"", S8004; 2024 per S8002); 2025 lead output 90% of plan suggests 2025 Te may be below 215 t; model 2025 = 215 t stays an estimate (C) | earlier: WP8 2a 2026-12-10: actuals now company-reported 2022 133 t, 2023 176 t, 2024 215 t (S8001; S8003; S8002; S8004, B); 2025 kept 150 t (D10); forecast 100/150/200 unchanged; L-KOREA trial 215 | earlier: 2025 carries 176 t (estimate D); high case uses 200 t/yr capacity",partly_closed
+G853,WP8;WP9,Korea Zinc 2025 tellurium output not published; 2023-24 output from press (C),medium,"WP9: not in FY2025 Sustainability Report pp1-47 (S9012) or the 4Q25 and 2Q26 decks; 2Q26 Te sales +22% QoQ (S9013); keep 215 t (SC-09) | earlier: WP8 2a 2026-12-10: actuals now company-reported 2022 133 t, 2023 176 t, 2024 215 t (S8001; S8003; S8002; S8004, B); 2025 kept 150 t (D10); forecast 100/150/200 unchanged; L-KOREA trial 215 | earlier: 2025 carries 176 t (estimate D); high case uses 200 t/yr capacity",partly_closed
 G854,WP8;WP8b,"China company-reported output covers ~30-40% of USGS China total (219-289 t of 750 t in 2024); secondary refiners (Yongxing, Vital) overlap smelter output",medium,WP8b 2026-12-10: Jiangxi Copper 148.17 t (2025) is group level (S3030) and may include Hengbang Te ingot; risk of double count up to ~40 t if Hengbang modelled separately | earlier: China kept as USGS total with unattributed line; plant figures as observations only,open
 G801,WP8;WP8b,Kankberg concentrate may also be inside China total,medium,WP8b 2026-12-10: Boliden Q4 2025 confirms 48.398 t Te in concentrate (S3010); buyer still unnamed (sold mainly to China per S8008) | earlier: Sensitivity -45/-40 t,open
 G802,WP8,Exact L4 flow_id needed,medium,Placeholder F8-L4 in the memo; save step used F8-cu_refinery_new_circuit_Rest_of_world from the built supply - close after the 2b build confirms,open
@@ -229,7 +229,7 @@ G803,WP8,No captive-loop history 2022-2023,medium,2022 anchor excluded (D23),ope
 G804,WP8,Korea forecast below 2024 actual 215 t,high,Levels kept per SC-09; scope review,open
 G805,WP8,Han et al. 2022 basis unverified,medium,Exhibits only,open
 G806,WP8,No ex-China balance,medium,Qualitative,open
-G807,WP8,No published 2026 average price,low,Estimate 105 US$/kg; replace with MCS 2027,open
+G807,WP8;WP9,No published 2026 average price,low,WP9: ~US$105/kg retained; free series conflict logged as G905 | earlier: Estimate 105 US$/kg; replace with MCS 2027,open
 G808,WP8,Build arithmetic checks (high 2035 captive; low-intensity scrap),medium,Recomputed by hand,open
 G809,WP8,Stockpile purchases not in WP2 demand,low,One-off sensitivity -37 t,open
 G861,WP8b,Volume of 5N+ refined Te and compounds produced globally not published; no source splits refined output by grade,high,"WP8b 2026-12-10: Inputs listed in memo (High-purity balance inputs); 5N+ functional demand ~1,160 t gross (derived D); supply side by grade left blank",open
@@ -246,3 +246,11 @@ G871,WP8b,"NREL efficiency chart, CdTe share of global PV and module cost by tec
 G872,WP8b,Chinese standard YS/T 222 status ambiguous on SAMR platform (one record withdrawn 2019-06-01),low,WP8b 2026-12-10: Commercial use of YS/T 222-2010 Te9999 confirmed by SMM and patent,open
 G873,WP8b,Kankberg Te reserve grade (g/t) not extracted from free reserve report,low,WP8b 2026-12-10: Use quarterly head grades 44-71 g/t,open
 G874,WP8b,"Share of CdTe demand met by recycled 5N+ feed (deposition overspray, scrap) unknown; net new 5N+ demand on primary supply therefore unknown",high,WP8b 2026-12-10: Keep gross 5N+ demand; show captive loop separately,open
+G901,WP9,Kankberg 2026 Te output not retrieved,medium,Use 2025 output 48.4 t,open
+G902,WP9,Chinese approved Te capacity vs output (Vital 1000 t/y; Yuguang 200 t/y; Nengpeng 50 t/y unbuilt),high,Treat as capacity overhang only,open
+G903,WP9,Crucible Te grade and start (ops 2030; permits to Sep 2028),medium,Keep high-case 55 t from 2030,open
+G905,WP9,Free price series conflict (US$110-132; RMB 810),medium,Prefer SMM,open
+G906,WP9,Module mass per kW for Te value per t module,low,12 kW/t assumption D,open
+G907,WP9,Scope of DPA s101 recoverable-minerals rules for Cu2Te/CdTe scrap,medium,Monitor Commerce rules,open
+G908,WP9,EU CRM list 2027 review (Te inclusion),low,Te absent through 2026,open
+G909,WP9,No quantified Te tailings resource anywhere,medium,Tailings not scored,open
