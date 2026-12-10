@@ -57,6 +57,8 @@
 - D43 coverage demand = years=2024-2025 scenarios=actual: 2 rows
 - D44 coverage supply = years=2026-2035 scenarios=low;base;high: 30 rows
 - D45 coverage demand = years=2026-2035 scenarios=low;base;high: 30 rows
+- D50 copy_scenario supply =base years=all scenarios=stress_captive_low: 210 rows
+- D51 scale supply flow_id=F5-001 years=2026-2035 scenarios=stress_captive_low: 10 rows
 
 | year | scenario | demand_t | supply_t | coverage D/S |
 |---|---|---|---|---|
@@ -68,6 +70,7 @@
 | 2026 | base | 1368.4 | 1423.4 | partial/partial |
 | 2026 | high | 1494.7 | 1490.9 | partial/partial |
 | 2026 | low | 1270.9 | 1316.4 | partial/partial |
+| 2026 | stress_captive_low | 1368.4 | 1296.32 | partial/partial |
 | 2026 | stress_crucible_full | 1368.4 | 1423.4 | partial/partial |
 | 2026 | stress_joint_tight | 1494.7 | 1395.35 | partial/partial |
 | 2026 | stress_korea_excluded | 1368.4 | 1208.4 | partial/partial |
@@ -76,6 +79,7 @@
 | 2030 | base | 1420 | 1624.2 | partial/partial |
 | 2030 | high | 2197 | 2009.2 | partial/partial |
 | 2030 | low | 1029 | 1266.4 | partial/partial |
+| 2030 | stress_captive_low | 1420 | 1511.24 | partial/partial |
 | 2030 | stress_crucible_full | 1420 | 1734.2 | partial/partial |
 | 2030 | stress_joint_tight | 2197 | 1741.98 | partial/partial |
 | 2030 | stress_korea_excluded | 1420 | 1409.2 | partial/partial |
@@ -84,6 +88,7 @@
 | 2035 | base | 1346 | 1797.1 | partial/partial |
 | 2035 | high | 2698 | 2421.4 | partial/partial |
 | 2035 | low | 757 | 1214 | partial/partial |
+| 2035 | stress_captive_low | 1346 | 1712.38 | partial/partial |
 | 2035 | stress_crucible_full | 1346 | 1907.1 | partial/partial |
 | 2035 | stress_joint_tight | 2698 | 2054.74 | partial/partial |
 | 2035 | stress_korea_excluded | 1346 | 1582.1 | partial/partial |

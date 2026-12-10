@@ -1,0 +1,369 @@
+year,scenario,grade_needed,te_t
+2024,actual,5N,87.5
+2024,actual,5N-6N,954.0
+2024,actual,6N-7N,105.5
+2024,actual,up to 4N (2N-4N),157.0
+2025,actual,5N,92.5
+2025,actual,5N-6N,956.0
+2025,actual,6N-7N,111.5
+2025,actual,up to 4N (2N-4N),157.0
+2026,base,5N,97.1
+2026,base,5N-6N,997.0
+2026,base,6N-7N,117.6
+2026,base,up to 4N (2N-4N),156.7
+2026,high,5N,80.7
+2026,high,5N-6N,1114.0
+2026,high,6N-7N,142.4
+2026,high,up to 4N (2N-4N),157.6
+2026,low,5N,112.4
+2026,low,5N-6N,908.0
+2026,low,6N-7N,94.7
+2026,low,up to 4N (2N-4N),155.8
+2026,stress_captive_low,5N,97.1
+2026,stress_captive_low,5N-6N,997.0
+2026,stress_captive_low,6N-7N,117.6
+2026,stress_captive_low,up to 4N (2N-4N),156.7
+2026,stress_crucible_full,5N,97.1
+2026,stress_crucible_full,5N-6N,997.0
+2026,stress_crucible_full,6N-7N,117.6
+2026,stress_crucible_full,up to 4N (2N-4N),156.7
+2026,stress_joint_tight,5N,100.8
+2026,stress_joint_tight,5N-6N,1114.0
+2026,stress_joint_tight,6N-7N,122.2
+2026,stress_joint_tight,up to 4N (2N-4N),157.6
+2026,stress_korea_excluded,5N,97.1
+2026,stress_korea_excluded,5N-6N,997.0
+2026,stress_korea_excluded,6N-7N,117.6
+2026,stress_korea_excluded,up to 4N (2N-4N),156.7
+2026,stress_low_cdte_intensity,5N,97.1
+2026,stress_low_cdte_intensity,5N-6N,665.0
+2026,stress_low_cdte_intensity,6N-7N,117.6
+2026,stress_low_cdte_intensity,up to 4N (2N-4N),156.7
+2026,stress_low_scrap_recovery,5N,97.1
+2026,stress_low_scrap_recovery,5N-6N,997.0
+2026,stress_low_scrap_recovery,6N-7N,117.6
+2026,stress_low_scrap_recovery,up to 4N (2N-4N),156.7
+2027,base,5N,101.9
+2027,base,5N-6N,1091.0
+2027,base,6N-7N,123.9
+2027,base,up to 4N (2N-4N),157.0
+2027,high,5N,88.1
+2027,high,5N-6N,1322.0
+2027,high,6N-7N,156.3
+2027,high,up to 4N (2N-4N),160.0
+2027,low,5N,113.0
+2027,low,5N-6N,884.0
+2027,low,6N-7N,95.5
+2027,low,up to 4N (2N-4N),153.6
+2027,stress_captive_low,5N,101.9
+2027,stress_captive_low,5N-6N,1091.0
+2027,stress_captive_low,6N-7N,123.9
+2027,stress_captive_low,up to 4N (2N-4N),157.0
+2027,stress_crucible_full,5N,101.9
+2027,stress_crucible_full,5N-6N,1091.0
+2027,stress_crucible_full,6N-7N,123.9
+2027,stress_crucible_full,up to 4N (2N-4N),157.0
+2027,stress_joint_tight,5N,110.2
+2027,stress_joint_tight,5N-6N,1322.0
+2027,stress_joint_tight,6N-7N,134.2
+2027,stress_joint_tight,up to 4N (2N-4N),160.0
+2027,stress_korea_excluded,5N,101.9
+2027,stress_korea_excluded,5N-6N,1091.0
+2027,stress_korea_excluded,6N-7N,123.9
+2027,stress_korea_excluded,up to 4N (2N-4N),157.0
+2027,stress_low_cdte_intensity,5N,101.9
+2027,stress_low_cdte_intensity,5N-6N,727.7
+2027,stress_low_cdte_intensity,6N-7N,123.9
+2027,stress_low_cdte_intensity,up to 4N (2N-4N),157.0
+2027,stress_low_scrap_recovery,5N,101.9
+2027,stress_low_scrap_recovery,5N-6N,1091.0
+2027,stress_low_scrap_recovery,6N-7N,123.9
+2027,stress_low_scrap_recovery,up to 4N (2N-4N),157.0
+2028,base,5N,105.8
+2028,base,5N-6N,1039.6
+2028,base,6N-7N,129.2
+2028,base,up to 4N (2N-4N),155.8
+2028,high,5N,98.4
+2028,high,5N-6N,1456.7
+2028,high,6N-7N,175.2
+2028,high,up to 4N (2N-4N),167.4
+2028,low,5N,113.8
+2028,low,5N-6N,807.9
+2028,low,6N-7N,96.6
+2028,low,up to 4N (2N-4N),151.8
+2028,stress_captive_low,5N,105.8
+2028,stress_captive_low,5N-6N,1039.6
+2028,stress_captive_low,6N-7N,129.2
+2028,stress_captive_low,up to 4N (2N-4N),155.8
+2028,stress_crucible_full,5N,105.8
+2028,stress_crucible_full,5N-6N,1039.6
+2028,stress_crucible_full,6N-7N,129.2
+2028,stress_crucible_full,up to 4N (2N-4N),155.8
+2028,stress_joint_tight,5N,123.0
+2028,stress_joint_tight,5N-6N,1456.7
+2028,stress_joint_tight,6N-7N,150.6
+2028,stress_joint_tight,up to 4N (2N-4N),167.4
+2028,stress_korea_excluded,5N,105.8
+2028,stress_korea_excluded,5N-6N,1039.6
+2028,stress_korea_excluded,6N-7N,129.2
+2028,stress_korea_excluded,up to 4N (2N-4N),155.8
+2028,stress_low_cdte_intensity,5N,105.8
+2028,stress_low_cdte_intensity,5N-6N,693.4
+2028,stress_low_cdte_intensity,6N-7N,129.2
+2028,stress_low_cdte_intensity,up to 4N (2N-4N),155.8
+2028,stress_low_scrap_recovery,5N,105.8
+2028,stress_low_scrap_recovery,5N-6N,1039.6
+2028,stress_low_scrap_recovery,6N-7N,129.2
+2028,stress_low_scrap_recovery,up to 4N (2N-4N),155.8
+2029,base,5N,111.7
+2029,base,5N-6N,1017.4
+2029,base,6N-7N,136.8
+2029,base,up to 4N (2N-4N),157.7
+2029,high,5N,106.0
+2029,high,5N-6N,1578.3
+2029,high,6N-7N,189.3
+2029,high,up to 4N (2N-4N),169.8
+2029,low,5N,115.1
+2029,low,5N-6N,736.3
+2029,low,6N-7N,98.2
+2029,low,up to 4N (2N-4N),150.4
+2029,stress_captive_low,5N,111.7
+2029,stress_captive_low,5N-6N,1017.4
+2029,stress_captive_low,6N-7N,136.8
+2029,stress_captive_low,up to 4N (2N-4N),157.7
+2029,stress_crucible_full,5N,111.7
+2029,stress_crucible_full,5N-6N,1017.4
+2029,stress_crucible_full,6N-7N,136.8
+2029,stress_crucible_full,up to 4N (2N-4N),157.7
+2029,stress_joint_tight,5N,132.6
+2029,stress_joint_tight,5N-6N,1578.3
+2029,stress_joint_tight,6N-7N,162.8
+2029,stress_joint_tight,up to 4N (2N-4N),169.8
+2029,stress_korea_excluded,5N,111.7
+2029,stress_korea_excluded,5N-6N,1017.4
+2029,stress_korea_excluded,6N-7N,136.8
+2029,stress_korea_excluded,up to 4N (2N-4N),157.7
+2029,stress_low_cdte_intensity,5N,111.7
+2029,stress_low_cdte_intensity,5N-6N,678.6
+2029,stress_low_cdte_intensity,6N-7N,136.8
+2029,stress_low_cdte_intensity,up to 4N (2N-4N),157.7
+2029,stress_low_scrap_recovery,5N,111.7
+2029,stress_low_scrap_recovery,5N-6N,1017.4
+2029,stress_low_scrap_recovery,6N-7N,136.8
+2029,stress_low_scrap_recovery,up to 4N (2N-4N),157.7
+2030,base,5N,118.0
+2030,base,5N-6N,997.0
+2030,base,6N-7N,145.0
+2030,base,up to 4N (2N-4N),160.0
+2030,high,5N,114.0
+2030,high,5N-6N,1706.0
+2030,high,6N-7N,204.0
+2030,high,up to 4N (2N-4N),173.0
+2030,low,5N,116.4
+2030,low,5N-6N,664.0
+2030,low,6N-7N,99.6
+2030,low,up to 4N (2N-4N),149.0
+2030,stress_captive_low,5N,118.0
+2030,stress_captive_low,5N-6N,997.0
+2030,stress_captive_low,6N-7N,145.0
+2030,stress_captive_low,up to 4N (2N-4N),160.0
+2030,stress_crucible_full,5N,118.0
+2030,stress_crucible_full,5N-6N,997.0
+2030,stress_crucible_full,6N-7N,145.0
+2030,stress_crucible_full,up to 4N (2N-4N),160.0
+2030,stress_joint_tight,5N,142.5
+2030,stress_joint_tight,5N-6N,1706.0
+2030,stress_joint_tight,6N-7N,175.5
+2030,stress_joint_tight,up to 4N (2N-4N),173.0
+2030,stress_korea_excluded,5N,118.0
+2030,stress_korea_excluded,5N-6N,997.0
+2030,stress_korea_excluded,6N-7N,145.0
+2030,stress_korea_excluded,up to 4N (2N-4N),160.0
+2030,stress_low_cdte_intensity,5N,118.0
+2030,stress_low_cdte_intensity,5N-6N,665.0
+2030,stress_low_cdte_intensity,6N-7N,145.0
+2030,stress_low_cdte_intensity,up to 4N (2N-4N),160.0
+2030,stress_low_scrap_recovery,5N,118.0
+2030,stress_low_scrap_recovery,5N-6N,997.0
+2030,stress_low_scrap_recovery,6N-7N,145.0
+2030,stress_low_scrap_recovery,up to 4N (2N-4N),160.0
+2031,base,5N,124.1
+2031,base,5N-6N,963.1
+2031,base,6N-7N,153.0
+2031,base,up to 4N (2N-4N),160.2
+2031,high,5N,126.3
+2031,high,5N-6N,1767.9
+2031,high,6N-7N,227.7
+2031,high,up to 4N (2N-4N),176.5
+2031,low,5N,116.0
+2031,low,5N-6N,599.9
+2031,low,6N-7N,99.8
+2031,low,up to 4N (2N-4N),145.3
+2031,stress_captive_low,5N,124.1
+2031,stress_captive_low,5N-6N,963.1
+2031,stress_captive_low,6N-7N,153.0
+2031,stress_captive_low,up to 4N (2N-4N),160.2
+2031,stress_crucible_full,5N,124.1
+2031,stress_crucible_full,5N-6N,963.1
+2031,stress_crucible_full,6N-7N,153.0
+2031,stress_crucible_full,up to 4N (2N-4N),160.2
+2031,stress_joint_tight,5N,157.9
+2031,stress_joint_tight,5N-6N,1767.9
+2031,stress_joint_tight,6N-7N,196.1
+2031,stress_joint_tight,up to 4N (2N-4N),176.5
+2031,stress_korea_excluded,5N,124.1
+2031,stress_korea_excluded,5N-6N,963.1
+2031,stress_korea_excluded,6N-7N,153.0
+2031,stress_korea_excluded,up to 4N (2N-4N),160.2
+2031,stress_low_cdte_intensity,5N,124.1
+2031,stress_low_cdte_intensity,5N-6N,642.4
+2031,stress_low_cdte_intensity,6N-7N,153.0
+2031,stress_low_cdte_intensity,up to 4N (2N-4N),160.2
+2031,stress_low_scrap_recovery,5N,124.1
+2031,stress_low_scrap_recovery,5N-6N,963.1
+2031,stress_low_scrap_recovery,6N-7N,153.0
+2031,stress_low_scrap_recovery,up to 4N (2N-4N),160.2
+2032,base,5N,130.2
+2032,base,5N-6N,930.0
+2032,base,6N-7N,161.0
+2032,base,up to 4N (2N-4N),160.6
+2032,high,5N,138.6
+2032,high,5N-6N,1829.1
+2032,high,6N-7N,251.2
+2032,high,up to 4N (2N-4N),179.9
+2032,low,5N,115.3
+2032,low,5N-6N,536.5
+2032,low,6N-7N,99.8
+2032,low,up to 4N (2N-4N),141.5
+2032,stress_captive_low,5N,130.2
+2032,stress_captive_low,5N-6N,930.0
+2032,stress_captive_low,6N-7N,161.0
+2032,stress_captive_low,up to 4N (2N-4N),160.6
+2032,stress_crucible_full,5N,130.2
+2032,stress_crucible_full,5N-6N,930.0
+2032,stress_crucible_full,6N-7N,161.0
+2032,stress_crucible_full,up to 4N (2N-4N),160.6
+2032,stress_joint_tight,5N,173.2
+2032,stress_joint_tight,5N-6N,1829.1
+2032,stress_joint_tight,6N-7N,216.6
+2032,stress_joint_tight,up to 4N (2N-4N),179.9
+2032,stress_korea_excluded,5N,130.2
+2032,stress_korea_excluded,5N-6N,930.0
+2032,stress_korea_excluded,6N-7N,161.0
+2032,stress_korea_excluded,up to 4N (2N-4N),160.6
+2032,stress_low_cdte_intensity,5N,130.2
+2032,stress_low_cdte_intensity,5N-6N,620.3
+2032,stress_low_cdte_intensity,6N-7N,161.0
+2032,stress_low_cdte_intensity,up to 4N (2N-4N),160.6
+2032,stress_low_scrap_recovery,5N,130.2
+2032,stress_low_scrap_recovery,5N-6N,930.0
+2032,stress_low_scrap_recovery,6N-7N,161.0
+2032,stress_low_scrap_recovery,up to 4N (2N-4N),160.6
+2033,base,5N,136.1
+2033,base,5N-6N,895.8
+2033,base,6N-7N,168.8
+2033,base,up to 4N (2N-4N),160.7
+2033,high,5N,149.8
+2033,high,5N-6N,1876.7
+2033,high,6N-7N,272.9
+2033,high,up to 4N (2N-4N),182.0
+2033,low,5N,116.7
+2033,low,5N-6N,483.6
+2033,low,6N-7N,101.5
+2033,low,up to 4N (2N-4N),140.2
+2033,stress_captive_low,5N,136.1
+2033,stress_captive_low,5N-6N,895.8
+2033,stress_captive_low,6N-7N,168.8
+2033,stress_captive_low,up to 4N (2N-4N),160.7
+2033,stress_crucible_full,5N,136.1
+2033,stress_crucible_full,5N-6N,895.8
+2033,stress_crucible_full,6N-7N,168.8
+2033,stress_crucible_full,up to 4N (2N-4N),160.7
+2033,stress_joint_tight,5N,187.2
+2033,stress_joint_tight,5N-6N,1876.7
+2033,stress_joint_tight,6N-7N,235.5
+2033,stress_joint_tight,up to 4N (2N-4N),182.0
+2033,stress_korea_excluded,5N,136.1
+2033,stress_korea_excluded,5N-6N,895.8
+2033,stress_korea_excluded,6N-7N,168.8
+2033,stress_korea_excluded,up to 4N (2N-4N),160.7
+2033,stress_low_cdte_intensity,5N,136.1
+2033,stress_low_cdte_intensity,5N-6N,597.5
+2033,stress_low_cdte_intensity,6N-7N,168.8
+2033,stress_low_cdte_intensity,up to 4N (2N-4N),160.7
+2033,stress_low_scrap_recovery,5N,136.1
+2033,stress_low_scrap_recovery,5N-6N,895.8
+2033,stress_low_scrap_recovery,6N-7N,168.8
+2033,stress_low_scrap_recovery,up to 4N (2N-4N),160.7
+2034,base,5N,144.4
+2034,base,5N-6N,877.0
+2034,base,6N-7N,179.5
+2034,base,up to 4N (2N-4N),163.6
+2034,high,5N,163.0
+2034,high,5N-6N,1950.6
+2034,high,6N-7N,298.3
+2034,high,up to 4N (2N-4N),186.6
+2034,low,5N,119.2
+2034,low,5N-6N,434.3
+2034,low,6N-7N,104.3
+2034,low,up to 4N (2N-4N),140.2
+2034,stress_captive_low,5N,144.4
+2034,stress_captive_low,5N-6N,877.0
+2034,stress_captive_low,6N-7N,179.5
+2034,stress_captive_low,up to 4N (2N-4N),163.6
+2034,stress_crucible_full,5N,144.4
+2034,stress_crucible_full,5N-6N,877.0
+2034,stress_crucible_full,6N-7N,179.5
+2034,stress_crucible_full,up to 4N (2N-4N),163.6
+2034,stress_joint_tight,5N,203.8
+2034,stress_joint_tight,5N-6N,1950.6
+2034,stress_joint_tight,6N-7N,257.6
+2034,stress_joint_tight,up to 4N (2N-4N),186.6
+2034,stress_korea_excluded,5N,144.4
+2034,stress_korea_excluded,5N-6N,877.0
+2034,stress_korea_excluded,6N-7N,179.5
+2034,stress_korea_excluded,up to 4N (2N-4N),163.6
+2034,stress_low_cdte_intensity,5N,144.4
+2034,stress_low_cdte_intensity,5N-6N,585.0
+2034,stress_low_cdte_intensity,6N-7N,179.5
+2034,stress_low_cdte_intensity,up to 4N (2N-4N),163.6
+2034,stress_low_scrap_recovery,5N,144.4
+2034,stress_low_scrap_recovery,5N-6N,877.0
+2034,stress_low_scrap_recovery,6N-7N,179.5
+2034,stress_low_scrap_recovery,up to 4N (2N-4N),163.6
+2035,base,5N,150.5
+2035,base,5N-6N,844.0
+2035,base,6N-7N,187.5
+2035,base,up to 4N (2N-4N),164.0
+2035,high,5N,175.2
+2035,high,5N-6N,2011.0
+2035,high,6N-7N,321.8
+2035,high,up to 4N (2N-4N),190.0
+2035,low,5N,122.4
+2035,low,5N-6N,386.0
+2035,low,6N-7N,107.6
+2035,low,up to 4N (2N-4N),141.0
+2035,stress_captive_low,5N,150.5
+2035,stress_captive_low,5N-6N,844.0
+2035,stress_captive_low,6N-7N,187.5
+2035,stress_captive_low,up to 4N (2N-4N),164.0
+2035,stress_crucible_full,5N,150.5
+2035,stress_crucible_full,5N-6N,844.0
+2035,stress_crucible_full,6N-7N,187.5
+2035,stress_crucible_full,up to 4N (2N-4N),164.0
+2035,stress_joint_tight,5N,219.0
+2035,stress_joint_tight,5N-6N,2011.0
+2035,stress_joint_tight,6N-7N,278.0
+2035,stress_joint_tight,up to 4N (2N-4N),190.0
+2035,stress_korea_excluded,5N,150.5
+2035,stress_korea_excluded,5N-6N,844.0
+2035,stress_korea_excluded,6N-7N,187.5
+2035,stress_korea_excluded,up to 4N (2N-4N),164.0
+2035,stress_low_cdte_intensity,5N,150.5
+2035,stress_low_cdte_intensity,5N-6N,562.9
+2035,stress_low_cdte_intensity,6N-7N,187.5
+2035,stress_low_cdte_intensity,up to 4N (2N-4N),164.0
+2035,stress_low_scrap_recovery,5N,150.5
+2035,stress_low_scrap_recovery,5N-6N,844.0
+2035,stress_low_scrap_recovery,6N-7N,187.5
+2035,stress_low_scrap_recovery,up to 4N (2N-4N),164.0

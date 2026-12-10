@@ -1,96 +1,96 @@
 year,scenario,side,coverage_status,source_ids,gap_id,notes
-2012,actual,supply,partial,S0081;S0080;S0069,,"Country lines only; world totals ranges; missing US, Korea, non-reporting producers"
-2010,actual,supply,partial,S0081;S0080;S0069,,"Country lines only; world totals ranges; missing US, Korea, non-reporting producers"
 2011,actual,supply,partial,S0081;S0080;S0069,,"Country lines only; world totals ranges; missing US, Korea, non-reporting producers"
-2015,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2023,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2019,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2016,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2022,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2017,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2021,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2010,actual,supply,partial,S0081;S0080;S0069,,"Country lines only; world totals ranges; missing US, Korea, non-reporting producers"
+2012,actual,supply,partial,S0081;S0080;S0069,,"Country lines only; world totals ranges; missing US, Korea, non-reporting producers"
 2020,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2024,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2014,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
 2025,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
 2013,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2014,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2022,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2017,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2023,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2016,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2019,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2024,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
 2018,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
-2012,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2015,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2023,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2010,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2021,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
+2015,actual,supply,partial,S0001;S0070;S0012;S8001;S8002;S8003,,"Missing US Cu2Te, Germany, Belgium, LS MnM, Japan split, Philippines, India, Indonesia, Chile, Australia (MCS 2026 fn 8); Korea Zinc from 2022; captive loop from 2024"
 2011,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2016,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2017,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2019,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2021,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2022,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
 2020,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2013,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
 2014,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2015,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2022,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2017,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2023,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2016,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2010,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2019,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
 2018,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
-2024,actual,demand,partial,S0001,,WP2 gross; phase-change and other-emerging withheld (~4 t)
+2021,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2013,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
+2012,actual,demand,unknown,S8512,,No independent consumption series (G852); 2022 anchor exhibits only
 2025,actual,demand,partial,S0001,,WP2 gross; phase-change and other-emerging withheld (~4 t)
-2031,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2026,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2034,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2027,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2032,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2033,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2029,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2035,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2030,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2028,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2031,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2026,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2034,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2027,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2024,actual,demand,partial,S0001,,WP2 gross; phase-change and other-emerging withheld (~4 t)
 2032,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2033,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2029,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2035,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2026,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2027,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2034,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2030,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2033,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2035,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2029,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2031,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2028,high,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2031,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2026,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2034,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2027,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2032,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2033,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2029,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2035,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2026,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2027,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2034,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2030,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2033,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2035,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2029,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2031,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2028,base,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
-2031,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2026,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2034,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2027,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2032,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2033,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2029,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2035,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2030,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2028,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2031,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2026,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2034,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2027,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2032,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2026,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2027,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2034,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2030,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2033,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2035,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2029,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2031,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
+2028,low,supply,partial,S0001;S0017,,"Blank rows F4A-002, F4A-003, R0001, R0002, R0006, R0010, M0002; speculative excluded. Save step: scenarios written as low;base;high ('all' would also create empty 2026-2035 actual cells); stress cases keep the default partial"
 2032,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2033,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2029,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2035,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2026,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2027,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2034,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2030,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2033,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2035,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2029,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2031,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2028,high,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2031,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2026,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2034,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2027,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2032,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2033,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2029,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
-2035,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2026,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2027,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2034,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2030,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2033,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2035,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2029,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2031,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2028,base,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2032,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2026,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2027,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2034,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2030,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2033,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2035,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2029,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2031,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
+2028,low,demand,partial,S8016,,Withheld lines; stockpile purchases not in WP2 (G809). Save step: scenarios written as low;base;high
 2030,stress_low_scrap_recovery,supply,partial,,,"default (wp8_build): 13 counted rows, 3 without a value"
 2035,stress_low_scrap_recovery,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
 2026,stress_low_scrap_recovery,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
@@ -141,6 +141,16 @@ year,scenario,side,coverage_status,source_ids,gap_id,notes
 2033,stress_joint_tight,supply,partial,,,"default (wp8_build): 10 counted rows, 2 without a value"
 2034,stress_joint_tight,supply,partial,,,"default (wp8_build): 10 counted rows, 2 without a value"
 2035,stress_joint_tight,supply,partial,,,"default (wp8_build): 10 counted rows, 2 without a value"
+2030,stress_captive_low,supply,partial,,,"default (wp8_build): 13 counted rows, 3 without a value"
+2035,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2026,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2027,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2028,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2029,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2031,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2032,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2033,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
+2034,stress_captive_low,supply,partial,,,"default (wp8_build): 12 counted rows, 2 without a value"
 2026,stress_low_scrap_recovery,demand,partial,,,"default (wp8_build): 11 counted rows, 2 without a value"
 2027,stress_low_scrap_recovery,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
 2030,stress_low_scrap_recovery,demand,partial,,,"default (wp8_build): 11 counted rows, 2 without a value"
@@ -191,3 +201,13 @@ year,scenario,side,coverage_status,source_ids,gap_id,notes
 2032,stress_joint_tight,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
 2033,stress_joint_tight,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
 2034,stress_joint_tight,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2026,stress_captive_low,demand,partial,,,"default (wp8_build): 11 counted rows, 2 without a value"
+2027,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2030,stress_captive_low,demand,partial,,,"default (wp8_build): 11 counted rows, 2 without a value"
+2035,stress_captive_low,demand,partial,,,"default (wp8_build): 11 counted rows, 2 without a value"
+2028,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2029,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2031,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2032,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2033,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
+2034,stress_captive_low,demand,partial,,,"default (wp8_build): 8 counted rows, 2 without a value"
