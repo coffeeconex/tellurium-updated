@@ -1,1 +1,2 @@
 lever_id,parameter,baseline,trial,unit,value_type,source_ids,page_ref,gap_id,notes
+L-KOREA,"Korea Zinc refined Te output, base case",150,150,t/yr,assumption,S8559;S8560,,G853,"Edit trial in Excel (e.g. 0, 100, 176, 200, 215) to rescale the base Korea line 2026-2035 in Live_Scenarios"
