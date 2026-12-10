@@ -3,20 +3,22 @@
 usage: python 05_data/scripts/wp8_build.py <Tellurium_2035 root> [--decisions PATH]
 
 Reads
-  05_data/clean/supply.csv                       candidate supply rows (WP3-WP5, merged by merge_load.py)
+  04_research/WP3..WP7 latest folders, WPx_supply.csv   candidate supply rows (never WP8's own output)
   04_research/WP2_*/supporting_demand_annual.csv  annual demand (latest WP2 folder)
   04_research/WP1_*/supporting_production_preferred.csv  preferred historical world output
   04_research/WP8_integration/supporting_decisions.csv   WP8 rules (step 2a; see WP8 prompt)
 Writes (04_research/WP8_integration/)
-  WP8_demand.csv, WP8_supply.csv, WP8_coverage.csv, supporting_build_report.md
+  WP8_demand.csv, WP8_supply.csv, WP8_coverage.csv, supporting_demand_history.csv, supporting_build_report.md
 
 Built-in rules (each can be overridden by a decision):
   * Demand: one demand_id per application x region (D-<application>-<region>). Rows WP2 marked
     derived (interpolated) take their source_ids from the same application's sourced rows.
-  * History before 2025 (scenario actual): world refined output from WP1's preferred series as one
-    flow (F1-WORLD, stage REF). Candidate mine and refinery rows for those years are dropped, because
-    USGS world output already includes them (Sweden's Kankberg is in the USGS refinery table).
+  * History 2010-2024 (scenario actual): one line per country from WP1 observations (WP1's preferred series
+    for China; WP3 actuals for Sweden/Kankberg), plus a derived "other countries" line up to WP1's preferred
+    world total. Multiple values per country-year: WP1 preferred/latest revision, then best grade, then
+    document over snippet; remaining ties are flagged. Candidate pre-2025 mine/refinery rows are replaced.
     Recycling rows (stage SEC) are kept: they are outside the USGS series.
+  * End-use history 2010-2023: written to supporting_demand_history.csv for exhibits only (not model demand).
   * 2025 onward: candidate supply rows by country/asset. Missing flow_id -> F8-<source>-<asset|country|region>;
     missing stage -> SEC for recycling, otherwise REF; missing count_in_balance -> yes;
     missing access -> unknown; missing qualification -> unknown.
@@ -101,6 +103,26 @@ def scenarios(spec, allowed):
     return set(allowed) if spec in ("", "all") else {s.strip() for s in spec.split(";")}
 
 
+def candidate_supply(root):
+    """Supply rows from each WP's latest folder (WP3-WP7), never from WP8's own output."""
+    best = {}
+    for d in glob.glob(os.path.join(root, "04_research", "WP*_*")):
+        name = os.path.basename(d)
+        wp = name.split("_")[0]
+        if wp == "WP8" or not os.path.isdir(d):
+            continue
+        m = re.search(r"_v(\d+)$", name)
+        v = int(m.group(1)) if m else 1
+        if wp not in best or v > best[wp][0]:
+            best[wp] = (v, d)
+    out = []
+    for wp, (v, d) in sorted(best.items()):
+        p = os.path.join(d, f"{wp}_supply.csv")
+        if os.path.exists(p):
+            out += rows(p)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("root")
@@ -155,19 +177,67 @@ def main():
 
     # ---------- supply ----------
     supply = []
+    # History before 2025: WP1 country series + residual to WP1's preferred world total (A2)
     hist = rows(latest(root, "WP1", "supporting_production_preferred.csv"))
-    for r in hist:
-        if r["country"] != "World" or int(r["year"]) >= 2025:
-            continue
-        v = r["preferred_t"]
-        note = f"WP1 preferred world refined output ({r['preferred_source']}); range {r['value_low']}-{r['value_high']}" \
-            if not v else f"WP1 preferred world refined output ({r['preferred_source']})"
-        supply.append(dict(year=r["year"], scenario="actual", supply_source="cu_refinery_existing", region="World",
-                           output_t=v, value_type=r["value_type"] or "reported", source_ids=r["source_ids"],
-                           confidence=r["confidence"], notes=note + "; " + r.get("notes", ""), flow_id="F1-WORLD",
-                           stage="REF", count_in_balance="yes", qualification="unknown", access="unknown"))
+    pref = {(r["country"], r["year"]): r for r in hist}
+    obs = [r for r in rows(os.path.join(root, "05_data", "clean", "observations.csv"))
+           if r.get("metric") == "refinery production" and r.get("country") not in ("", "World")
+           and r.get("scenario", "actual") == "actual" and r["year"].isdigit() and int(r["year"]) < 2025]
+    rank = {"A": 0, "B": 1, "C": 2, "D": 3, "": 4}
+    by_cy = defaultdict(list)
+    for r in obs:
+        by_cy[(r["country"], r["year"])].append(r)
+    mines_hist = {}  # Sweden (Kankberg) is in the USGS refinery table: use WP3's actual rows as its country line
+    for r in candidate_supply(root):
+        if r["supply_source"] == "mine_primary" and r["scenario"] == "actual" and int(r["year"]) < 2025 and num(r["output_t"]) is not None:
+            mines_hist[(r["country"], r["year"])] = r
+    ties = 0
+    for y in range(2010, 2025):
+        y = str(y); total = 0.0; parts = []
+        countries = sorted({c for c, yy in by_cy if yy == y} | {c for c, yy in pref if yy == y and c != "World"}
+                           | {c for c, yy in mines_hist if yy == y})
+        for c in countries:
+            if (c, y) in pref and pref[(c, y)]["preferred_t"]:
+                r = pref[(c, y)]
+                val, vt, src, conf, why = r["preferred_t"], r["value_type"] or "reported", r["source_ids"], r["confidence"], f"WP1 preferred ({r['preferred_source']})"
+            elif (c, y) in mines_hist:
+                r = mines_hist[(c, y)]
+                val, vt, src, conf, why = r["output_t"], r["value_type"] or "reported", r["source_ids"], r["confidence"], "WP3 mine actual (in USGS refinery table)"
+            else:
+                cands = by_cy.get((c, y), [])
+                if not cands:
+                    continue
+                key = lambda r: (0 if re.search(r"pref|latest USGS revision", r["notes"], re.I) else 1,
+                                 rank.get(r["confidence"], 4), 1 if "snippet" in r["notes"] else 0)
+                cands = sorted(cands, key=key)
+                best = cands[0]
+                others = sorted({x["value"] for x in cands[1:] if x["value"] != best["value"]})
+                tie = len(cands) > 1 and key(cands[1]) == key(best) and cands[1]["value"] != best["value"]
+                ties += tie
+                val, vt, src, conf = best["value"], best["value_type"] or "reported", best["source_ids"], best["confidence"]
+                why = f"WP1 observation {best['obs_id']}" + (f"; alternatives {', '.join(others)}" if others else "") + ("; TIE - review in 2a" if tie else "")
+            if num(val) is None:
+                continue
+            total += num(val); parts.append(c)
+            supply.append(dict(year=y, scenario="actual", supply_source="cu_refinery_existing", country=c,
+                               output_t=val, value_type=vt, source_ids=src, confidence=conf,
+                               notes=f"history: {why} (wp8_build)", flow_id="F1-" + slug(c), stage="REF",
+                               count_in_balance="yes", qualification="unknown", access="unknown"))
+        w = pref.get(("World", y))
+        if w and w["preferred_t"]:
+            resid = num(w["preferred_t"]) - total
+            if resid > 0.5:
+                supply.append(dict(year=y, scenario="actual", supply_source="cu_refinery_existing", region="Rest of world",
+                                   output_t=fmt(resid), value_type="derived", source_ids=w["source_ids"], confidence="D",
+                                   notes=f"history: WP1 preferred world {w['preferred_t']} t minus {len(parts)} country lines; unattributed countries (wp8_build)",
+                                   flow_id="F1-OTHER", stage="REF", count_in_balance="yes", qualification="unknown", access="unknown"))
+            elif resid < -0.5:
+                log.append(f"History {y}: country lines exceed WP1 world total by {-resid:.0f} t - review in 2a")
+        elif w:
+            log.append(f"History {y}: WP1 world total is a range ({w['value_low']}-{w['value_high']} t); country lines only, coverage partial")
+    log.append(f"History 2010-2024: country lines from WP1/WP3 plus residual to WP1 world total; {ties} ties flagged for 2a")
     dropped = 0
-    for r in rows(os.path.join(root, "05_data", "clean", "supply.csv")):
+    for r in candidate_supply(root):
         s = {f: r.get(f, "") for f in SUPPLY_F}
         recycling = s["supply_source"].startswith("recycling")
         if s["scenario"] == "actual" and int(s["year"]) < 2025 and not recycling:
@@ -180,8 +250,43 @@ def main():
         s["access"] = s["access"] or "unknown"
         s["qualification"] = s["qualification"] or "unknown"
         supply.append(s)
-    log.append(f"Supply: {len(supply)} rows ({sum(1 for s in supply if s['flow_id'] == 'F1-WORLD')} WP1 history rows; "
-               f"{dropped} pre-2025 candidate mine/refinery rows dropped as inside the USGS world total)")
+    log.append(f"Supply: {len(supply)} rows ({sum(1 for s in supply if s['flow_id'].startswith('F1-'))} history rows; "
+               f"{dropped} pre-2025 candidate rows replaced by the history lines)")
+
+    # A1: end-use history 2010-2023 for exhibits only (NOT model demand: it is built from production, so a
+    # balance against it would be ~0 by construction). Replaced by independent consumption data when sourced.
+    SHARES = {  # USGS end-use split; stale after 2012 (published unchanged to 2023)
+        "2010": ("O0336;O0337;O0338;O0339", "S0070", {"cdte_pv": 40, "thermoelectric": 30, "metallurgical": 15, "other": 15}),
+        "2012": ("O0331;O0332;O0333;O0334;O0335", "S0069", {"cdte_pv": 40, "thermoelectric": 30, "metallurgical": 15, "rubber_chemical": 5, "other": 10}),
+    }
+    hist_tot = defaultdict(float)
+    for r in supply:
+        if r["flow_id"].startswith("F1-") and num(r["output_t"]) is not None:
+            hist_tot[r["year"]] += num(r["output_t"])
+    eu = []
+    for y in sorted(hist_tot):
+        if int(y) > 2023:
+            continue
+        obs_ids, src, shares = SHARES["2010"] if int(y) < 2012 else SHARES["2012"]
+        w = pref.get(("World", y), {})
+        lo, hi = num(w.get("value_low")), num(w.get("value_high"))
+        ranged = not w.get("preferred_t") and lo is not None and hi is not None
+        for app, sh in shares.items():
+            eu.append(dict(year=y, application=app,
+                           te_t="" if ranged else fmt(round(hist_tot[y] * sh / 100, 1)),
+                           te_t_low=fmt(round(lo * sh / 100, 1)) if ranged else "",
+                           te_t_high=fmt(round(hi * sh / 100, 1)) if ranged else "", share_pct=sh,
+                           refined_output_basis=(f"WP1 world range {w['value_low']}-{w['value_high']} t" if ranged
+                                                 else f"{fmt(hist_tot[y])} t identified refined output"),
+                           share_obs_ids=obs_ids, source_ids=src if not ranged else f"{src};{w.get('source_ids', '')}",
+                           value_type="estimate", confidence="D",
+                           notes="apparent use = identified refined output x USGS end-use share; excludes captive recycling and stock change"
+                                 + ("; 2023 alternative: solar ~50% (O0342, C)" if y == "2023" else "")
+                                 + ("; share split stale after 2012 (USGS)" if int(y) > 2012 else "")))
+    with open(os.path.join(out, "supporting_demand_history.csv"), "w", encoding="utf-8", newline="") as f:
+        flds = "year application te_t te_t_low te_t_high share_pct refined_output_basis share_obs_ids source_ids value_type confidence notes".split()
+        w = csv.DictWriter(f, fieldnames=flds); w.writeheader(); w.writerows(eu)
+    log.append(f"End-use history 2010-2023 (exhibits only, not in Balance): {len(eu)} rows -> supporting_demand_history.csv")
 
     coverage = OrderedDict()
     allowed_years = [str(y) for y in range(2010, 2036)]

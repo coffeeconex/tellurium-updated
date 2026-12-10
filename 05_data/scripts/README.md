@@ -23,4 +23,4 @@ The build refreshes clean CSVs and working workbook tabs. Only reviewed WP8 rows
 
 ## WP8 build (step 2b)
 
-`python 05_data/scripts/wp8_build.py .` reads the candidate rows (`05_data/clean/supply.csv`), WP2's annual demand, WP1's preferred history and `04_research/WP8_integration/supporting_decisions.csv`, and writes WP8_demand, WP8_supply and WP8_coverage plus `supporting_build_report.md`. Then run `merge_load.py` as above. Re-run both whenever a decision or an input changes.
+`python 05_data/scripts/wp8_build.py .` reads the candidate rows (each WP's latest `WPx_supply.csv`, never WP8's own output), WP2's annual demand, WP1's country history and preferred world series, and `04_research/WP8_integration/supporting_decisions.csv`, and writes WP8_demand, WP8_supply and WP8_coverage plus `supporting_build_report.md`. Then run `merge_load.py` as above. Re-run both whenever a decision or an input changes.
