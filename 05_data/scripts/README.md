@@ -31,4 +31,7 @@ The build refreshes clean CSVs and working workbook tabs. Only reviewed WP8 rows
 ## korea_section.py (SC-09 item 4)
 `python 05_data/scripts/korea_section.py <root>` after `merge_load.py`. Writes `supporting_korea_evidence.csv` (12 public statements on Korean tellurium output, with basis and grade) and `supporting_korea_sensitivity.csv` (balance with the Korea line at 0/100/150/176/200/215 t for every year and scenario from 2023). Feeds the report's Korea section.
 
-Build order: `gapfill_merge.py` → `wp8_build.py` → `merge_load.py` → `balance_candidates.py` → `korea_section.py`.
+Build order: `gapfill_merge.py` → `wp8_build.py` → `merge_load.py` → `balance_candidates.py` → `korea_section.py` → `grade_section.py`.
+
+## grade_section.py (SC-11)
+Writes demand by grade needed and 2025 supply by highest grade evidenced from the WP8 model rows and WP8b's grade tables.
