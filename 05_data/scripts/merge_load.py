@@ -202,6 +202,7 @@ def merge(layout, entries):
             prior_wp = Path(prior_origin).parent.name.split("_")[0]
             wp = Path(origin).parent.name.split("_")[0]
             amend = (layout == "refineries" and (prior_wp, wp) == ("WP4a", "WP4b")
+                     or layout in ("refineries", "mines") and wp == "WP8" and prior_wp != wp  # WP8 gap-fill status updates (SC-09)
                      or layout == "participants" and wp == "WP7" and prior_wp != wp
                      or layout == "gaps" and wp != prior_wp)  # a later WP may update any earlier gap (status, workaround)
             if not amend:
