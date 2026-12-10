@@ -329,7 +329,10 @@ def write(name, flds, data):
     with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=flds, extrasaction="ignore"); w.writeheader(); w.writerows(data)
 write("WP8_observations.csv", OBS_F, obs)
-write("WP8_sources.csv", SRC_F, new_src)
+# keep sources written by WP8 step 2a (S8001-S8499) - this script owns S8501+ only
+_prev = os.path.join(OUT, "WP8_sources.csv")
+kept = [r for r in rows(_prev) if re.fullmatch(r"S8[0-4]\d\d", r["source_id"])] if os.path.exists(_prev) else []
+write("WP8_sources.csv", SRC_F, kept + new_src)
 write("WP8_refineries.csv", REF_F, out_ref)
 write("WP8_mines.csv", MINE_F, out_mines)
 write("WP8_participants.csv", PART_F, out_parts)
