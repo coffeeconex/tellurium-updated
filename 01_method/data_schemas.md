@@ -94,7 +94,7 @@ Balance outputs also carry the merchant view (SC-06): `captive_supply_t` (counte
 
 ### WP8 decisions (step 2a → 2b)
 
-`04_research/WP8_integration/supporting_decisions.csv`: `rule_id, action, side, match_field, match_value, years, scenarios, value, set_field, set_value, value_type, source_ids, confidence, notes`. Actions: set, exclude, fill, add, scale, copy_scenario, coverage. `05_data/scripts/wp8_build.py` applies them in order to the candidate rows and writes WP8_demand, WP8_supply and WP8_coverage. Its docstring defines each action.
+`04_research/WP8_integration/supporting_decisions.csv`: `rule_id, action, side, match_field, match_value, years, scenarios, value, set_field, set_value, value_type, source_ids, confidence, notes`. Actions: set, exclude, fill, add, scale, copy_scenario, coverage. `05_data/scripts/wp8_build.py` applies them in order to the candidate rows (each WP's latest `WPx_supply.csv`, never WP8's own output) and writes WP8_demand, WP8_supply, WP8_coverage, `supporting_demand_history.csv` (end-use history for exhibits only; columns year, application, te_t, te_t_low, te_t_high, share_pct, refined_output_basis, share_obs_ids, source_ids, value_type, confidence, notes) and `supporting_build_report.md`. Its docstring defines each action.
 
 ### Gap-fill findings (staging)
 
