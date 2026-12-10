@@ -2,7 +2,14 @@
 
 - Demand: 271 rows from 04_research/WP2_demand_v3/supporting_demand_annual.csv
 - Demand values withheld (no source in WP2): other_emerging, phase_change_memory; 4 t in 2025 - coverage stays partial until sourced
-- Supply: 374 rows (15 WP1 history rows; 11 pre-2025 candidate mine/refinery rows dropped as inside the USGS world total)
+- History 2010: WP1 world total is a range (450-500 t); country lines only, coverage partial
+- History 2011: WP1 world total is a range (500-550 t); country lines only, coverage partial
+- History 2012: WP1 world total is a range (550-600 t); country lines only, coverage partial
+- History 2017: country lines exceed WP1 world total by 43 t - review in 2a
+- History 2018: country lines exceed WP1 world total by 3 t - review in 2a
+- History 2010-2024: country lines from WP1/WP3 plus residual to WP1 world total; 8 ties flagged for 2a
+- Supply: 461 rows (102 history rows; 11 pre-2025 candidate rows replaced by the history lines)
+- End-use history 2010-2023 (exhibits only, not in Balance): 68 rows -> supporting_demand_history.csv
 - D01 fill supply asset_id=M0001 years=2026-2035 scenarios=low;base;high: 27 rows
 - D02 exclude supply probability_class=speculative years=all scenarios=all: 48 rows
 - D03 add supply =F8-CRUCIBLE years=2030-2035 scenarios=high: 6 rows
@@ -15,6 +22,7 @@
 
 | year | scenario | demand_t | supply_t | coverage D/S |
 |---|---|---|---|---|
+| 2010 | actual |  | 89 | unknown/partial |
 | 2015 | actual |  | 411 | unknown/partial |
 | 2020 | actual |  | 814 | unknown/partial |
 | 2024 | actual | 1304 | 1157 | partial/partial |
