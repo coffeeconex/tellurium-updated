@@ -1,0 +1,21 @@
+variable,change_tested,balance_change_2030_t,balance_change_2035_t,price_effect_note
+Joint tightness,High demand + Korea 100 t + scrap 0.65 + no L3/L4/Crucible,-669.2,-1174.4,Strongly bullish; deficit 29% of demand 2035
+CdTe GW deployment (high),"WP2 high GW at base intensity, scrap scaled",-411,-643,Bullish; high price path
+CdTe GW deployment (low),WP2 low GW,182,274,Bearish
+China recovery L1 (high path),WP4b high vs base,110,250,Bearish
+China recovery L1 (low path),WP4b low vs base,-140,-250,Bullish
+CdTe intensity,x0.667 with scrap scaled (D33),278.7,241.1,Bearish; low price path
+Korea Zinc excluded,Line removed,-150,-150,Bullish to 2030
+Korea Zinc at 215 t,2024 actual instead of 150,65,65,Mildly bearish
+Korea Zinc at 100 t / 200 t,Low / high level,-50,-50,+50 t at 200 t
+Thermoelectric growth 9%/yr,WP2 high TE,-49,-137,Mildly bullish
+Thermoelectric growth 1%/yr,WP2 low TE,42,97,Mildly bearish
+Crucible full,110 t from 2030 in base,110,110,Bearish; eases ex-China access
+China recovery L1 +/-10%,L-CHINA-RECOVERY,92,101,Symmetric
+New circuits L4 excluded,No L4,-45,-95,Mildly bullish
+RoW existing L2 high / low,WP4b paths,50,50,Low path -30 / -50
+Manyar L3 excluded,No PTFI circuit,-25,-45,High path +35 / +30
+Kankberg zero,Double-count case (G801),-45,-40,Small
+Scrap recovery 0.65,vs base 0.80,-30,-22.5,Small
+Chinese export tightening,Licences restricted (qualitative),0,0,Global unchanged; ex-China deficit; regional premium widens as in 2025 (+60-84%)
+Government stockpiling,DLA up to 37 t one-off,0,0,-37 t in purchase year(s)
