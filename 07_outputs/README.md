@@ -17,7 +17,9 @@ Deliver `Tellurium_2035_Report_vN.pptx` in the client template as the complete m
 
 In demand and commercial exhibits, include evidence-supported end-use affordability per physical output and grade-specific price or market-share proxies when they inform a decision. Add sponsor-specific, geographic or resource-grade exhibits when the mandate and evidence support them. If an exhibit is material and unsupported, show the evidence gap.
 
+**Coverage (SC-07).** Every total, surplus, deficit, share or market size states whether its cell is complete or partial (identified market only, a lower bound) and names what is missing; the appendix carries the full coverage table from the workbook Balance tab. Never present a partial total as the market.
+
 Before release reconcile numbers and case names to the workbook or cited memo, check figure numbering and internal navigation, review visuals and appendix legibility, and verify that missing or partial data cannot be read as comprehensive market totals.
 
-**Captive vs merchant (SC-06).** Because CdTe demand is gross, the balance includes a captive recycling loop (~180 t/yr in base, 2025–2035) that is supply only to First Solar. Any exhibit that states a surplus, deficit, supply share or market size must say which view it uses. Headline investment messages use the merchant view; reconciliation with history uses the physical view. Never show captive recycled tonnes as commercially available, and never add the merchant subflow to the end-of-life total a second time.
+**Captive vs merchant (SC-06, SC-08).** Because CdTe demand is gross, the balance includes a captive recycling loop (~180 t/yr in base, 2025–2035) that is supply only to First Solar. The surplus or deficit is the same in both views; they differ in market size, supply shares and the volume open to other buyers. Any exhibit that states a supply share or market size must say which view it uses. Headline market-size and entry messages use the merchant view; reconciliation with history uses the physical view. Never show captive recycled tonnes as commercially available, and never add the merchant subflow to the end-of-life total a second time.
 
