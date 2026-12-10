@@ -1,0 +1,9 @@
+application,incumbent,substitute,property_that_matters,comparison,cost_note,switching_likelihood_2035,value_type,source_ids,confidence,notes
+cdte_pv,CdTe,crystalline silicon (PERC/TOPCon/HJT),efficiency; US$/W; policy (45X),c-Si dominates global PV; CdTe US policy-protected,not retrieved (G871),low,assumption,S0001,C,our view; NREL chart and CdTe share not retrieved
+cdte_pv,CdTe,amorphous Si; CIGS,efficiency; cost,named by USGS as substitutes,,low,assumption,S0001,C,our view
+cdte_pv,CdTe,perovskite / perovskite-on-CdTe tandem,efficiency; Te per W,First Solar licensed Oxford PV patents Feb 2026,,medium (reduces Te per W rather than replacing Te),assumption,S0001;S8837,C,our view
+thermoelectric,Bi2Te3,bismuth selenide; organic polymers; Mg3Sb2/Mg3Bi2; SnSe; skutterudites,ZT near 300 K,Bi2Te3 remains reference near room temperature,,low (Peltier) / moderate (power generation),assumption,S0001,C,our view
+metallurgical,Te (free-machining steel),"Bi, Ca, Pb, P, Se, S",machinability,already substitutable,price-elastic,high,assumption,S0001,A,USGS substitutes
+rubber_chemical,Te (vulcanisation),Se and/or S,vulcanisation,already substitutable,,high,assumption,S0001,A,USGS substitutes
+other,Te catalysts/lubricants,non-Te catalysts; Nb/Ta selenides and sulfides,,,,high,assumption,S0001,A,USGS substitutes
+semiconductor_ir,CdTe/CZT detectors,deep silicon,photon counting,CZT/CdTe gaining in photon-counting CT,,low,assumption,S8806,C,our view

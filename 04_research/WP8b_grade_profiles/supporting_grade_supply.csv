@@ -1,0 +1,20 @@
+entity,company_id,refinery_id,country,product_form,max_purity,capacity_t,output_t,year,value_type,source_ids,confidence,notes
+Korea Zinc Onsan,C7003,R0011,Korea Republic of,refined Te,,200,215,2024,reported,S8002;S8004;S8554,B,"grade not disclosed; capacity USGS MYB 2024 (dated), output company profile"
+Jiangxi Copper group,C7016,R0012,China,Te ingot,4N,,148.17,2025,reported,S3030;S8804,A,group level; JCC 4N brand; may include Hengbang
+Jiangxi Copper group,C7016,R0012,China,Te ingot,4N,,125.01,2024,reported,S3030,A,group level
+Shandong Hengbang,C2014,R0103,China,metal,7N,20,,2026,reported,S8814;S8831,D,7N capacity claim; external sales 12-16 t claim; 4N ingot capacity 39.6 t in register
+Boliden Kankberg,C5008,R0030,Sweden,Te concentrate/cement,,50,48.398,2025,reported,S3010;S0001,A,not refined; capacity is USGS Sweden
+Boliden Kankberg,C5008,R0030,Sweden,Te concentrate/cement,,,45.759,2024,reported,S3011,A,
+5N Plus (Canada country line),C2004,R0004,Canada,metal; CdTe; CZT feed,6N,30,28,2025,reported,S0001;S0088,A,USGS Canada country figures; attribution of all to 5N Plus is an assumption (D)
+Fenix Advanced Materials,C7001,,Canada,"metal bars, shot",7N,,,2019,reported,S7016,C,"6N, 6N5, 7N GDMS; no capacity or output disclosed (G710)"
+Rio Tinto Kennecott,C2509,R0001,United States of America,Cu2Te,,20,,2022,reported,S7002;S4214,B,design capacity; output not disclosed
+ASARCO Amarillo,,R0003,United States of America,Cu2Te,,,,2025,reported,S0001,A,output withheld (W)
+Vital Materials,C2503,R0023,China,metal; CdTe; ZnTe; TeO2; telluric acid,7N,,,2025,reported,S7014;S7008,B,99.5%-99.99999%; old 300-350 t production figure (D) not used
+Qingyuan Xiandao (Vital group),C2503,,China,metal,7N,,,2025,reported,S8806,C,7N for CZT; mass production claim
+"Japan (Mitsubishi, JX, Sumitomo MM, Mitsui)",,R0006,Japan,metal; TeO2,4N,75,61,2025,reported,S0001,A,USGS country figures
+Russia (UMMC),C7026,R0024,Russian Federation,refined Te,,80,67,2025,reported,S0001,A,USGS country figures
+Uzbekistan (Almalyk),C7029,R0027,Uzbekistan,refined Te,,50,18,2025,reported,S0001,A,USGS country figures
+South Africa (Impala Springs),,R0314,South Africa,refined Te,,10,5,2025,reported,S0001,A,USGS country figures
+Bulgaria,,R0303,Bulgaria,refined Te,,5,1,2025,reported,S0001,A,USGS country figures
+Other Chinese 5N-7N specialists,,,China,metal,7N,,,2026,reported,S8816,D,"Sichuan Xinlong, Zhuzhou Keneng, CNBM Chengdu, Leshan Eban, Emei, Tongling, Baiyin, Daye, Yunnan Copper; claims only"
+Crucible Metals (Korea Zinc),C7003,,United States of America,refined Te,,110,,2029,reported,S8006,C,plan; CAPACITY - not output; grade undisclosed

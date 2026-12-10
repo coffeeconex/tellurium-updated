@@ -1,0 +1,52 @@
+company,company_id,date,event,figure,unit,basis,source_ids,confidence
+First Solar,C2001,2005,First global PV recycling programme,,,,S8835,B
+First Solar,C2001,2021,Recycled semiconductor input,4-10.5,%,share of semiconductor input,S8594,B
+First Solar,C2001,2022,Recycled semiconductor input,7,%,share of semiconductor input,S8594,B
+First Solar,C2001,2024,Recycling design capacity,112000,t modules/yr,design capacity,S5003,B
+First Solar,C2001,2024,Modules collected,40400,t,gross module mass,S5003,B
+First Solar,C2001,2025,Cumulative modules recycled,400000,t,gross; lower bound,S8835,B
+First Solar,C2001,2025,Modules sold,17.5,GW,reported,S8829,B
+First Solar,C2001,2025,Modules produced,16.1,GW,reported,S8838;S8828,B
+First Solar,C2001,2025-08,Fifth US plant opened; US capacity up to 14 GW/yr,14,GW/yr,capacity,S0001;S2517,A
+First Solar,C2001,2026-01-20,Kennecott Te to 5N Plus to First Solar chain confirmed,20,t/yr,design capacity of Kennecott circuit,S4214,B
+First Solar,C2001,2026-02-24,2026 guidance: sold 17.0-18.2 GW; produced 16.5-17.5 GW,,GW,guidance,S8829,B
+First Solar,C2001,2026-02-24,Oxford PV perovskite patent licence,,,,S8837,C
+First Solar,C2001,2026 Q4,South Carolina finishing line start (plan),,,plan,S8838,B
+First Solar,C2001,2026 Q3,Guidance cut: sold 16.0-17.0 GW; net sales US$4.6-4.9bn,,GW,guidance,S2501,B
+First Solar,C2001,2026 end,Recycling capacity target,136000,t modules/yr,plan,S5003,B
+Boliden (Kankberg),C5008,2023,Kankberg Te in concentrate,35.507,t,contained,S3011,A
+Boliden (Kankberg),C5008,2024,Kankberg Te in concentrate,45.759,t,contained,S3011;S3010,A
+Boliden (Kankberg),C5008,2025,Kankberg Te in concentrate,48.398,t,contained,S3010,A
+Boliden (Kankberg),C5008,2025-12-31,Kankberg proved + probable reserves,5.5,Mt ore,proved 2.1 + probable 3.4,S3015,A
+Boliden (Kankberg),C5008,2025,Boliden Area reserves increase (Kankberg largest contributor),2.0,Mt ore,+13%,S8009,B
+Korea Zinc,C7003,2022,Te output,133,t,company report,S8001,B
+Korea Zinc,C7003,2023,Te output,176,t,company profile,S8003,B
+Korea Zinc,C7003,2025-02,Te output statement 100-200 t/yr,100-200,t/yr,secondary,S8842,C
+Korea Zinc,C7003,2025-07,Produces 215 t Te per year (company profile),215,t/yr,company profile,S8002,B
+Korea Zinc,C7003,2025-08-16,CEO letter: most recent year 215 t Te,215,t,company letter,S8004,B
+Korea Zinc,C7003,2025-12-15,"Crucible announced: US$7.4bn, 540,000 t/yr across 13 metals incl. Te",7.4,US$ bn,plan,S8844;S8845,C
+Korea Zinc,C7003,2025-12,US Commerce CHIPS incentive to Crucible Metals; operational by 2029,,,award,S8830,A
+Korea Zinc,C7003,2026-01,Crucible planned Te output,110,t/yr,design/plan,S8006,C
+Korea Zinc,C7003,2026-02,4Q25 deck: no Te figure,,,,S8843,B
+Korea Zinc,C7003,2026-04-02,Crucible launched; Nyrstar Clarksville acquisition completed,,,,S8846,C
+Korea Zinc,C7003,2027,Crucible full construction (plan),,,plan,S8847;S8848,C
+Korea Zinc,C7003,2029,Crucible phased operations (plan),,,plan,S8847;S8848,C
+5N Plus,C2004,2009,Firebird Technologies acquired,,,,S0088,B
+5N Plus,C2004,2022-05-11,Kennecott Te circuit; Cu2Te refined by 5N Plus,20,t/yr,design capacity; US$2.9m,S7002,B
+5N Plus,C2004,2022-09-29,First Solar agreement renewed (largest award to date),,,contract,S8793,B
+5N Plus,C2004,2022-12,5N Plus Belgium sold to Vital Materials,,,,S0088,B
+5N Plus,C2004,2024-02,"Investissement Quebec interest-free loan, Montreal facility",2.85,CA$ m (max),loan,S0088,B
+5N Plus,C2004,2024-06-04,First Solar renewal,50,% volume increase over 2 years,contract,S0088,B
+5N Plus,C2004,2025-03,CED Quebec interest-free loan,3.0,CA$ m (max),loan,S0088,B
+5N Plus,C2004,2025-08-05,Expanded First Solar contract; CdTe +33% 2025-26; CdSe from 2026,33,% volume increase,contract,S2517;S8849,B
+5N Plus,C2004,2025-08-05,Further CdTe volume increase 2027-28,25,% volume increase,contract,S2517,B
+5N Plus,C2004,2025-10,IQ term loan for Montreal facility investments,8.0,CA$ m (max),loan,S0088,B
+5N Plus,C2004,2026-02-24,Management estimate of world Te production,1300-1600,t/yr,basis not defined,S0088,B
+5N Plus,C2004,2026-05-31,Richard Perron becomes CEO (plan),,,,S0088,B
+Jiangxi Copper,C7016,2024,Group Te production,125.01,t,product,S3030,A
+Jiangxi Copper,C7016,2024 H1,Group Te production,65.77,t,product,S3031,A
+Jiangxi Copper,C7016,2025 H1,Group Te production,62.62,t,product,S3031,A
+Jiangxi Copper,C7016,2025,Group Te production,148.17,t,product,S3030,A
+Jiangxi Copper,C7016,2026-03-25,"Hengbang AR: recovers Te ingot; building high-purity As, Sb, Bi, Te",,,qualitative,S8851,A
+Jiangxi Copper,C7016,2026-06,Hengbang 7N Te capacity claim,20,t/yr,claim; capacity,S8814;S8831,D
+Jiangxi Copper,C7016,2026-06-25,Hengbang IR: does not produce high-purity Bi2Te3,,,,S8825,B

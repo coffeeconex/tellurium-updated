@@ -1,0 +1,25 @@
+property,material,value,value_low,value_high,unit,conditions,value_type,source_ids,confidence,notes
+atomic_number,Te,52,,,,,reported,S7016,B,
+atomic_weight,Te,127.6,,,g/mol,,reported,S7016;S8810,B,
+density,Te (solid),6.24,,,g/cm3,room temperature,reported,S7016,B,
+density,Te (liquid),5.7,,,g/cm3,at melting point,reported,S7016,B,
+melting_point,Te,449.5,,,deg C,,reported,S7016,B,
+boiling_point,Te,,,,deg C,,reported,,,standard reference ~988 C not verified in this run; left blank (G870)
+crystal_structure,Te,"trigonal, helical chains",,,,,reported,,,not verified in this run (G870)
+band_gap,Te,,,,eV,,reported,,,~0.33 eV reference value not verified (G870)
+band_gap,CdTe,,,,eV,,reported,,,~1.45-1.5 eV reference value not verified (G870)
+band_gap,Bi2Te3,,,,eV,,reported,,,~0.15 eV reference value not verified (G870)
+band_gap,CZT,,,,eV,,reported,,,~1.57 eV reference value not verified (G870)
+band_gap,HgCdTe,,,,eV,composition-tunable,reported,,,0-1.5 eV range not verified (G870)
+ZT,Bi2Te3 7N single crystal,,1.6,1.8,,near room temperature,reported,S2526,D,forum claim; commercial ~1 reference value not verified
+occupational_exposure_limit,Te,,,,mg/m3,OSHA PEL / ACGIH TLV,reported,,,0.1 mg/m3 reference value not verified (G870)
+toxicity_note,Te / CdTe,garlic breath; CdTe classified via Cd compounds under EU CLP,,,,,reported,,,not verified in this run (G870)
+crustal_abundance,Te,,,,ppb,,reported,,,standard references ~1-5 ppb; not verified (G870)
+te_share,TeO2,79.9,,,% mass,stoichiometric,derived,,A,units_and_conventions.md
+te_share,Cu2Te,50.1,,,% mass,stoichiometric,derived,,A,units_and_conventions.md
+te_share,CdTe,53.2,,,% mass,stoichiometric,derived,,A,units_and_conventions.md
+te_share,Bi2Te3,47.8,,,% mass,stoichiometric,derived,,A,units_and_conventions.md
+te_share,ZnTe,66.1,,,% mass,stoichiometric,derived,,A,units_and_conventions.md
+te_grade,Kankberg ore,,44,71,g/t,quarterly head grade 2023-25,reported,S8841;S3010,A,
+te_in_slimes,global copper anode slimes,1930,1500,2700,t Te,2018; 95% CI,reported,S8854,B,
+te_source_share,copper anode slimes,,90,,%,share of Te supply,reported,S0001,A,>90% (lower bound 90)

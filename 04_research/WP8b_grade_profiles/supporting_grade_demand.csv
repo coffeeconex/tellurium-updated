@@ -1,0 +1,9 @@
+application,grade_needed,product_form,share_low,share_base,share_high,qualification_note,value_type,source_ids,confidence,notes
+cdte_pv,5N-6N,CdTe / CdSeTe compound,1,1,1,"Long; supplier contracts in 2-year blocks (5N Plus 2025-26, 2027-28)",illustrative,S7008;S0088;S2014;S2517,B,share by function; recycled share unknown (G510)
+thermoelectric,5N,Bi2Te3 / Sb2Te3 alloy,0.6,0.5,0.4,Not disclosed,assumption,S2526;S8811,D,share of thermoelectric Te at 5N
+thermoelectric,6N-7N,Bi2Te3 single crystal / alloy,0.4,0.5,0.6,Not disclosed; 7N claimed for optical-module TECs,assumption,S2526;S8811,D,share of thermoelectric Te at 6N-7N
+metallurgical,2N-3N,"metal, TeO2, alloys",1,1,1,Minimal,assumption,S0001;S0088,D,<=3N
+rubber_chemical,2N-3N,"TeO2, metal",1,1,1,Minimal,assumption,S0001,D,<=3N
+semiconductor_ir,6N-7N,"CdTe, CZT, HgCdTe crystals",1,1,1,Multi-year,assumption,S8812;S8806,B,"RWTH: minimum 6N, moving to 7N"
+phase_change_memory,6N-7N,GeSbTe sputter targets,1,1,1,Fab qualification,assumption,S2526,D,
+other,2N-3N,"metal, TeO2",1,1,1,,assumption,S0001,B,"glass, pigments, catalysts, blasting caps"

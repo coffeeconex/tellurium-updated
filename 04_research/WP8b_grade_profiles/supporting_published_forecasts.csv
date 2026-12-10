@@ -1,0 +1,13 @@
+forecast_id,publisher,publication_date,metric,geography,year,value,value_low,value_high,unit,te_basis,scenario,volume_or_value,method_note,source_ids,confidence,notes
+PF01,"Sartor et al., Joule (CdTe Accelerator Consortium)",2026-01-21,CdTe manufacturing capacity,World,2030,100,,,GW DC/yr,,possible (upper),volume,scenario projection,S2014,B,CAPACITY - not output
+PF02,"Sartor et al., Joule",2026-01-21,"CdTe capacity, moderate scenario",World,2030,60,,,GW DC/yr,,moderate,volume,,S2014,B,
+PF03,"Sartor et al., Joule",2026-01-21,CdTe GW supported by 2024 Te supply,World,2024,12,,,GW DC,,"baseline 49 t/GW, 60% to PV",volume,,S2014,B,"Te ""not currently limiting"""
+PF04,"Han Zhongkui et al., China Mining Magazine 34(2)",2025-02,China Te supply potential,China,2035,393.4,,,t,contained,ARIMA,volume,from 539.8 t (2023),S8512,B,
+PF05,"Han Zhongkui et al., China Mining Magazine 34(2)",2025-02,China Te supply-demand gap,China,2035,-81.8,,,t,contained,ARIMA,volume,deficit,S8512,B,
+PF06,"IEA, Role of Critical Minerals in Clean Energy Transitions",2021-05,Te demand,World,2040,1400,,,t,contained,"High CdTe, SDS",volume,vs ~500 t supply,S2523,B,
+PF07,JRC / Oakdene Hollins EUR 24884,2011,EU SET-Plan Te need share of supply,EU,2030,2.1,,,% of world supply,,,volume,,S8856,D,"old; also demand ~3x supply in 2020 (Oko-Institut, +10%/yr)"
+PF08,System-dynamics study (ResearchGate),2023,Te demand peak,World,2030,1343,,,t,,SC3 high demand,volume,"also 1,352 t in 2047",S8857,B,metric not confirmed
+PF09,AGU Fall Meeting abstract V41B-02,2021,Te demand,World,2050,,,9425,t/yr,contained,up to; 37.7 t/GW,volume,,S2017,C,upper bound
+PF10,Dataintelo,,Te powder market value,World,2034,141.3,,,US$ m,,,value,from US$75m (2025); 7.2% CAGR,S8858,D,not a volume input
+PF11,IndexBox,2026,TeO2 market value CAGR 2026-35,World,2035,5.8,,,% CAGR,,,value,,S8859,D,not a volume input
+PF12,Pro Market Reports,,High-purity Te metal market CAGR to 2034,World,2034,5.12,,,% CAGR,,,value,,S8860,D,not a volume input
