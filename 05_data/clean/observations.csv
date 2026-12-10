@@ -1656,3 +1656,155 @@ O86183,WP8,CON,Te in copper concentrate,"Kakula PFS composite (high-grade, recle
 O86184,WP8,CON,Se in copper concentrate,"Kakula PFS composite (high-grade, recleaner, combined concentrates)",Democratic Republic of the Congo,,,actual,,,0.8,ppm,,,,reported,S8796,"Table 13.31, p.126-127 | Se <0.8 ppm in all three concentrates",A,"below detection limit (value_high = detection limit); test-work composite, not production assays"
 O86185,WP8,,refined Te annual production portfolio (output or capacity unclear),Korea Zinc Onsan,Republic of Korea,,,actual,215,,,t Te,contained,,,reported,S8798,tellurium 215 t (annual basis),C,basis unclear: not used as output; period: 2026 article
 O86186,WP8,,"exports of HS 280450 (boron and tellurium, mixed)",Republic of Korea,Republic of Korea,,2022,actual,8.11,,,US$ million,,,,reported,S8799,"exported $8.11M in Boron, tellurium (2022)",C,value only; at US$70.34/kg (S0001) at most ~115 t if all tellurium
+O88001,WP8b,REF,production,"World (USGS refinery production, excl. US)",World,,2025,actual,1000,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS); excludes US and countries in fn 8 incl. Korea
+O88002,WP8b,REF,production,"World (USGS refinery production, excl. US)",World,,2024,actual,981,,,t,contained,refined Te,,reported,S0001,"World refinery production table, fn 9",A,source estimate (USGS)
+O88003,WP8b,REF,capacity,World refinery capacity,World,,2025,actual,1300,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output; source estimate
+O88004,WP8b,REF,production_share,China share of global refined Te,China,,2025,actual,80,,,%,contained,refined Te,,reported,S0001,text p.2,A,source estimate
+O88005,WP8b,HPT,consumption_share,Global end use: solar,World,,2025,actual,70,,,%,contained,,,reported,S0001,p.1,A,source estimate
+O88006,WP8b,HPT,consumption_share,Global end use: thermoelectric,World,,2025,actual,15,,,%,contained,,,reported,S0001,p.1,A,source estimate
+O88007,WP8b,REF,consumption_share,Global end use: metallurgy,World,,2025,actual,10,,,%,contained,,,reported,S0001,p.1,A,source estimate
+O88008,WP8b,REF,consumption_share,Global end use: other,World,,2025,actual,5,,,%,contained,,,reported,S0001,p.1,A,source estimate
+O88009,WP8b,REF,production,World Te production (5N Plus management estimate),World,,2025,actual,,1300,1600,t/yr,,,,reported,S0088,AIF FY2025 p.6 table,B,source estimate; product basis not defined; point value left blank
+O88010,WP8b,REF,production,Canada (USGS country),Canada,,2025,actual,28,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88011,WP8b,REF,capacity,Canada (USGS country),Canada,,2025,actual,30,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88012,WP8b,REF,production,Canada (USGS country),Canada,,2024,actual,27,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88013,WP8b,REF,production,Japan (USGS country),Japan,,2025,actual,61,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88014,WP8b,REF,capacity,Japan (USGS country),Japan,,2025,actual,75,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88015,WP8b,REF,production,Japan (USGS country),Japan,,2024,actual,70,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88016,WP8b,REF,production,Russian Federation (USGS country),Russian Federation,,2025,actual,67,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88017,WP8b,REF,capacity,Russian Federation (USGS country),Russian Federation,,2025,actual,80,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88018,WP8b,REF,production,Russian Federation (USGS country),Russian Federation,,2024,actual,64,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88019,WP8b,REF,production,Uzbekistan (USGS country),Uzbekistan,,2025,actual,18,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88020,WP8b,REF,capacity,Uzbekistan (USGS country),Uzbekistan,,2025,actual,50,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88021,WP8b,REF,production,South Africa (USGS country),South Africa,,2025,actual,5,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88022,WP8b,REF,capacity,South Africa (USGS country),South Africa,,2025,actual,10,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88023,WP8b,REF,production,Bulgaria (USGS country),Bulgaria,,2025,actual,1,,,t,contained,refined Te,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88024,WP8b,REF,capacity,Bulgaria (USGS country),Bulgaria,,2025,actual,5,,,t/yr,contained,refined Te,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88025,WP8b,CON,production,Sweden (USGS country),Sweden,,2025,actual,48,,,t,contained,Te in concentrate,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88026,WP8b,CON,capacity,Sweden (USGS country),Sweden,,2025,actual,50,,,t/yr,contained,Te in concentrate,,reported,S0001,World refinery production table,A,CAPACITY - not output
+O88027,WP8b,CON,production,Sweden (USGS country),Sweden,,2024,actual,46,,,t,contained,Te in concentrate,,reported,S0001,World refinery production table,A,source estimate (USGS)
+O88028,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2021,actual,69.72,,,US$/kg,gross,metal,99.95%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88029,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2022,actual,70.34,,,US$/kg,gross,metal,99.95%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88030,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2023,actual,79.09,,,US$/kg,gross,metal,99.95%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88031,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2024,actual,74.77,,,US$/kg,gross,metal,99.95%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88032,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2025,actual,120,,,US$/kg,gross,metal,99.95%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88033,WP8b,REF,price,Te price 99.99% Rotterdam in warehouse,Rotterdam in warehouse,,2021,actual,67.26,,,US$/kg,gross,metal,99.99%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88034,WP8b,REF,price,Te price 99.99% Rotterdam in warehouse,Rotterdam in warehouse,,2022,actual,68.1,,,US$/kg,gross,metal,99.99%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88035,WP8b,REF,price,Te price 99.99% Rotterdam in warehouse,Rotterdam in warehouse,,2023,actual,76.74,,,US$/kg,gross,metal,99.99%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88036,WP8b,REF,price,Te price 99.99% Rotterdam in warehouse,Rotterdam in warehouse,,2024,actual,81.54,,,US$/kg,gross,metal,99.99%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88037,WP8b,REF,price,Te price 99.99% Rotterdam in warehouse,Rotterdam in warehouse,,2025,actual,150,,,US$/kg,gross,metal,99.99%,reported,S0001,annual average,A,annual average; Argus data via USGS; 2025 source estimate
+O88038,WP8b,REF,price,Te price 4N China,China,,2025,actual,750,,,CNY/kg,gross,ingot,4N,reported,S8804,2025-11-27,C,= US$105.72 incl. VAT; US$93.56 ex-VAT per SMM; YS/T 222-2010
+O88039,WP8b,HPT,price,Te price 5N China,China,,2025,actual,109.77,,,US$/kg,gross,metal,5N,reported,S8804,2025-11-27,C,Te >=99.999%
+O88040,WP8b,REF,price,Te price 99.99% Rotterdam duty unpaid,Rotterdam duty unpaid,,2026,actual,,80,150,US$/kg,gross,metal,99.99%,reported,S0056,2026-05-12,C,Argus snippet via vester.si (secondary)
+O88041,WP8b,REF,price,Te price 99.95% US warehouse FOB,US warehouse FOB,,2026,actual,,80,135,US$/kg,gross,metal,99.95%,reported,S0056,2026-05-12,C,Argus snippet via vester.si (secondary)
+O88042,WP8b,REF,price,Te price 99.99% China ex-works,China ex-works,,2026,actual,,785,805,CNY/kg,gross,metal,99.99%,reported,S0056,2026-05-12,C,Argus snippet via vester.si (secondary)
+O88043,WP8b,REF,price,Te price 4N China,China,,2026,actual,105.06,103.94,106.18,US$/kg,gross,metal,4N,reported,S0030,2026-10-08,C,SMM; mid of range
+O88044,WP8b,HPT,price,Te price 5N China,China,,2026,actual,118.75,117.76,119.73,US$/kg,gross,metal,5N,reported,S0030,2026-10-08,C,SMM; mid of range
+O88045,WP8b,HPT,price,Te price 7N China,China,,2026,actual,394.72,355.25,434.2,US$/kg,gross,metal,7N,reported,S0030,2026-10-08,C,SMM; mid of range
+O88046,WP8b,REF,price,Te price 3N Rotterdam,Rotterdam,,2026,actual,105.5,104,107,US$/kg,gross,metal,3N,reported,S0030,2026-10-08,C,SMM; mid of range
+O88047,WP8b,REF,price,Te price 4N Rotterdam,Rotterdam,,2026,actual,113.5,111,116,US$/kg,gross,metal,4N,reported,S0030,2026-10-08,C,SMM; mid of range
+O88048,WP8b,REF,price,Te price 4N China,China,,2026,actual,798.5,790,807,CNY/kg,gross,metal,4N,reported,S0029,2026-10-16,C,SMM weekly average
+O88049,WP8b,REF,price,Te price 4N China,China,,2026,actual,810,800,820,CNY/kg,gross,metal,4N,reported,S0095,2026-11-09,C,SMM weekly review average
+O88050,WP8b,REF,price,Te price 4N Rotterdam,Rotterdam,,2026,actual,110,,,US$/kg,gross,metal,4N,reported,S0095,2026-11-09,C,SMM weekly review
+O88051,WP8b,HPT,price,"Te price 4N-5N China (Alibaba, 5 kg lots)","China (Alibaba, 5 kg lots)",,2026,actual,,220,290,US$/kg,gross,metal,4N-5N,reported,S0100,2026-03,D,indicative listing compilation; small lots
+O88052,WP8b,HPT,price,Te price 5N US/AT retail (10-100 g lab lots),US/AT retail (10-100 g lab lots),,2026,actual,,1150,1770,US$/kg,gross,metal,5N,reported,S0100,2026-03,D,retail laboratory pricing
+O88053,WP8b,HPT,price,Te price  Boliden planning price,Boliden planning price,,2025,actual,35,,,US$/kg,gross,metal,,assumption,S8009,2025,B,company planning price; not a market price
+O88054,WP8b,HPT,price,Te price  unspecified,unspecified,,2024,actual,80,,,US$/kg,gross,metal,,reported,S2014,2018-2024 average,B,approximate; Joule 2026 p.8 (secondary)
+O88055,WP8b,HPT,price_ratio,"5N premium over 4N, China",China,,2026,actual,13,,,%,,metal,5N vs 4N,derived,S0030,2026-10-08,C,118.75/105.06 - 1
+O88056,WP8b,HPT,price_ratio,"7N multiple of 4N, China",China,,2026,actual,3.76,,,ratio,,metal,7N vs 4N,derived,S0030,2026-10-08,C,394.72/105.06
+O88057,WP8b,HPT,price,7N single-crystal Bi2Te3 (claim),China,,2025,actual,8000,,,CNY/kg,gross,Bi2Te3,7N,reported,S2526,2026-06-28,D,forum claim; Hengbang IR says it does not make high-purity Bi2Te3 (S8825)
+O88058,WP8b,HPT,price,7N single-crystal Bi2Te3 (claim),China,,2026,actual,,18000,25000,CNY/kg,gross,Bi2Te3,7N,reported,S2526,2026-06-28,D,forum claim
+O88059,WP8b,REF,spec_limit,YS/T 222-1996 Te-1 total impurities,China,,,actual,0.01,,,% mass,,ingot,4N,reported,S8803,,C,12 impurity limits 0.0005-0.003% each
+O88060,WP8b,HPT,spec_limit,Example 5N spec total impurities,,,,actual,10,,,ppm,,metal,5N,reported,S8805,,C,Se <=1.0 ppm; Ag/Cu/Cd <=0.2; Al/Mg/Ni/Pb/Fe/Si <=0.1
+O88061,WP8b,HPT,spec_limit,Example 7N5 total impurities (MBE),,,,actual,0.05,,,ppm,,metal,7N5,reported,S8805,,C,supplier spec
+O88062,WP8b,HPT,spec_limit,Fenix 7N total impurities,Canada,,,actual,100,,,ppb,,metal,7N,reported,S7016,datasheet,C,<100 ppb
+O88063,WP8b,HPT,spec_limit,Vital CdTe 6N oxygen,China,,,actual,200,,,ppm,gross,CdTe,6N,reported,S7008,datasheet,B,O <200 ppm (upper limit)
+O88064,WP8b,HPT,spec_limit,Vital CdTe 6N carbon,China,,,actual,50,,,ppm,gross,CdTe,6N,reported,S7008,datasheet,B,C <50 ppm (upper limit)
+O88065,WP8b,REF,yield,Crude to 4N direct yield (patent example),China,,,actual,95.2,,,%,contained,ingot,4N,reported,S4423,CN112390231B example,B,>90% claimed
+O88066,WP8b,REF,process_parameter,Electrorefining current density,China,,,actual,200,,,A/m2,,cathode,99.995%,reported,S8802,,C,45 C; TeO2 168-183 g/L
+O88067,WP8b,HPT,process_parameter,Vacuum distillation temperature 4N to 5N,China,,,actual,,460,500,deg C,,metal,5N,reported,S8802,,C,1e-3 to 1e-4 Torr
+O88068,WP8b,HPT,yield,Two-stage fractional vacuum distillation direct yield,,,2026,actual,,93.51,94.84,%,contained,metal,99.9998%,reported,S8817,abstract,B,lab; impurity removal 91.16-93.49%
+O88069,WP8b,HPT,process_time,Zone melting 5N to 6N,,,2006,actual,200,,,hours (max),,metal,6N,reported,S8820,,B,"""may take up to 200 hours"""
+O88070,WP8b,HPT,yield,Distillation at 550 C to 5N8,,,,actual,,90,,%,contained,metal,5N8,reported,S8818,RG summary,C,>90% yield (lower bound only)
+O88071,WP8b,HPT,intensity,"CdTe Te intensity baseline (pure CdTe, 3 um, 19%)",World,,2024,actual,49,,,t Te/GW,contained,CdTe,,reported,S2014,p.7,B,modelled; deposited content basis
+O88072,WP8b,HPT,intensity,CdTe Te intensity Series 6,World,,2021,actual,37.7,,,t Te/GW,contained,CdTe,,reported,S2017,abstract V41B-02,C,
+O88073,WP8b,HPT,intensity,CdTe Te intensity (2012 estimate),World,,2012,actual,74,,,t Te/GW,contained,CdTe,,reported,S8827,,D,older than 5 years
+O88074,WP8b,HPT,intensity,CdTe Te intensity (Zweibel),World,,,actual,91,,,t Te/GW,contained,CdTe,,reported,S7042,,D,older than 5 years
+O88075,WP8b,HPT,intensity,CdTe Te intensity path (Houari 2014),World,,2050,actual,18,,,t Te/GW,contained,CdTe,,reported,S8826,,D,from 242 t/GW; older than 5 years
+O88076,WP8b,HPT,production,First Solar module production,World,,2025,actual,16.1,,,GW DC,,CdTe modules,,reported,S8828;S8838,Q4 2025 deck,B,US 10.0 / Intl 6.1; Series 6 6.7 / Series 7 9.4
+O88077,WP8b,HPT,production,First Solar module production US,World,,2025,actual,10,,,GW DC,,CdTe modules,,reported,S8828;S8838,Q4 2025 deck,B,
+O88078,WP8b,HPT,production,First Solar module production International,World,,2025,actual,6.1,,,GW DC,,CdTe modules,,reported,S8828;S8838,Q4 2025 deck,B,
+O88079,WP8b,HPT,production,First Solar module production Series 6,World,,2025,actual,6.7,,,GW DC,,CdTe modules,,reported,S8828;S8838,Q4 2025 deck,B,
+O88080,WP8b,HPT,production,First Solar module production Series 7,World,,2025,actual,9.4,,,GW DC,,CdTe modules,,reported,S8828;S8838,Q4 2025 deck,B,
+O88081,WP8b,HPT,sales,First Solar modules sold,World,,2025,actual,17.5,,,GW DC,,CdTe modules,,reported,S8829,Q4 2025 call,B,record
+O88082,WP8b,HPT,production_guidance,First Solar 2026 production guidance,World,,2026,base,,16.5,17.5,GW DC,,CdTe modules,,reported,S8829,Feb 2026,B,"guidance, not output"
+O88083,WP8b,HPT,sales_guidance,First Solar 2026 sales guidance (Feb),World,,2026,base,,17,18.2,GW DC,,CdTe modules,,reported,S8829,Feb 2026,B,"guidance, superseded by Q3 cut"
+O88084,WP8b,HPT,sales_guidance,First Solar 2026 sales guidance (Q3 cut),World,,2026,base,,16,17,GW DC,,CdTe modules,,reported,S2501,Q3 2026 8-K,B,guidance; net sales US$4.6-4.9bn
+O88085,WP8b,HPT,consumption,First Solar gross Te in modules (implied),World,,2025,actual,,607,789,t,contained,CdTe,5N-6N,derived,S8828;S2014;S2017,,D,16.1 GW x 37.7-49 t/GW; point left blank
+O88086,WP8b,HPT,production,Global CdTe modules manufactured,World,,2024,actual,15.1,,,GW DC,,CdTe modules,,reported,S2014,p.7,B,
+O88087,WP8b,HPT,capacity,CdTe manufacturing capacity possible by 2030,World,,2030,high,100,,,GW DC/yr,,CdTe modules,,reported,S2014,p.2,B,"projection, CAPACITY - not output"
+O88088,WP8b,HPT,capacity,CdTe capacity moderate scenario,World,,2030,base,60,,,GW DC/yr,,CdTe modules,,reported,S2014,,B,projection
+O88089,WP8b,HPT,production_supported,"CdTe GW supported by USGS 2024 Te supply (49 t/GW, 60% to PV)",World,,2024,actual,12,,,GW DC,,CdTe modules,,reported,S2014,p.7,B,derived by authors
+O88090,WP8b,SEC,recycled_content,First Solar recycled semiconductor input,World,,2021,actual,,4,10.5,%,,semiconductor,,reported,S8594,p.6,B,
+O88091,WP8b,SEC,recycled_content,First Solar recycled semiconductor input,World,,2022,actual,7,,,%,,semiconductor,,reported,S8594;S2518,p.6; SR 2023 p.21,B,Series 7 CdTe 7%
+O88092,WP8b,SEC,recycled_content,"First Solar Series 7 recycled content, whole module",World,,2023,actual,16,,,% mass,gross,module,,reported,S2518,,B,all materials
+O88093,WP8b,SEC,recycled_content,"First Solar Series 6+ recycled content, whole module",World,,2026,actual,19,,,% mass,gross,module,,reported,S5001,snippet,C,unverified snippet; all materials
+O88094,WP8b,SEC,recycled_content,"First Solar Series 7 India recycled content, whole module",World,,2026,actual,16,,,% mass,gross,module,,reported,S5001,snippet,C,unverified snippet; all materials
+O88095,WP8b,SEC,recycled_content,"First Solar Series 7 US recycled content, whole module",World,,2026,actual,28,,,% mass,gross,module,,reported,S5001,snippet,C,unverified snippet; all materials
+O88096,WP8b,SEC,recycled_input,First Solar recycled semiconductor Te input (implied),World,,2025,actual,,42,55,t,contained,semiconductor,,derived,S8594;S8828;S2014;S2017,,D,7% x 607-789 t; vs model captive loop 170-178 t (G510)
+O88097,WP8b,SEC,capacity,First Solar recycling design capacity,World,,2024,actual,112000,,,t modules/yr,gross,modules,,reported,S5003,CR Report 2025,B,CAPACITY - not output; ~3m modules
+O88098,WP8b,SEC,collection,First Solar modules collected,World,,2024,actual,40400,,,t,gross,modules,,reported,S5003,CR Report 2025,B,
+O88099,WP8b,SEC,capacity,First Solar recycling capacity target,World,,2026,base,136000,,,t modules/yr,gross,modules,,reported,S5003,CR Report 2025,B,plan; CAPACITY - not output
+O88100,WP8b,SEC,cumulative_recycled,First Solar cumulative modules recycled,World,,2025,actual,400000,,,t,gross,modules,,reported,S8835,DEF 14A 2025,B,""">400,000 t"" (lower bound)"
+O88101,WP8b,SEC,recovery_rate,First Solar semiconductor recovery,World,,,actual,90,,,% mass,,semiconductor,,reported,S5003,,B,>=90%
+O88102,WP8b,HPT,capacity,First Solar US module capacity at full ramp,United States of America,,2025,actual,14,,,GW/yr,,CdTe modules,,reported,S0001,,A,CAPACITY - not output
+O88103,WP8b,HPT,market_share,First Solar share of CdTe PV,World,,2023,actual,95,,,%,,CdTe modules,,reported,S8855,,D,other reports 60-82%
+O88104,WP8b,HPT,demand,5N+ functional demand (model 2025),World,,2025,actual,1160,1150,1170,t,contained,,5N+,derived,,,D,0.75 x 1317 + 185 + 19 + 4; gross; model inputs (WP2/WP8)
+O88105,WP8b,HPT,exports,China CdTe exports,China,,2024,actual,1223,,,t,gross,CdTe,,reported,S2510,,B,project context (WP2); = ~651 t Te
+O88106,WP8b,CON,production,Kankberg Te in concentrate,Sweden,,2025,actual,48.398,,,t,contained,Te concentrate/cement,,reported,S3010,Q4 2025 interim report,A,"48,398 kg"
+O88107,WP8b,CON,production,Kankberg Te in concentrate,Sweden,,2024,actual,45.759,,,t,contained,Te concentrate/cement,,reported,S3011;S3010,Q4 2024 interim report,A,"45,759 kg"
+O88108,WP8b,CON,production,Kankberg Te in concentrate,Sweden,,2023,actual,35.507,,,t,contained,Te concentrate/cement,,reported,S3011,Q4 2024 interim report,A,"35,507 kg"
+O88109,WP8b,CON,production,Kankberg Te in concentrate Q4,Sweden,,2025,actual,10.836,,,t,contained,Te concentrate/cement,,reported,S3010,Q4 2025,A,quarter
+O88110,WP8b,CON,production,"Kankberg Te in concentrate, quarterly range 2023-25",Sweden,,2025,actual,,7.186,16.99,t per quarter,contained,Te concentrate/cement,,reported,S8841;S3010,,A,
+O88111,WP8b,ORE,head_grade,Kankberg Te head grade,Sweden,,2023,actual,49,,,g/t,contained,ore,,reported,S3011;S3010,interim reports,A,
+O88112,WP8b,ORE,head_grade,Kankberg Te head grade,Sweden,,2024,actual,61,,,g/t,contained,ore,,reported,S3011;S3010,interim reports,A,
+O88113,WP8b,ORE,head_grade,Kankberg Te head grade,Sweden,,2025,actual,61,,,g/t,contained,ore,,reported,S3011;S3010,interim reports,A,
+O88114,WP8b,ORE,head_grade,Kankberg Te head grade Q4,Sweden,,2025,actual,64,,,g/t,contained,ore,,reported,S3010,,A,
+O88115,WP8b,ORE,head_grade,Kankberg Te head grade quarterly range,Sweden,,2025,actual,,44,71,g/t,contained,ore,,reported,S8841;S3010,,A,2023-25 quarters
+O88116,WP8b,ORE,milled,Boliden Area ore milled,Sweden,,2025,actual,1.8,,,Mt,gross,ore,,reported,S3185,,B,approx.
+O88117,WP8b,RES,reserves,Kankberg proved reserves,Sweden,,2025,actual,2.1,,,Mt ore,gross,ore,,reported,S3015,31 Dec 2025,A,
+O88118,WP8b,RES,reserves,Kankberg probable reserves,Sweden,,2025,actual,3.4,,,Mt ore,gross,ore,,reported,S3015,31 Dec 2025,A,
+O88119,WP8b,RES,reserves_change,Boliden Area reserve increase,Sweden,,2025,actual,2,,,Mt ore,gross,ore,,reported,S8009,,B,+13%; Kankberg largest contributor
+O88120,WP8b,REF,production,Korea Zinc Onsan Te (most recent year),Korea Republic of,,2024,actual,215,,,t,,refined Te,,reported,S8002;S8004,Company Profile Jul 2025; CEO letter 16 Aug 2025,B,year not stated in letter; 2024 per S8002 profile; grade undisclosed
+O88121,WP8b,REF,production,Korea Zinc Onsan Te,Korea Republic of,,2023,actual,176,,,t,,refined Te,,reported,S8003,,B,project context
+O88122,WP8b,REF,production,Korea Zinc Onsan Te,Korea Republic of,,2022,actual,133,,,t,,refined Te,,reported,S8001,,B,project context
+O88123,WP8b,REF,production,Korea Zinc Te (secondary statement),Korea Republic of,,2025,actual,,100,200,t/yr,,refined Te,,reported,S8842,,C,secondary; rounded
+O88124,WP8b,REF,capacity,Korea Zinc Onsan Te capacity (USGS MYB 2024),Korea Republic of,,2024,actual,200,,,t/yr,,refined Te,,reported,S8554,,A,CAPACITY - not output; project context
+O88125,WP8b,REF,capacity,Crucible Metals (Clarksville TN) planned Te,United States of America,,2029,high,110,,,t/yr,,refined Te,,reported,S8006,,C,plan/design; CAPACITY - not output
+O88126,WP8b,REF,production,Korea Zinc Zn output 2025,Korea Republic of,,2025,actual,590763,,,t,gross,Zn,,reported,S8843,4Q25 IR deck,B,context: no Te figure in deck
+O88127,WP8b,REF,production,Korea Zinc Pb output 2025,Korea Republic of,,2025,actual,404232,,,t,gross,Pb,,reported,S8843,4Q25 IR deck,B,context: no Te figure in deck
+O88128,WP8b,REF,production,Korea Zinc Ag output 2025,Korea Republic of,,2025,actual,2066,,,t,gross,Ag,,reported,S8843,4Q25 IR deck,B,context: no Te figure in deck
+O88129,WP8b,REF,production,Korea Zinc Cu output 2025,Korea Republic of,,2025,actual,33031,,,t,gross,Cu,,reported,S8843,4Q25 IR deck,B,context: no Te figure in deck
+O88130,WP8b,REF,investment,Crucible project cost,United States of America,,2025,actual,7.4,,,US$ bn,,,,reported,S8844;S8845,,C,"US$6.6bn capex; 540,000 t/yr products across 13 metals (plan)"
+O88131,WP8b,REF,production,Jiangxi Copper group 碲 (Te),China,,2025,actual,148.17,,,t,,Te product,,reported,S3030,2025 AR production table,A,"group level, +18.53%; Guixi/Hengbang split not stated"
+O88132,WP8b,REF,production,Jiangxi Copper group 碲 (Te),China,,2024,actual,125.01,,,t,,Te product,,reported,S3030,2025 AR production table,A,group level
+O88133,WP8b,REF,production,Jiangxi Copper group 碲 (Te) H1,China,,2025,actual,62.62,,,t,,Te product,,reported,S3031,2025 interim report,A,half year; -4.79%
+O88134,WP8b,REF,production,Jiangxi Copper group 碲 (Te) H1,China,,2024,actual,65.77,,,t,,Te product,,reported,S3031,2025 interim report,A,half year
+O88135,WP8b,HPT,capacity,Hengbang 7N Te capacity (claim),China,,2026,actual,20,,,t/yr,,metal,7N,reported,S8814;S8831,,D,forum claim; CAPACITY - not output
+O88136,WP8b,HPT,sales,Hengbang 7N Te external sales (claim),China,,2026,actual,,12,16,t,,metal,7N,reported,S8814,,D,forum claim
+O88137,WP8b,HPT,capacity,Global 7N Te capacity (claim),World,,2026,actual,32,,,t/yr,,metal,7N,reported,S8831,,D,forum claim; CAPACITY - not output
+O88138,WP8b,REF,capacity,Kennecott Te circuit design,United States of America,,2022,actual,20,,,t/yr,contained,Cu2Te,,reported,S7002;S4214,Rio Tinto release 11 May 2022,B,design; US$2.9m; CAPACITY - not output
+O88139,WP8b,REF,production,Kennecott refined copper,United States of America,,2025,actual,134,,,kt,gross,Cu cathode,,reported,S8815,Q4 2025 operations review,A,-31% vs 193.2 kt in 2024
+O88140,WP8b,REF,production,Kennecott refined copper,United States of America,,2024,actual,193.2,,,kt,gross,Cu cathode,,reported,S8815;S8850,,A,
+O88141,WP8b,REF,production,Vital Materials Te production (old profile),China,,,actual,,300,350,t,,refined Te,,reported,S8552,undated (~2015),D,older than 5 years; point left blank
+O88142,WP8b,SLM,contained,Te in global copper anode slimes,World,,2018,actual,1930,1500,2700,t,contained,anode slime,,reported,S8854,RCR 184 (2022) 106434,B,95% CI
+O88143,WP8b,SLM,recovery_rate,Share of slime Te processed for recovery,World,,2018,actual,26,,,%,contained,anode slime,,reported,S8854,,B,preferred over Joule 29% (secondary)
+O88144,WP8b,SLM,recovery_rate,Share of slimes to Te recovery (Joule citing Nassar),World,,2018,actual,29,,,%,contained,anode slime,,reported,S2014,,B,secondary citation; not preferred
+O88145,WP8b,ORE,loss_rate,Te in Cu ore lost to tailings,World,,2018,actual,90,,,%,contained,ore,,reported,S8854,,B,approx.
+O88146,WP8b,SLM,source_share,Te from copper anode slimes,World,,,actual,90,,,%,contained,anode slime,,reported,S0001;S0101,,A,>90%
+O88147,WP8b,REF,supply_potential,China Te supply potential,China,,2023,base,539.8,,,t,contained,,,reported,S8512,,B,ARIMA
+O88148,WP8b,REF,supply_potential,China Te supply potential,China,,2035,base,393.4,,,t,contained,,,reported,S8512,,B,ARIMA
+O88149,WP8b,REF,balance,China Te gap by 2035,China,,2035,base,-81.8,,,t,contained,,,reported,S8512,,B,deficit
+O88150,WP8b,HPT,demand,IEA Te demand High CdTe SDS,World,,2040,high,1400,,,t,contained,,,reported,S2523,,B,vs ~500 t supply
+O88151,WP8b,HPT,demand,System-dynamics high-demand peak,World,,2030,high,1343,,,t,,,,reported,S8857,scenario SC3,B,metric not confirmed
+O88152,WP8b,HPT,demand,AGU Te demand 2050,World,,2050,high,9425,,,t/yr,contained,,,reported,S2017,,C,37.7 t/GW
