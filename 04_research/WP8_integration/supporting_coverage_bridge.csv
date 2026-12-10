@@ -1,0 +1,9 @@
+side,item,effect_on_balance,what_is_known,lower_t,upper_t,upper_basis,source_ids,confidence,notes
+supply,"US copper telluride (Kennecott, Asarco Amarillo)","raises surplus, partly",Output withheld (W); Kennecott Cu2Te circuit design 20 t/yr; Amarillo idle since 2019,,20,capacity,S8572;S0001,B,"Exported for refining; any tonnes refined in Canada or Japan are already inside those country lines, so only part is additive (G002)"
+supply,"Umicore, Hoboken (Belgium)",raises surplus,Refined Te capacity 150 t/yr; no output published,,150,capacity,S8544;S8543,A,Refines purchased slimes and residues from many sources; some feed may come from refineries already counted (G404)
+supply,Aurubis (Germany),raises surplus,"Te listed as a product; only aggregate minor-metal output (766-875 t incl. Se, Bi and others)",,,,S8549,A,No tellurium-specific figure (G404)
+supply,"LS MnM, Onsan (Korea)",raises surplus,Refined Te capacity 50 t/yr; no output published,,50,capacity,S8554;S8555,A,May supply feed to Korea Zinc; overlap unknown (G703)
+supply,PASAR (Philippines),"raises surplus, partly",Cu2Te design throughput about 39 t/yr gross product,,,,S8565,D,"Intermediate; refined elsewhere, so may already sit in another country line"
+supply,"India, Indonesia, Chile, Australia","raises surplus, partly",Named in USGS footnote 8 as possible producers; intermediates mostly exported,,,,S0001,A,Indonesia's Manyar circuit is in the forecast (L3); Adani Kutch is excluded as speculative
+demand,Phase-change memory and other emerging uses,raises demand,About 4 t in 2025; no WP2 source for the value,4,,,S2526,D,Withheld in the build; coverage stays partial
+demand,Government stockpiling (US DLA),"raises demand, one-off",Request for information for up to 37 t (Mar 2026); no purchase confirmed,,37,request,S8016,C,"One-off, not annual demand (G809)"

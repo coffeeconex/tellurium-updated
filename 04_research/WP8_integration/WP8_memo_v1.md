@@ -517,3 +517,6 @@ Added after the 2a run; the memo text above is unchanged. Figures here come from
 | Joint tightness | | | −99 | −257 | −455 | −643 |
 
 **What changes in the conclusions.** Base is now in surplus in every year except 2027 (−8 t), so the "2026–27 deficit" becomes a near-balance in 2027. The answer to the key question is unchanged: by-product recovery and recycling keep up without new primary mines in base and low, and fail in high and in the joint case. Without Korea, base is in deficit until 2030. The price paths were set against the earlier balance (2a); WP9 or step 3 should check whether the base path (US$105 in 2027 falling to US$75) still fits a near-balanced 2027.
+
+
+**Later changes (2026-12-10).** Price paths revised after WP9's price-path check: base falls to US$75/kg in 2030 and US$65 from 2032; low reaches US$40 from 2031; high unchanged (SC-12). New stress case `stress_captive_low` (First Solar loop at 50 t): base 2030 +91 t, 2026–27 −72 / −135 t (SC-11).
