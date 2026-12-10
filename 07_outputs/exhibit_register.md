@@ -21,5 +21,7 @@ In demand and commercial exhibits, include evidence-supported end-use affordabil
 
 Before release reconcile numbers and case names to the workbook or cited memo, check figure numbering and internal navigation, review visuals and appendix legibility, and verify that missing or partial data cannot be read as comprehensive market totals.
 
+**Production vs capacity (SC-09).** Every supply exhibit labels each figure as production (output) or capacity. Where a public source presents capacity as output (for example compilations that list USGS's 2026 capacity column as 2025 production), the exhibit uses the production figure and a footnote names the discrepancy. Status-only refineries (recovery confirmed, no tonnage) are shown as such, never with an implied volume. Korea Zinc (176 t, press-reported) sits outside the USGS world total and is shown as a separate line.
+
 **Captive vs merchant (SC-06, SC-08).** Because CdTe demand is gross, the balance includes a captive recycling loop (~180 t/yr in base, 2025–2035) that is supply only to First Solar. The surplus or deficit is the same in both views; they differ in market size, supply shares and the volume open to other buyers. Any exhibit that states a supply share or market size must say which view it uses. Headline market-size and entry messages use the merchant view; reconciliation with history uses the physical view. Never show captive recycled tonnes as commercially available, and never add the merchant subflow to the end-of-life total a second time.
 
