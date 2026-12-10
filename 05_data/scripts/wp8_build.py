@@ -181,16 +181,23 @@ def main():
     hist = rows(latest(root, "WP1", "supporting_production_preferred.csv"))
     pref = {(r["country"], r["year"]): r for r in hist}
     obs = [r for r in rows(os.path.join(root, "05_data", "clean", "observations.csv"))
-           if r.get("metric") == "refinery production" and r.get("country") not in ("", "World")
+           if r.get("wp") == "WP1"  # SC-08 item 7: WP1's observations only (other WPs' USGS rows would add duplicate country lines)
+           and r.get("metric") == "refinery production" and r.get("country") not in ("", "World")
            and r.get("scenario", "actual") == "actual" and r["year"].isdigit() and int(r["year"]) < 2025]
     rank = {"A": 0, "B": 1, "C": 2, "D": 3, "": 4}
+    def canon(c):  # one spelling per country, so a country cannot appear as two lines
+        c = re.sub(r"\s*\(concentrates?\)", "", c).strip()
+        return {"Russia": "Russian Federation", "Korea, Republic of": "Republic of Korea", "Korea Republic of": "Republic of Korea",
+                "United States": "United States of America"}.get(c, c)
+    pref = {(canon(c), y): r for (c, y), r in pref.items()}
     by_cy = defaultdict(list)
     for r in obs:
+        r["country"] = canon(r["country"])
         by_cy[(r["country"], r["year"])].append(r)
     mines_hist = {}  # Sweden (Kankberg) is in the USGS refinery table: use WP3's actual rows as its country line
     for r in candidate_supply(root):
         if r["supply_source"] == "mine_primary" and r["scenario"] == "actual" and int(r["year"]) < 2025 and num(r["output_t"]) is not None:
-            mines_hist[(r["country"], r["year"])] = r
+            mines_hist[(canon(r["country"]), r["year"])] = r
     ties = 0
     for y in range(2010, 2025):
         y = str(y); total = 0.0; parts = []

@@ -157,7 +157,23 @@ for r in rows(os.path.join(ST, "WP8_gapfill", "P5_findings.csv")):
                        reason="table value/price/revision row: covered by the verified PDF parse or WP1 prices", target=""))
 
 # ---------------- registers ----------------
-ref = {r["refinery_id"]: r for r in rows(os.path.join(root, "05_data", "clean", "refineries.csv"))}
+def pre_wp8(layout, idcol):
+    """Register as it stands before WP8: each WP's latest folder (highest _vN), later WPs replacing rows by ID.
+    Reading 05_data/clean instead would include this script's own earlier output (not idempotent)."""
+    base = os.path.join(root, "04_research"); latest = {}
+    for d in os.listdir(base):
+        m = re.match(r"(WP\d+[a-z]?)_.*?(?:_v(\d+))?$", d)
+        if not m or d.startswith("_") or m.group(1) == "WP8": continue
+        v = int(m.group(2) or 1)
+        if v > latest.get(m.group(1), (0, ""))[0]: latest[m.group(1)] = (v, d)
+    out = {}
+    for wp in sorted(latest, key=lambda w: (int(re.sub(r"\D", "", w)), w)):
+        f = os.path.join(base, latest[wp][1], f"{wp}_{layout}.csv")
+        if os.path.exists(f):
+            for r in rows(f): out[r[idcol]] = r
+    return out
+
+ref = pre_wp8("refineries", "refinery_id")
 REF_F = ("refinery_id name owner operator country city process_route cu_refining_capacity_kt cu_cathode_output_kt output_year "
          "anode_slime_t te_in_slime_pct contained_te_t te_recovery_status te_product te_capacity_t te_output_t te_output_year "
          "se_recovery pm_circuit slimes_destination value_type source_ids confidence notes").split()
@@ -210,8 +226,8 @@ MINE_F = ("asset_id name owner operator country location status deposit_type pri
           "mine_life_end recovery_upside value_type source_ids confidence notes").split()
 PART_F = "company_id name hq_country roles assets te_activity est_te_volume_t listed_exchange status source_ids notes".split()
 known = {"refinery": {(r["name"] + " " + r.get("owner", "") + " " + r.get("city", "")).lower() for r in ref.values()},
-         "mine": {(r["name"] + " " + r.get("owner", "") + " " + r.get("location", "")).lower() for r in rows(os.path.join(root, "05_data", "clean", "mines.csv"))},
-         "company": {r["name"].lower() for r in rows(os.path.join(root, "05_data", "clean", "participants.csv"))}}
+         "mine": {(r["name"] + " " + r.get("owner", "") + " " + r.get("location", "")).lower() for r in pre_wp8("mines", "asset_id").values()},
+         "company": {r["name"].lower() for r in pre_wp8("participants", "company_id").values()}}
 STOP = {"co", "ltd", "limited", "inc", "corp", "group", "the", "plc", "sa", "ag", "jsc", "mining", "metals", "copper",
         "smelter", "refinery", "nonferrous", "resources", "materials", "company", "co.,", "llc", "gmbh"}
 def toks(s): return {t for t in re.findall(r"[a-z0-9]+", s.lower()) if t not in STOP and len(t) > 2}
@@ -267,6 +283,46 @@ for i, l in enumerate(rows(os.path.join(ST, "perplexity_valule_chain", "Telluriu
                         qualification="unknown", evidence_date=l.get("publication_date", ""), source_ids=src,
                         notes=f"{l['basis']}; {l['start_year']}-{l['end_year']}; unit {l['unit']}; {l.get('notes','')}"[:300]))
     review.append(dict(input_file="perplexity_valule_chain/links", input_id=l["link_id"], decision="accept", reason="company-level link", target=f"RL85{i:02d}"))
+
+# ---------------- user-supplied extracts (read by Claude 2026-12-10) ----------------
+new_src += [
+    dict(source_id="S8796", title="Kamoa-Kakula MRMR Update Technical Report (31 March 2026), sections 13.2.14, 13.3, 19",
+         publisher="Kamoa Copper SA / AMC Consultants (for Ivanhoe Mines)", publication_date="2026-03-31", url="",
+         source_type="company_filing", default_grade="A", paywalled="no", access_date="2026-12-10",
+         local_file="KK_TR_13.2.14.pdf; KK_TR_13.3.pdf; KK_TR_19.pdf", notes="Extracts supplied by user; public report URL not recorded"),
+    dict(source_id="S8797", title="Kamoa-Kakula Integrated Development Plan 2023 (IDP23), sections 13.3.2, 17.4.2",
+         publisher="Ivanhoe Mines", publication_date="2023-01", url="", source_type="company_filing", default_grade="A",
+         paywalled="no", access_date="2026-12-10", local_file="KK_ID_13.3.2.pdf; KK_ID_17.4.2.pdf",
+         notes="Extracts supplied by user; no Te, Se or Bi data in these sections"),
+]
+for el, lim in (("Te", "6"), ("Se", "0.8")):
+    o = add_obs(dict(metric=f"{el} in copper concentrate", entity="Kakula PFS composite (high-grade, recleaner, combined concentrates)",
+                     country="Democratic Republic of the Congo", year="", value="", value_high=lim, unit="ppm", value_type="reported",
+                     confidence="A", page_or_table="Table 13.31, p.126-127", quote_or_locator=f"{el} <{lim} ppm in all three concentrates"),
+                "S8796", stage="CON", note="below detection limit (value_high = detection limit); test-work composite, not production assays")
+    review.append(dict(input_file="03_sources/raw/KK_TR_13.2.14.pdf", input_id=f"Table13.31-{el}", decision="accept",
+                       reason="Kamoa-Kakula concentrate assay", target=o))
+
+# Korea Zinc cross-checks found by Claude (2026-12-10)
+new_src += [
+    dict(source_id="S8798", title="Korea Zinc Onsan smelter site visit (Korean; annual product portfolio incl. tellurium 215 t)",
+         publisher="Daum News (article by Kim Jae-min)", publication_date="2026-04-29", url="https://v.daum.net/v/pgjz3WV7jr",
+         source_type="trade_press", default_grade="C", paywalled="no", access_date="2026-12-10",
+         notes="Figures stated as an annual production portfolio; unclear whether output or capacity"),
+    dict(source_id="S8799", title="South Korea: Boron, tellurium (HS 280450) bilateral trade profile", publisher="OEC (Observatory of Economic Complexity; BACI data)",
+         publication_date="", url="https://oec.world/profile/bilateral-product/boron-tellurium/reporter/kor", source_type="gov_stats",
+         default_grade="C", paywalled="no", access_date="2026-12-10", notes="Values only (no quantities); HS 280450 mixes boron and tellurium"),
+]
+for rr, src, note in (
+    (dict(metric="refined Te annual production portfolio (output or capacity unclear)", entity="Korea Zinc Onsan", country="Republic of Korea",
+          year="", value="215", unit="t Te", value_type="reported", confidence="C", page_or_table="", quote_or_locator="tellurium 215 t (annual basis)"),
+     "S8798", "basis unclear: not used as output; period: 2026 article"),
+    (dict(metric="exports of HS 280450 (boron and tellurium, mixed)", entity="Republic of Korea", country="Republic of Korea", year="2022",
+          value="8.11", unit="US$ million", value_type="reported", confidence="C", page_or_table="", quote_or_locator="exported $8.11M in Boron, tellurium (2022)"),
+     "S8799", "value only; at US$70.34/kg (S0001) at most ~115 t if all tellurium"),
+):
+    o = add_obs(rr, src, note=note)
+    review.append(dict(input_file="Claude check 2026-12-10", input_id=src, decision="accept", reason="Korea cross-check", target=o))
 
 # ---------------- write ----------------
 def write(name, flds, data):
