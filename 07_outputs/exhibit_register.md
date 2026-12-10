@@ -4,19 +4,26 @@ Deliver `Tellurium_2035_Report_vN.pptx` in the client template as the complete m
 
 | Exhibit group | Minimum contents | Evidence owner |
 |---|---|---|
-| Decision and scope | Mandate, 2030/2035 metrics, conclusions, limitations, conditions for further diligence | WP9, WP8 |
+| Decision and scope | Mandate, 2030/2035 metrics, conclusions, limitations, attractiveness scorecard for a new supplier, conditions for proceeding, evidence gaps and conflicting estimates (no client- or sponsor-specific chapter, SC-10) | WP9, WP8 |
+| Data tables (front section) | Annual supply by country, by source type, by named producer and by risk class; demand by end use and region; demand and supply by grade; balance – each ranked and totalled with coverage notes | WP8, WP8b |
+| Fundamentals | Properties, occurrence and grades in ores and slimes, the value chain from mine to high-purity product, resources and reserves on their own bases | WP3, WP4a, WP8b |
 | History and prices | Preferred annual series, original-basis conflicts, historical/forecast boundary, nominal/real where feasible, proxy comparisons by grade/market and indicative paths | WP1, WP8 |
 | Demand and technology | Segments by application and geography, product needs, main buyer and capacity/production bridge, driver × intensity assumptions, substitution and evidence categories | WP2, WP7 |
 | Supply, geography and pipeline | Mine/feed origin versus refining geography, status-coded map, feedstock and grade, capacity-to-output bridge with maturity and delays, unknown locations | WP3, WP4, WP8 |
 | Korea Zinc (unreported producer) | Why USGS omits Korea; evidence table (company statements, press, USGS capacity, EU factsheet share, trade data) with basis and grade; company-reported 2022–24 output; modelled levels 175/215/215 t; balance with Korea at 0/133/150/175/200/215 t for 2025, 2030, 2035; result without Korea (`stress_korea_excluded`); how the conclusion changes. Sources: `supporting_korea_evidence.csv`, `supporting_korea_sensitivity.csv`, workbook lever L-KOREA | WP8 |
+| Grade and purity | Grade ladder (intermediates to 7N and compounds), grade needed by use, who makes which grade, purification yields, prices by grade, high-purity (5N+) supply against demand | WP8b, WP8 |
+| Untapped recovery and augmentation | Tellurium contained in slimes not recovered today, refineries by recovery status, the four augmentation cases with economics and gates, new-circuit pipeline with dated milestones | WP4a, WP4b, WP4c |
 | Routes and commercial flows | Conversion chain and losses, dated maturity cards and step/route yields, buyer/producer links with agreement and qualification evidence | WP4a–c, WP7 |
 | Recycling | Manufacturing boundary (gross demand, SC-06), cohort/retirement and recovery bridge, collection and external availability; theoretical vs realistically recovered vs commercially available volumes; captive (First Solar loop) vs merchant split, with the loop's unverified status (G510) stated | WP5 |
 | Balance and sensitivity | Annual aggregate and documented eligibility views, unclassified tonnes, coverage and assumption tables, breakpoints and stress cases; physical balance and merchant (open-market) balance side by side (SC-06), with a bridge between them and a stress case on captive-loop recovery | WP8 |
 | Policy and access | Dated rules, geography and concentration, export/market access effects with evidence basis | WP6, WP1 |
 | Commercial decision | Four augmentation cases, opportunity ranking and gates, conditions, partners and unresolved diligence | WP4c, WP7, WP9 |
+| Company profiles (appendix) | Five profiles – First Solar, Boliden (Kankberg), Korea Zinc, 5N Plus, Jiangxi Copper: highlights, dated milestones, reported figures against the model's view, what would change the view, process route by maturity | WP8b |
 | Appendix | Annual tables supporting headline chapters, source register and link status, units, glossary, claim locators, method and gaps, supporting profiles | WP0–WP9 |
 
 In demand and commercial exhibits, include evidence-supported end-use affordability per physical output and grade-specific price or market-share proxies when they inform a decision. Add sponsor-specific, geographic or resource-grade exhibits when the mandate and evidence support them. If an exhibit is material and unsupported, show the evidence gap.
+
+**Report design (SC-10).** The SFA scandium report is the benchmark for scope, depth, method and presentation only; none of its data, assumptions or findings are used. Adopt its conventions: a one-sentence finding as each page headline, a key-takeaways sidebar, annotated charts with a history/forecast divider, basis, units, coverage and sources on every page, chapter navigation pages, front data tables and an evidence ledger with link checks. Include all tellurium research that goes beyond the benchmark (augmentation cases, untapped recovery, captive and merchant recycling, Korea Zinc, production against capacity, export controls, stress cases).
 
 **Coverage (SC-07).** Every total, surplus, deficit, share or market size states whether its cell is complete or partial (identified market only, a lower bound) and names what is missing; the appendix carries the full coverage table from the workbook Balance tab. Never present a partial total as the market.
 
