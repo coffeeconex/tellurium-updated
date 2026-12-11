@@ -36,7 +36,8 @@ def build(d):
             [("Company profiles: First Solar", "First Solar profile"), ("Boliden (Kankberg)", "Boliden (Kankberg) profile"),
              ("Korea Zinc", "Korea Zinc profile"), ("5N Plus", "5N Plus profile"), ("Jiangxi Copper", "Jiangxi Copper profile"),
              ("Methodology", "Methodology"), ("Units and definitions", "Units and definitions"), ("Glossary", "Glossary"),
-             ("Scenario assumptions", "Scenario assumptions"), ("Evidence-gap ledger", "Evidence-gap ledger"), ("References", "References (1)")],
+             ("Scenario assumptions", "Scenario assumptions"), ("Evidence-gap ledger", "Evidence-gap ledger"), ("References", "References (1)"),
+             ("Plain-English definitions", "Plain-English definitions (1)")],
             heading="In this section")
     PR = R(P8B + "supporting_company_profiles.csv")
     MI = R(P8B + "supporting_company_milestones.csv")
@@ -172,14 +173,73 @@ def references(d):
                 else:
                     ids.add(m)
     ids = sorted(i for i in ids if i in SRCS)
-    per = 18
+    per = 16
     pages = [ids[i:i + per] for i in range(0, len(ids), per)]
     for k, chunk in enumerate(pages, 1):
         s = wide_canvas(d, f"References ({k})", f"Sources cited in this report ({k} of {len(pages)})",
-                        "SFA (Oxford) source register; access dates as recorded in the register (Dec 2026).")
+                        "SFA (Oxford) source register; links as recorded in the register (accessed Dec 2026). Links open in a browser.")
         d.index[-1] = ("content", f"References ({k})")
-        T = [["ID", "Title", "Publisher", "Date", "Conf."]]
+        T = [["ID", "Title", "Publisher", "Date", "Conf.", "Link"]]
+        urls = []
         for i in chunk:
             r = SRCS[i]
-            T.append([i, r["title"][:95], (r.get("publisher") or "")[:38], (r.get("date") or r.get("publication_date") or "")[:10], r.get("default_grade") or ""])
-        add_table(s, 0.55, 1.25, [0.6, 7.4, 2.6, 1.0, 0.6], T, size=7, row_h=0.245, align_right_from=99, center_cols=(4,))
+            u = (r.get("url") or "").strip()
+            urls.append(u if u.startswith("http") else "")
+            shown = u.split("://", 1)[-1] if u.startswith("http") else "No public link recorded"
+            if len(shown) > 78:
+                shown = shown[:77] + "…"
+            T.append([i, r["title"][:70], (r.get("publisher") or "")[:30], (r.get("publication_date") or "")[:10], r.get("default_grade") or "", shown])
+        gf = add_table(s, 0.55, 1.25, [0.55, 4.25, 1.75, 0.8, 0.4, 4.45], T, size=7, row_h=0.27, align_right_from=99, center_cols=(4,))
+        for row, u in enumerate(urls, 1):
+            if u:
+                run = gf.table.cell(row, 5).text_frame.paragraphs[0].runs[0]
+                run.hyperlink.address = u
+                run.font.color.rgb = RGBColor.from_string("1565C0")
+
+
+DEFS = [
+    ("Tellurium (Te)", "A rare, brittle, silvery element, about eight times scarcer than gold in the Earth's crust. Used mainly in solar panels and small cooling chips."),
+    ("By-product", "Something recovered while producing something else. Almost all tellurium is a by-product of copper refining, so its supply follows copper, not tellurium prices."),
+    ("Anode slime", "The sludge left behind when copper is purified by electricity. It collects tellurium, selenium, gold and silver, and is where most tellurium comes from."),
+    ("Copper telluride, TeO₂ (intermediates)", "Half-finished tellurium products made from slime. They are shipped to a refiner that turns them into tellurium metal."),
+    ("Refining and purification", "Refining turns intermediates into tellurium metal (usually 99.9–99.99% pure). Purification is the extra, slower step to ultra-pure grades."),
+    ("Purity grades (2N to 7N)", "The number of nines in the purity. 4N = 99.99% pure; 5N = 99.999%; 7N = 99.99999%. Solar panels need 5N–6N; detectors 6N–7N."),
+    ("CdTe (cadmium telluride)", "The compound that absorbs sunlight in First Solar's thin-film panels. It is about 53% tellurium and takes three-quarters of world tellurium demand."),
+    ("Thermoelectric", "A small chip (made with bismuth telluride) that moves heat when electricity flows through it. Used to cool lasers in data centres, car seats and medical devices."),
+    ("Intensity (t/GW)", "Tonnes of tellurium used for each gigawatt of solar panels made. It is falling as the light-absorbing layer gets thinner, which holds demand down."),
+    ("Capacity vs production", "Capacity is what a plant could make; production (output) is what it actually makes. This report never counts capacity as supply."),
+    ("Identified market", "The supply and demand we can actually trace to a source. Producers and uses that publish nothing are listed as missing rather than guessed."),
+    ("Partial coverage", "A label meaning a total leaves some things out. Here, the missing producers are larger than the missing uses, so the true surplus is probably bigger."),
+    ("Captive", "Material a company keeps for its own use and never sells. First Solar's recycled factory scrap is captive: it goes to a refiner and comes straight back."),
+    ("Merchant", "Material sold between separate companies on the open market. A standard commodity-industry term, the opposite of captive."),
+    ("Physical and merchant views", "The physical view counts all tellurium. The merchant view takes First Solar's captive loop out of both supply and demand, to show the market an outsider can sell into."),
+    ("Balance, surplus, deficit", "Balance = supply minus demand in a year. A surplus (+) means more was supplied than used; a deficit (−) means less."),
+    ("Tight / tightness", "Market shorthand for supply only just covering demand, or falling short. Buyers struggle to get material, wait longer and pay more."),
+    ("Base, low and high cases", "Three versions of the future. Base is our central view; low and high use weaker or stronger demand and supply assumptions."),
+    ("Stress case", "A test that changes one assumption from the base case (for example, leaving Korea Zinc out) to see how much the answer depends on it."),
+    ("Joint tight case", "Our worst-case test: high demand plus several supply problems at once (less from Korea Zinc, poorer scrap recovery, no new projects)."),
+    ("Recovery circuit", "Extra equipment at a copper refinery that captures tellurium from its slime. A 'new circuit' is one added where tellurium is not yet recovered."),
+    ("Hub", "A single refinery that buys tellurium intermediates from several copper refineries and turns them into metal."),
+    ("Toll refining", "Processing someone else's material for a fee, then returning the product to them, as with First Solar's recycled scrap."),
+    ("Payables", "The share of a metal's value that a refinery pays the supplier of its feed. The rest is the refinery's margin."),
+    ("Qualification", "The testing a buyer such as a solar or detector maker does before it will accept a new supplier's material. It can take months or years."),
+    ("Export licensing", "China's rule, since February 2025, that tellurium and CdTe exports need a government licence for each buyer and use."),
+    ("USGS", "The US Geological Survey, a US government agency that publishes the main world statistics for minerals, including tellurium."),
+    ("Confidence grades (A–D)", "How much to trust a figure. A = official or audited; B = company or government document; C = press or secondary report; D = single unverified source."),
+    ("Value types", "How a figure was made: reported (published), derived (calculated from reported figures), estimate, assumption, or illustrative (an example, not a forecast)."),
+    ("Illustrative price path", "A possible price trend that fits the supply–demand picture. It shows a direction, not a forecast, because the full price history is paywalled."),
+]
+
+
+def definitions(d):
+    per = 10
+    pages = [DEFS[i:i + per] for i in range(0, len(DEFS), per)]
+    for k, chunk in enumerate(pages, 1):
+        s = wide_canvas(d, f"Plain-English definitions ({k})", f"What the terms in this report mean ({k} of {len(pages)})",
+                        "SFA (Oxford).")
+        d.index[-1] = ("content", f"Plain-English definitions ({k})")
+        T = [["Term", "What it means"]] + [[a, b] for a, b in chunk]
+        gf = add_table(s, 0.55, 1.3, [2.9, 9.3], T, size=10, row_h=0.46, align_right_from=99)
+        for i in range(1, len(T)):
+            for r_ in gf.table.cell(i, 0).text_frame.paragraphs[0].runs:
+                r_.font.bold = True

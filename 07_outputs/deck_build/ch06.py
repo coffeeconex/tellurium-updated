@@ -182,7 +182,8 @@ def build(d):
     recovering = st["refined_metal"] + st["partial"] + st["intermediate_only"]
     countries_metal = len({r["country"] for r in refs if r["te_recovery_status"] == "refined_metal"})
     set_paras(shape(s, "Title 7"), ["Tellurium refineries worldwide"])
-    shape(s, "Text Placeholder 6").width = Inches(9.57)
+    shape(s, "Text Placeholder 6").width = Inches(9.57); shape(s, "Text Placeholder 6").height = Inches(0.3)
+    shape(s, "Title 7").width = Inches(9.57)
     set_paras(shape(s, "Text Placeholder 6"), [f"{recovering} of {len(refs)} refineries on record recover tellurium; {st['refined_metal']} make refined metal"])
     set_paras(shape(s, "Text Placeholder 1"), [[("Source", True), (": SFA (Oxford) refinery register, 10 Dec 2026. Locations are city-level and approximate. "
                                                                   "Country outlines: Natural Earth (public domain).", False)]])

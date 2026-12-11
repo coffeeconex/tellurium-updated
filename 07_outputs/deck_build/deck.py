@@ -295,7 +295,7 @@ def sh2(vals, dem):
 
 
 import ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08_10, ch11_12, exec_summary, appendix
-SECTIONS = {"front": front, "exec": exec_summary.build, "tables": tables, "ch01": ch01.build, "ch02": ch02.build, "ch03": ch03.build, "ch04": ch04.build, "ch05": ch05.build, "ch06": ch06.build, "ch07": ch07.build, "ch08": ch08_10.ch08, "ch09": ch08_10.ch09, "ch10": ch08_10.ch10, "ch11": ch11_12.ch11, "ch12": ch11_12.ch12, "appendix": appendix.build, "refs": appendix.references}
+SECTIONS = {"front": front, "exec": exec_summary.build, "tables": tables, "ch01": ch01.build, "ch02": ch02.build, "ch03": ch03.build, "ch04": ch04.build, "ch05": ch05.build, "ch06": ch06.build, "ch07": ch07.build, "ch08": ch08_10.ch08, "ch09": ch08_10.ch09, "ch10": ch08_10.ch10, "ch11": ch11_12.ch11, "ch12": ch11_12.ch12, "appendix": appendix.build, "refs": appendix.references, "defs": appendix.definitions}
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "SFA_Tellurium_draft.pptx"

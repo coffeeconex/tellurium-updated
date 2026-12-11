@@ -317,9 +317,9 @@ def wide_canvas(deck, title, sub, source):
         if sh.is_placeholder:
             idx = sh.placeholder_format.idx
             if idx == 0:
-                set_paras(sh, [title])
+                sh.width = Inches(9.57); set_paras(sh, [title])
             elif idx == 15:
-                sh.width = Inches(9.57); set_paras(sh, [sub])
+                sh.width = Inches(9.57); sh.height = Inches(0.3); set_paras(sh, [sub])
             elif idx == 18:
                 set_paras(sh, [[("Source", True), (": " + source, False)]])
     return s
