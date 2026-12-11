@@ -1,10 +1,27 @@
 """Appendix: company profiles, methods, units, glossary, assumptions, gap ledger and references."""
 import re
 from deck_lib import *
+import flow
 from data import *
 
 X, W = 3.24, 9.61
 P8B = "04_research/WP8b_grade_profiles/"
+EXTRA_SOURCES = {  # sources added at the deck stage (staged in new_sources_deck.csv)
+    "S9101": {"title": "Global Critical Minerals Outlook 2025 – Copper", "publisher": "IEA", "publication_date": "2025-05", "default_grade": "A",
+              "url": "https://www.iea.org/reports/copper-2"},
+    "S9102": {"title": "Global Critical Minerals Outlook 2026 – Executive summary", "publisher": "IEA", "publication_date": "2026-05", "default_grade": "A",
+              "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"},
+    "S9103": {"title": "Mineral Commodity Summaries 2026 – Copper", "publisher": "USGS", "publication_date": "2026-02", "default_grade": "A",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"},
+    "S9104": {"title": "Mineral Commodity Summaries 2025 – Copper", "publisher": "USGS", "publication_date": "2025-01", "default_grade": "A",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-copper.pdf"},
+    "S9105": {"title": "Mineral Commodity Summaries 2021 – Copper", "publisher": "USGS", "publication_date": "2021-01", "default_grade": "A",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2021/mcs2021-copper.pdf"},
+    "S9106": {"title": "ICSG sees global refined copper surplus widening in 2027 (Reuters)", "publisher": "Mining Weekly / Reuters",
+              "publication_date": "2026-10-14", "default_grade": "C",
+              "url": "https://www.miningweekly.com/article/icsg-sees-global-refined-copper-surplus-widening-in-2027-2026-10-14"},
+}
+
 BUL = {
     "C2001": ["First Solar makes almost all CdTe modules: 16.1 GW in 2025 in the US, India, Malaysia and Vietnam.",
               "It buys CdTe from 5N Plus (and probably Vital) and publishes no tellurium tonnage.",
@@ -55,7 +72,9 @@ def build(d):
         T = [["Item", "Value", "Date", "Conf."]] + [[FIELD_LABELS.get(r["field"], r["field"].replace("_", " ").capitalize()), r["value"], r["date"], r["confidence"]] for r in hl[:9]]
         add_table(s, X, 1.35, [1.9, 5.6, 1.2, 0.9], T, size=8.5, row_h=0.33, align_right_from=99, center_cols=(3,))
         add_text(s, X, 4.75, W, 0.25, [[("Process route", True)]], size=9.5)
-        chain(s, X, 5.0, W, 1.3, [(f"Step {i}", r["value"][:1].upper() + r["value"][1:60], [(r["basis"] or "").capitalize()]) for i, r in enumerate(route, 1)], head_h=0.3)
+        bmap = {"commercial": "COM", "unconfirmed": "UNCONF", "planned": "PLAN", "pilot": "PILOT"}
+        chain(s, X, 5.0, W, 1.25, steps=[(r["value"][:1].upper() + r["value"][1:95], "", []) for r in route],
+              badges=[bmap.get((r["basis"] or "").lower().split()[0] if r["basis"] else "", (r["basis"] or "")[:6].upper()) for r in route])
         ms = [r for r in MI if r["company_id"] == cid]
         s = canvas(d, f"{name} milestones", f"{name}: dated milestones with reported figures",
                    BUL[cid],
@@ -155,6 +174,7 @@ def build(d):
 def references(d):
     """Reference pages built from every source ID cited in the deck's text."""
     SRCS = {r["source_id"]: r for r in R("05_data/clean/sources.csv")}
+    SRCS.update(EXTRA_SOURCES)
     ids = set()
     for sl in d.prs.slides:
         for sh in sl.shapes:

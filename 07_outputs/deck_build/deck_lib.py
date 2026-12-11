@@ -16,6 +16,18 @@ GREY_LINE = "D9D9D9"
 TEMPLATE = "../sfa_template.pptx"
 
 
+TITLE_FLAGS = {
+    "Kankberg": ["Sweden"], "Korea Zinc evidence": ["Korea"], "Why USGS leaves Korea out": ["Korea"], "Korea sensitivity": ["Korea"],
+    "United States": ["United States"], "China by producer": ["China"], "China's share": ["China"], "China's exports": ["China"],
+    "China outlook": ["China"], "Approved Chinese capacity": ["China"], "Chinese export controls": ["China"], "Chinese producers": ["China"],
+    "US incentives": ["United States"], "The chain outside China": ["United States", "Canada"], "A refining hub": ["United States", "Canada"],
+    "Case 1: Manyar": ["Indonesia"], "Case 2: Kennecott": ["United States"], "Case 3: Daye": ["China"], "Case 4: PRM Chile": ["Chile"],
+    "First Solar profile": ["United States"], "First Solar milestones": ["United States"], "Boliden (Kankberg) profile": ["Sweden"],
+    "Boliden (Kankberg) milestones": ["Sweden"], "Korea Zinc profile": ["Korea"], "Korea Zinc milestones": ["Korea"],
+    "5N Plus profile": ["Canada"], "5N Plus milestones": ["Canada"], "Jiangxi Copper profile": ["China"], "Jiangxi Copper milestones": ["China"],
+}
+
+
 class Deck:
     def __init__(self):
         self.prs = Presentation(TEMPLATE)
@@ -52,6 +64,11 @@ class Deck:
                         set_paras(shape(div, nm), [str(p) if p else ""])
                     except KeyError:
                         pass
+        import flow
+        for (kind, title), slide in zip(self.index, self.prs.slides):
+            if title in TITLE_FLAGS:
+                flow.title_flags(slide, TITLE_FLAGS[title])
+            flow.flag_tables(slide)
         for slide in self.prs.slides:
             if slide.has_notes_slide:
                 slide.notes_slide.notes_text_frame.text = ""
@@ -133,7 +150,15 @@ def add_table(slide, x, y, col_w, rows, size=8, header=True, bold_rows=(), itali
             cell.vertical_anchor = MSO_ANCHOR.MIDDLE
             tf = cell.text_frame; tf.word_wrap = True
             p = tf.paragraphs[0]
-            r = p.add_run(); r.text = "" if v is None else str(v)
+            if v is None or str(v) == "":
+                e = etree.SubElement(p._p, q(A, "endParaRPr")); e.set("lang", "en-GB"); e.set("sz", str(int(size * 100)))
+                if (header and i == 0) or i in shade_rows:
+                    cell.fill.solid(); cell.fill.fore_color.rgb = RGBColor.from_string("E6EEF7" if i in shade_rows else "FFFFFF")
+                else:
+                    cell.fill.background()
+                _cell_border(cell, bottom=("000000" if header and i == 0 else GREY_LINE), w=12700 if header and i == 0 else 6350)
+                continue
+            r = p.add_run(); r.text = str(v)
             f = r.font; f.size = Pt(size); f.name = "Roboto"; f.color.rgb = RGBColor.from_string(INK)
             f.bold = (header and i == 0) or i in bold_rows
             f.italic = i in italic_rows
@@ -440,19 +465,31 @@ def stat_cards(slide, x, y, w, h, items, cols=None, gap=0.15, big=22, fill=LIGHT
         add_text(slide, cx + 0.12, cy + 0.1 + big / 72 * 1.35, cw - 0.24, ch - 0.2 - big / 72 * 1.35, [lab], size=9, color=INK, name=f"Card label {i + 1}")
 
 
-def chain(slide, x, y, w, h, steps, gap=0.22, head_h=0.42, fill=LIGHT, head_fill=NAVY):
-    """Process chain: steps = (heading, form/Te content, players). Boxes joined by arrows."""
-    from pptx.enum.shapes import MSO_SHAPE
+def chain(slide, x, y, w, h, steps, gap=0.3, head_h=None, fill=None, head_fill=None, stages=None, badges=None, numbers=True, timeline=False):
+    """Process chain in the SFA route style: rounded, stage-coloured boxes joined by arrows.
+    steps = (heading, form or Te content, players); stages = stage key per step (feed, host, recovery, purify, product, convert, market)."""
+    import flow
+    order = ["feed", "host", "recovery", "purify", "product", "convert", "market"]
     n = len(steps)
+    if stages is None:
+        stages = [order[min(6, round(i * 6 / max(1, n - 1)))] if n > 1 else "recovery" for i in range(n)]
     bw = (w - gap * (n - 1)) / n
     for i, (head, form, who) in enumerate(steps):
         bx = x + i * (bw + gap)
-        hb = add_box(slide, bx, y, bw, head_h, fill=head_fill, name=f"Step head {i + 1}")
-        add_text(slide, bx + 0.05, y + 0.03, bw - 0.1, head_h - 0.06, [head], size=9, color="FFFFFF", bold=True,
-                 align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, name=f"Step title {i + 1}")
-        add_box(slide, bx, y + head_h, bw, h - head_h, fill=fill, name=f"Step body {i + 1}")
-        add_text(slide, bx + 0.07, y + head_h + 0.08, bw - 0.14, 0.9, [[(form, True)]], size=8.5, color=NAVY, name=f"Step form {i + 1}")
-        add_text(slide, bx + 0.07, y + head_h + 0.55, bw - 0.14, h - head_h - 0.6, who if isinstance(who, list) else [who], size=8, name=f"Step players {i + 1}")
+        kind = "material" if timeline else f"stage:{stages[i]}"
+        who = who if isinstance(who, list) else [who]
+        b = flow.box(slide, bx, y, bw, h, head, [form] + [w_ for w_ in who if w_], kind=kind, size=9,
+                     align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP)
+        tf = b.text_frame; tf.margin_left = tf.margin_right = Inches(0.08); tf.margin_top = Inches(0.1)
+        # emphasise the form line
+        if len(tf.paragraphs) > 1:
+            for r in tf.paragraphs[1].runs:
+                r.font.bold = True; r.font.italic = False
+                r.font.color.rgb = RGBColor.from_string("FFFFFF" if kind.endswith("market") else NAVY)
+        b.name = f"Step {i + 1}"
+        if badges and i < len(badges) and badges[i]:
+            flow.badge(slide, bx + bw - 0.5, y + h - 0.24, badges[i])
+        if numbers:
+            flow.num(slide, bx + bw - 0.14, y - 0.1, i + 1)
         if i < n - 1:
-            a = slide.shapes.add_shape(MSO_SHAPE.RIGHT_ARROW, Inches(bx + bw + 0.02), Inches(y + head_h / 2 - 0.08), Inches(gap - 0.04), Inches(0.16))
-            a.fill.solid(); a.fill.fore_color.rgb = RGBColor.from_string("8497B0"); a.line.fill.background(); a.name = f"Arrow {i + 1}"
+            flow.arrow(slide, bx + bw + 0.03, y + 0.3, bx + bw + gap - 0.03, y + 0.3)

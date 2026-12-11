@@ -1,5 +1,6 @@
 """Chapter 4 – Demand outlook to 2035."""
 from deck_lib import *
+import flow
 from data import *
 from ch03 import APPS, COLS
 

@@ -1,5 +1,6 @@
 """Chapters 11 (industry participants) and 12 (commercial opportunities and conclusions)."""
 from deck_lib import *
+import flow
 from data import *
 
 SRC = "SFA (Oxford) tellurium model, 10 Dec 2026"
@@ -20,16 +21,18 @@ def ch11(d):
                 "First Solar's scrap goes to an unnamed refiner and back; Korea Zinc's Crucible plans to add US tellurium from 2029."],
                "Rio Tinto releases (2022, Jan 2026); 5N Plus releases and AIF 2025; First Solar CR Reports; Korea Zinc US smelter investment (S8005).",
                note="Contract volumes are published only as percentage changes; no tonnages are public.")
-    chain(s, X, 1.4, W, 2.2, [("Rio Tinto Kennecott (Utah)", "Cu₂Te, ~20 t/yr design", ["Circuit built 2022 for US$2.9m"]),
+    chain(s, X, 1.5, W, 1.5, stages=["recovery", "purify", "market", "recovery"], steps=[("Rio Tinto Kennecott (Utah)", "Cu₂Te, ~20 t/yr design", ["Circuit built 2022 for US$2.9m"]),
                               ("5N Plus (Montreal, Canada)", "Refined Te; 5N–6N; CdTe", ["Also refines recyclables; competitors Umicore, Vital"]),
                               ("First Solar (US, India, Asia)", "CdTe modules, 16.1 GW in 2025", ["Supply contracts in two-year blocks to 2028"]),
                               ("Unnamed refiner", "Recovered semiconductor material", ["Refined and returned to First Solar (captive loop)"])], head_h=0.5)
+    import flow
+    flow.stage_legend(s, X, 3.15, ["recovery", "purify", "market"])
     T = [["Other links outside China", "What is known"],
          ["Fenix Advanced Materials → PyroDelta / First Tellurium", "6N–7N tellurium supply agreement (Oct 2025) for thermoelectric generators"],
          ["Korea Zinc Crucible (Tennessee)", "110 t/yr tellurium planned; US government equity; phased operation from 2029"],
          ["Freeport El Paso, Asarco Amarillo", "Copper telluride or semi-refined tellurium exported to unnamed buyers (Amarillo idle)"],
          ["PT Smelting → Mitsubishi Materials", "Slime sales (~150 t a year) ended when slimes stayed in Indonesia (2024–25)"]]
-    add_table(s, X, 4.25, [3.8, 5.8], T, size=9, row_h=0.38, align_right_from=99)
+    add_table(s, X, 3.6, [3.8, 5.8], T, size=9, row_h=0.38, align_right_from=99)
 
     s = canvas(d, "Chinese producers", "Chinese producers are by-product refiners plus high-purity specialists",
                ["Copper groups (Jiangxi, Tongling, Yunnan, Daye, Jinchuan, Zijin) recover tellurium from their own slimes.",
@@ -262,11 +265,12 @@ def ch12(d):
                 "Gates: payables of at least 25% retained by the hub, and Basel and permit rulings for the intermediates."],
                "SFA (Oxford) opportunity assessment; capex benchmarks US$36–78k per t/yr (Chinese plants); opex US$10–25/kg (confidence D).",
                note="At 100 t a year, capex would be about US$3.6–7.8m on Chinese benchmarks; western costs would be higher.")
-    chain(s, X, 1.4, W, 2.4, [("Feed sources", "Cu₂Te, TeO₂, slimes", ["Kennecott, El Paso, Manyar, Adani, Japanese refiners"]),
+    chain(s, X, 1.5, W, 1.5, stages=["feed", "recovery", "purify", "market"], steps=[("Feed sources", "Cu₂Te, TeO₂, slimes", ["Kennecott, El Paso, Manyar, Adani, Japanese refiners"]),
                               ("Hub refinery", "Refined 4N metal", ["North America; 50–100 t/yr scale"]),
                               ("Purification", "5N–7N metal", ["In-house or partner (5N Plus, Fenix)"]),
                               ("Customers", "CdTe, CZT, thermoelectrics", ["First Solar suppliers, detector and TEC makers"])], head_h=0.5)
-    stat_cards(s, X, 4.05, W, 1.3, [("3.20", "Weighted score, rank 4"), ("≥25%", "Payables the hub must retain"), ("US$3.6–7.8m", "Capex at 100 t/yr (Chinese benchmark)")], big=18)
+    flow.stage_legend(s, X, 3.15, ["feed", "recovery", "purify", "market"])
+    stat_cards(s, X, 3.6, W, 1.3, [("3.20", "Weighted score, rank 4"), ("≥25%", "Payables the hub must retain"), ("US$3.6–7.8m", "Capex at 100 t/yr (Chinese benchmark)")], big=18)
 
     s = canvas(d, "Lower-ranked opportunities", "Recycling, standalone plants, mines and tailings rank lower, for varied reasons",
                ["CdTe recycling is captive: First Solar controls the material, and merchant end-of-life supply is under 3 t a year.",

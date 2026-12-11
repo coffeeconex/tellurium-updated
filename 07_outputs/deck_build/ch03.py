@@ -1,5 +1,6 @@
 """Chapter 3 – Demand today."""
 from deck_lib import *
+import flow
 from data import *
 
 SRC = "SFA (Oxford) tellurium model, 10 Dec 2026"

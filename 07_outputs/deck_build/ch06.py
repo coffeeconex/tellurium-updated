@@ -2,6 +2,7 @@
 import csv
 from collections import Counter
 from deck_lib import *
+import flow
 from deck_lib import _common
 from data import *
 from map_slide import build_map, STATUS_STYLE
@@ -22,7 +23,7 @@ def by_group(s_):
 def build(d):
     divider(d, "Chapter 6", "Supply outlook and pipeline",
             "Supply cases to 2035, the project pipeline, approved capacity and where untapped tellurium sits",
-            [("Supply by source, 2015–2035", "Supply outlook"), ("China", "China outlook"), ("Existing refiners outside China", "Outside China outlook"),
+            [("Supply by source, 2015–2035", "Supply outlook"), ("Copper, the host metal", "Copper outlook"), ("China", "China outlook"), ("Existing refiners outside China", "Outside China outlook"),
              ("New recovery circuits", "New circuits"), ("Pipeline firmness", "Pipeline firmness"), ("Pipeline register", "Pipeline register"),
              ("Approved Chinese capacity", "Approved Chinese capacity"), ("Sites worldwide", "Tellurium refineries worldwide"),
              ("Refineries by region", "Refineries by region"), ("Untapped tellurium by refinery", "Untapped tellurium"),
@@ -65,6 +66,27 @@ def build(d):
             f"{SRC}; USGS Mineral Commodity Summaries 2010–2026; Korea Zinc, Boliden and Jiangxi Copper reports.")
     set_paras(shape(s, "Slide note"), ["Identified market, partial coverage. Korea Zinc enters in 2022 and the captive loop in 2024, the first years with "
                                        "sourced figures; both existed earlier, so earlier totals are understated. New circuits are 'possible' projects."])
+
+    # 6.1b copper context
+    s = canvas(d, "Copper outlook", "Primary copper, tellurium's source, grows ~15% to 2030 and then flattens (IEA)",
+               ["Tellurium comes from the slimes of smelted, electro-refined copper, so primary copper output sets its ceiling.",
+                "The IEA expects primary copper needs to rise from 22.5 Mt (2024) to 25.9 Mt (2030), then stay flat to 2040 as scrap grows.",
+                "Our base case is close: Chinese copper volume +1.5% a year to 2030, +1% after (slightly above the IEA after 2030)."],
+               "IEA Global Critical Minerals Outlook 2025, Copper (S9101) and 2026 executive summary (S9102); USGS MCS 2021, 2025 and 2026 "
+               "(S9105, S9104, S9103); ICSG forecast, Oct 2026, via Reuters (S9106).",
+               note="USGS refinery output includes SX-EW and secondary copper, which carry little tellurium. IEA demand includes scrap; 'primary supply "
+                    "requirement' is the part that must come from mines. IEA STEPS = Stated Policies Scenario. 2021–2022 USGS values not shown.",
+               chart_title="Refined copper output and IEA copper outlook, Mt Cu")
+    cats = ["2019", "2020", "2023", "2024", "2025", "2030", "2040"]
+    add_chart(s, "col", X, 1.6, 6.2, 4.7, cats,
+              [("World refined output (USGS)", [24.5, 25.0, 27.0, 27.6, 29.0, None, None]),
+               ("IEA STEPS: total copper demand", [None, None, None, 26.7, None, 31.3, 34.1]),
+               ("IEA STEPS: primary supply requirement", [None, None, None, 22.5, None, 25.9, 25.4])],
+              colors=[NAVY, "7FB3E6", "E0A100"], labels=True, fmt="0.0", legend=True, gap=50, overlap=-5, font_size=8, axis_fmt="0")
+    stat_cards(s, 9.6, 1.6, 3.25, 4.7, [("+15%", "IEA primary copper requirement, 2024 to 2030; then flat to 2040"),
+                                         ("~25%", "IEA's projected 2035 shortfall of mine supply from announced projects (2026 edition)"),
+                                         ("48%", "China's share of world refined copper, 2025 (14.0 of 29.0 Mt, USGS)"),
+                                         ("+0.4% / +3.4%", "ICSG forecast growth in world refined output, 2026 / 2027")], cols=1, big=16, gap=0.1)
 
     # 6.2 China
     s = canvas(d, "China outlook", "China adds about 210 t by 2035 from better slime capture at existing plants",

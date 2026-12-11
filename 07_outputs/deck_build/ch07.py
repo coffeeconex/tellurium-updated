@@ -1,5 +1,6 @@
 """Chapter 7 – Supply–demand balance and sensitivities."""
 from deck_lib import *
+import flow
 from deck_lib import _common
 from data import *
 

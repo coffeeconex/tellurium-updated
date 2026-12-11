@@ -1,5 +1,6 @@
 """Chapter 2 – Supply today and its history."""
 from deck_lib import *
+import flow
 from data import *
 
 SRC = "SFA (Oxford) tellurium model, 10 Dec 2026"
@@ -189,10 +190,12 @@ def build(d):
                                     ("W", "USGS: US output withheld to avoid disclosing company data"),
                                     ("Idle", "Asarco Amarillo copper refinery since 2019")], big=18)
     add_text(s, X, 3.1, W, 0.25, [[("How US tellurium moves", True)]], size=10)
-    chain(s, X, 3.4, W, 2.2, [("Kennecott smelter and refinery (Utah)", "Anode slime", ["Rio Tinto; copper output down 31% in 2025"]),
+    chain(s, X, 3.45, W, 1.55, stages=["host", "recovery", "purify", "market"], steps=[("Kennecott smelter and refinery (Utah)", "Anode slime", ["Rio Tinto; copper output down 31% in 2025"]),
                               ("Tellurium circuit", "Cu₂Te cake (~50% Te)", ["US$2.9m circuit; ~20 t/yr Te design"]),
                               ("Refining (Canada)", "Refined Te, 5N–6N", ["5N Plus, Montreal and Trail"]),
                               ("Customers", "CdTe and other compounds", ["Rio Tinto: Kennecott tellurium is primarily supplied to First Solar, via 5N Plus"])], head_h=0.5)
+    import flow
+    flow.stage_legend(s, X, 5.2, ["host", "recovery", "purify", "market"])
 
     # 2.11 unquantified producers
     BR = R("04_research/WP8_integration/supporting_coverage_bridge.csv")

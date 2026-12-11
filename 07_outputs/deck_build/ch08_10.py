@@ -1,5 +1,6 @@
 """Chapters 8 (grade and purity), 9 (prices) and 10 (policy and trade)."""
 from deck_lib import *
+import flow
 from data import *
 
 SRC = "SFA (Oxford) tellurium model, 10 Dec 2026"
@@ -201,12 +202,12 @@ def ch10(d):
                "MOFCOM/GAC Announcement No. 10 of 2025 (S6001); Announcements No. 46 of 2024, 58 and 59 of 2026; 2026 dual-use licence catalogue (S6003); "
                "USGS MCS 2026 (S0001).",
                note="Status as of 9 December 2026. The technology control number for tellurium was not confirmed from the primary text (gap G601).")
-    chain(s, X, 1.4, W, 2.3, [("Dec 2024", "Ann. No. 46", ["Dual-use exports to US military users banned (clause 1, in force)"]),
+    chain(s, X, 1.4, W, 1.6, timeline=True, numbers=False, steps=[("Dec 2024", "Ann. No. 46", ["Dual-use exports to US military users banned (clause 1, in force)"]),
                               ("4 Feb 2025", "Ann. No. 10", ["Te metal, CdTe, CZT, HgCdTe and technology need export licences"]),
                               ("Jan–May 2025", "CdTe exports −81%", ["88 t vs 468 t a year earlier; none to the US"]),
                               ("1 Jan 2026", "New licence catalogue", ["Tellurium items carried over; codes 'for reference'"]),
                               ("Nov 2026", "Truce extended", ["Other controls suspended to Jan 2027; tellurium not included"])], head_h=0.45)
-    stat_cards(s, X, 4.0, W, 1.4, [("~45 days", "Typical licence issuance time"), ("No sunset", "Announcement No. 10 has no end date"),
+    stat_cards(s, X, 3.3, W, 1.4, [("~45 days", "Typical licence issuance time"), ("No sunset", "Announcement No. 10 has no end date"),
                                     ("10 / 27 Jan 2027", "Expiry of current truce instruments")], big=18)
 
     s = canvas(d, "Critical-mineral listings", "Tellurium is critical in the US, UK, Canada, Australia and India, not the EU",
